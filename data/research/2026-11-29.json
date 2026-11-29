@@ -1,0 +1,1009 @@
+{
+  "report_date": "2026-11-29",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-11-29T00:42:54.549144+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 35
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 12,
+  "raw_item_count": 135,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Kimi Antonelli takes little from ‘unhappy’ and ‘weird’ Las Vegas qualifying - Motorsport Week",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T23:19:03+00:00",
+      "summary": "Kimi Antonelli takes little from ‘unhappy’ and ‘weird’ Las Vegas qualifying Motorsport Week",
+      "claims": [
+        "Kimi Antonelli takes little from ‘unhappy’ and ‘weird’ Las Vegas qualifying Motorsport Week"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXFORGs1ZlAxcmQyYk1sZmRxTWYtUmdPN0lqdHB2MEpFbkhJMG9uVXlRaU9JMm9QN0hvTnRXc2tuSXJjNnZ2UzV3aFp3U2I3TGdNM2k0RGJSbDJKNkJaN0ppZXdVTE1OelNweHpKeWFJNWxMcl8zNU9UZmozSlpIM1VRNWNhMHNCWEFDOEphX3E?oc=5",
+          "published_at": "2026-11-28T23:19:03+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli explains Qatar GP qualifying unhappiness as George Russell targets race victory from pole position - Sky Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T22:59:18+00:00",
+      "summary": "Kimi Antonelli explains Qatar GP qualifying unhappiness as George Russell targets race victory from pole position Sky Sports",
+      "claims": [
+        "Kimi Antonelli explains Qatar GP qualifying unhappiness as George Russell targets race victory from pole position Sky Sports",
+        "Qatar GP: How George Russell beat Antonelli to pole PlanetF1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQjhUVWFiNFA5VnZubG9qZnZuOVBFT3ZUejdBNkVKeWozT3NUUV9GNHNWWUFIaHE2VzRoWV9hM2FGLTdWcGM3cmhfckE5bVFjdGJ6SFQ0OGxCRnJZS3JLM1BaQjFSQlpCSXlBS2htQ1hTTHlSdjF6cWdGY1Bpck5lZ3RTcXFPSHFTN2lwaVBJLTYzNl9XY0xXOENnN0pPX0ZwcnhvRUFSRUcybzN6b0hyMFFFLU84WXhLSmNTMUJyLS1iNkdpcGdsOTVva1N4U2xDVENiN2oxbjlSTEt6Q0lfYjcyTGRhUQ?oc=5",
+          "published_at": "2026-11-28T22:59:18+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnpWNUdkN2RVQllidUxvSTA4OFdqeS1tdHhPbEc2dEFQVGlaMENhLTVXQy00WjRfUTNZelFXempRTFREZUdwN2VzQkN1cEF5NXpBY0ZjaGVQcHR1UjBVVVpJY3RwNDNMOTZHM3JGYldSQWlJQ3dQTEt0WThORVdHWXJEYlA0eE04YXVjNGVCOA?oc=5",
+          "published_at": "2026-11-28T21:43:48+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third - The Guardian",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T22:57:00+00:00",
+      "summary": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third The Guardian",
+      "claims": [
+        "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third The Guardian",
+        "F1 Qatar GP: George Russell beats Kimi Antonelli to pole Motorsport.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNFhqSXhFUmpsSnFPbzVWb0FlT2gxZkdKSGhaMUE3QVRoVTVxdF83eXVHbWowXzZsTTdjUWoxU0lqZU9sSUs1ejktbjJjMVZRT3JyMDNPcmdFSTlIa2F0aHBUYWxFV2RqTEUyUTZ1S0dRenRjV1hVV1kyeFhydVFwdUgtYmtROWpfcFZqRlNpTWgxZFlvZjBIRzN3bHh4ekZhMEpIaGI5VVZTVHB0aDRuVDhSeE1WY2x0M0hNMUVPSWZfemc?oc=5",
+          "published_at": "2026-11-28T22:57:00+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtQk9hQkRsUVhfSDVSdWRCSWU5a24tYnhsMk5iV0QtSC1XYjFzLVQ1NmhQMU4wVkhhSXdBWGFxcy1oVGVrWGM3a3dEUmVyNkZneUlPODc0TVk1OUU4b3MtUXZCTm1Ba2JVbmp2YU5CMUgyajQ?oc=5",
+          "published_at": "2026-11-28T19:13:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Together AI Study Shows Qwen Mixes Lao and Thai Scripts - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-28T22:14:15+00:00",
+      "summary": "Together AI Study Shows Qwen Mixes Lao and Thai Scripts Wisevoter",
+      "claims": [
+        "Together AI Study Shows Qwen Mixes Lao and Thai Scripts Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDSzdiZVBhN1RKblVVM0pxLUxyajlJaF82MnVja2EwSlQ1cjZBS1psTUdGQmMtdF9HYktkRVNJWUlXUmVDRDNQTV8zQ3c4OXZjOUN3T1NwRGVaMVFfX01RX3dkUnMyRnBUX1Nhc0pNNFU0YXpIbkktdWNHZ2ZnbG8?oc=5",
+          "published_at": "2026-11-28T22:14:15+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Qatar GP Qualifying: George Russell bounces back with superb performance to beat Mercedes team-mate Kimi Antonelli to pole position - Sky Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T22:10:40+00:00",
+      "summary": "Qatar GP Qualifying: George Russell bounces back with superb performance to beat Mercedes team-mate Kimi Antonelli to pole position Sky Sports",
+      "claims": [
+        "Qatar GP Qualifying: George Russell bounces back with superb performance to beat Mercedes team-mate Kimi Antonelli to pole position Sky Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYzBhc1duU3dkWmVFTzhEWEFpdUhWTC1haDBPZDNGUFJLdnF5Qk5EZTA1RWhqS3d1Q0NDdnY3ejN0RTJSRGY2MFJBWjRyaS12TkU4clpFT2R5LXhMZ0pzZ3ZvZ0E1Zm4xU1lGUEdsS2NGeHMtUXg0UjBCRlVMRGxxTGdqNUl1M0dWRlpRTkdhSDhBTUNGZ0NFQUNUdTZoMVZ3Q1FQLUtnNlRGWUp2bndGOW9jM2JNSG5wVkE3SWJ2SjVtOVctTjI0LTBpSFh5cHEwd3JjNUdrZGMwNDFJeXV0ZkwxQVp0REgyQmtoV21fdDJjSVk4Nm03UjhVLWUtVEc0eE1J?oc=5",
+          "published_at": "2026-11-28T22:10:40+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "George Russell happy to be back on pole but Kimi Antonelli fuming at Mercedes after Qatar Qualifying - grandprix247",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:40:00+00:00",
+      "summary": "George Russell happy to be back on pole but Kimi Antonelli fuming at Mercedes after Qatar Qualifying grandprix247",
+      "claims": [
+        "George Russell happy to be back on pole but Kimi Antonelli fuming at Mercedes after Qatar Qualifying grandprix247"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcC1EYmZJMF9oOUo3UERMOUtrQThOMU56b1Z0SDJFWWFpdVhnUFN0MlFMUlZKVGpDLWxvT1poNTRkZUNzV05rVVU3VFpDOVB0UldJaXd0SWY1Q3YyNnRkM3BkaXlvaGpiSi1Ea08ySUtDdEpta3V4d2RXa2c3ZFhjZlVqRFVkRm12YTF1VTYyYlZOWXg4amRqcGFHbTV0ZXNLX1BTLW93ZHM0V3RyUmx5WGF5SFVobVNKbnFJRnJFWW9mQmRNMnNHM0hveG9XRTRwdkVsRFdkQWFiWV9IZXV6SDJrZW8tRE5oeUNjbXZnMTRPckNsZ1BmVTNuRmJoN192THc?oc=5",
+          "published_at": "2026-11-28T21:40:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli calls for Mercedes ‘review’ after major Qatar qualifying decision - Motorsport Week",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:39:55+00:00",
+      "summary": "Kimi Antonelli calls for Mercedes ‘review’ after major Qatar qualifying decision Motorsport Week",
+      "claims": [
+        "Kimi Antonelli calls for Mercedes ‘review’ after major Qatar qualifying decision Motorsport Week"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3ZuR0x1cEI0TFZhSW1fN1FPeWM3ZmxQWkwtaF9FMDBEcjdYSzc5Yjc4ZGYwYXJzQUUzRThWUkVxaUlRVTVIZ2Qwb0pwN1dqdW1NbVh4Nnp3dU1hOWJNVUN2eDFqYmVETVd3UFh4d2FZRkZOVnJIVVRVSWJyYjhYZTJ6eGsxUEdFSF9ONUZic0hrUTdhdzBReg?oc=5",
+          "published_at": "2026-11-28T21:39:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "‘Why did you send me first?’ – Kimi Antonelli questions Mercedes’ Qualifying run plan in Qatar Grand Prix - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:39:00+00:00",
+      "summary": "‘Why did you send me first?’ – Kimi Antonelli questions Mercedes’ Qualifying run plan in Qatar Grand Prix Formula 1",
+      "claims": [
+        "‘Why did you send me first?’ – Kimi Antonelli questions Mercedes’ Qualifying run plan in Qatar Grand Prix Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOTg4cm81Y2E4QVpqdVZrQlVLY1pFbjlRdnpXdGV2ZnZOaF9uQ1VvOUtiLVI5al9tTG5pUGcyOC1hWUNfOUdCVl9qbXJFQ085elU3c1c2N2VyblNZcjlsc3FBRVU1SW5HTHdIamo1SEk5SmszdE5LcnptYnVobDRRRlRBX3ZYa3V2bFVCQ2NiZWpiQ1F1ZFhJQlRXRk5BVWRpS2lfNTJ0UnhfYzZqOUdRWFp2QWtHUFpqaGZKZVF6Mkt1U0hscmJUV092LW84SmRRdnRlVEdabTRiS2pKM1FJc2Nn?oc=5",
+          "published_at": "2026-11-28T21:39:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Mercedes defends Qatar qualifying strategy and plays down Antonelli’s complaints - Grande Prêmio",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T00:30:00+00:00",
+      "summary": "Mercedes defends Qatar qualifying strategy and plays down Antonelli’s complaints Grande Prêmio",
+      "claims": [
+        "Mercedes defends Qatar qualifying strategy and plays down Antonelli’s complaints Grande Prêmio"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGhna1lDUjE3YnhQclFpcHB0amozQ3hNSWhEXzFCNzVrVzdzN2YzQnh2RjJRR19ZNnlQclBqX29VbGp2cHROXzdxQzFPeVlvYUhpWVBDYWpHdVNqRklfSVZLSkkyMkNYUWdQaFNsU19ZQ0NxVmhyMHphWmtqRUEwZm5naVRkckJaUkR1LVJXUmVUaXNLdFlwRnZTaXE5VFM0ZGhuakJKc2hVdVd6YmdIdA?oc=5",
+          "published_at": "2026-11-29T00:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The Bank of England (BOE) has expressed its criticism of rapidly developing artificial intelligence - 매일경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-28T23:52:37+00:00",
+      "summary": "The Bank of England (BOE) has expressed its criticism of rapidly developing artificial intelligence 매일경제",
+      "claims": [
+        "The Bank of England (BOE) has expressed its criticism of rapidly developing artificial intelligence 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51R3QxY1ctTUx6VkxnZU5nMjhnSmNZT3pyXzFGNnR1a2lpakNFcXlOdVkwNGJUdnpFTzZGUHZrN3RXYkkzakllTk9BeUtDWnM?oc=5",
+          "published_at": "2026-11-28T23:52:37+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited' - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T22:10:00+00:00",
+      "summary": "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited' Formula 1",
+      "claims": [
+        "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited' Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbUFubkpiRkFqWEZoQUpBa2pSM19ISkpCYkhwdW1mRlpERnVraFZxam1ENUFENEZaTlMyU05qNC1iOTJDMHRCTDVOVC1UcHdKWVo5YlNvZ1VoRW02RV93WlpWblkwcndVRlNwUU9CTTFNb1BTc0lIVkNyTmlYbmw3VVhOM3RvSHpEZjhPM3JOWEEtYnVhT1lBZ01kY0xVd0F3Q1JMSlBBTmI2bGY5OVh3eEhTU3ZLdDZNTUtpTFc2VmYzNFoyRm9VWmZTWmdtYmk3UGRPbUV4bEg0bk9XLUQyTmNDZXR4ZTY2ZDVn?oc=5",
+          "published_at": "2026-11-28T22:10:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Teaching an AI to translate into Lao broke its Thai translations - CryptoSlate",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:30:09+00:00",
+      "summary": "Teaching an AI to translate into Lao broke its Thai translations CryptoSlate",
+      "claims": [
+        "Teaching an AI to translate into Lao broke its Thai translations CryptoSlate"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNURUaFVPTHRMUnJHU0JUanMzTWYzNnpSclQyb0tGdEdYdGlBLXFzekwtemZFbTM1R09qWHV2VkQwa3IydFc3dFdSSF9OM1FsVHVmbExWVk1WTUJMbU43TXp0VzVfSTM5QjJTa3p2SnU0MUw0TXk2Rll5VEJxc1djQ0kwckQ5Z3ZoTDBNNU1JWDE2bmc?oc=5",
+          "published_at": "2026-11-28T21:30:09+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "FIA President Leaves Russell and Norris in Awkward Smiles After Qatar GP Qualifying - MotorBiscuit",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:29:06+00:00",
+      "summary": "FIA President Leaves Russell and Norris in Awkward Smiles After Qatar GP Qualifying MotorBiscuit",
+      "claims": [
+        "FIA President Leaves Russell and Norris in Awkward Smiles After Qatar GP Qualifying MotorBiscuit"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUJMYmhqTVdSWGZiLWtjLUZhcl9UOV9DeFFzaV9FMUkyVmlXREJzekplemZlRHlGeGpFVU5sT0FOcFJ2TmxvUFU1VGlEMkJMTnZpajF3LWdyanFzVjFqaFNvLWh3R0g4QUgyWkJZXzBTdjJVNzBJU1FKaXNjTURtMzdIcjN5bUwtV1g5VV9GQVdHSzJqRlp1Y2FGUmJJeGNPd2pTX29WZXFTU0dVYzh3RE1GWQ?oc=5",
+          "published_at": "2026-11-28T21:29:06+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "I taught them one by one to artificial intelligence (AI) as if I was raising a clerk at the custome.. - 매일경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-28T21:05:47+00:00",
+      "summary": "I taught them one by one to artificial intelligence (AI) as if I was raising a clerk at the custome.. 매일경제",
+      "claims": [
+        "I taught them one by one to artificial intelligence (AI) as if I was raising a clerk at the custome.. 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XcmNDaTRZMlYzVzE4RG5SSlMtUGtJNndZTFpTZ0tDdkxGdy1WdVdOdkF4MFFDalJJSU1xVG9pWGMwY1ltWjg3VEZHcHFDUkRFUnc?oc=5",
+          "published_at": "2026-11-28T21:05:47+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "George Russell beats unhappy Mercedes team-mate Kimi Antonelli to Qatar GP pole - Crash.net",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:01:30+00:00",
+      "summary": "George Russell beats unhappy Mercedes team-mate Kimi Antonelli to Qatar GP pole Crash.net",
+      "claims": [
+        "George Russell beats unhappy Mercedes team-mate Kimi Antonelli to Qatar GP pole Crash.net",
+        "Qatar: George Russell beats champion Kimi Antonelli to Qatar pole BBC"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTItajRPQUttLUl3SWVtM1Q1VXlNcmNzejBVOVhEOTJIblU2aXZTa0R2OGQzNHdHNG1WNUc2NHlfYXZXNXJvaWV6aXJqb19sTm1FSXRmVDcwMERZMlcycW4yWDBDM2RNbXoxWlhrVUk4TDBYSzZYR2Q2SnJKTWxKeGJMLWNsVnhoWE9YRnZ5Z2V2c0F0Sk4tMzM1QjZ5RzJpTzZzeQ?oc=5",
+          "published_at": "2026-11-28T21:01:30+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMkZFdG1SeXoyT3IxY19ONG5Lb0c4QndTeHRiUnBMVzFpQ0hXTEozckptQVJ6LU90RVkyZE5JOGcxSEFWYndKc2NnQ3FPbVFKOFR5MTczUFJyazBPVWRUT0lYWFh2aE1zZWpkQlV5RFpkd2VRa0NubFEybUhEQWgyX2owRGhNNmItbUhKeHhzMC1MenU5TGptYWloMEVqZ0w3N1Z3QlpCdzRQdjE0bFIteXM3eFRYYUtCR0VRVlN3NTdsYkJBQXZiQVk2S1lFREZkUDdXdUVaSktLUkNlekRRWnU0RlN4dzlKUjBrQ3VQbmZ6dw?oc=5",
+          "published_at": "2026-11-28T19:17:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Russell hails ‘brilliant’ Mercedes in Qatar and celebrates return to pole: “It’s been a while” - Grande Prêmio",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T21:00:00+00:00",
+      "summary": "Russell hails ‘brilliant’ Mercedes in Qatar and celebrates return to pole: “It’s been a while” Grande Prêmio",
+      "claims": [
+        "Russell hails ‘brilliant’ Mercedes in Qatar and celebrates return to pole: “It’s been a while” Grande Prêmio"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0RCRTNRaXVIZFBfaG5sWnQyeXQzRWdVc3Itb2JyZ0NkOGg4TGt0UC1TU3lWQnZlNEV1WjNhSUxqMGMxS1RsRG1wU2RVTHZsZ0twSkNIRXROTno1UG52RTRSNC01Y0V3c3BhYThkYi1iRFlBTzB1QjNqUXBjSnN2MHdJOEFxcVdlb2hMZ2MxTF9ERzFoYmVMa3Y5aHh6enBvQzhudUlGblZVY2tEUnF4Um01N3lnUE1OR3o1UQ?oc=5",
+          "published_at": "2026-11-28T21:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "George Russell secured pole position in the Qatar Grand Prix / The Briton outpaced his teammate Kimi Antonelli - Informat.ro",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:49:51+00:00",
+      "summary": "George Russell secured pole position in the Qatar Grand Prix / The Briton outpaced his teammate Kimi Antonelli Informat.ro",
+      "claims": [
+        "George Russell secured pole position in the Qatar Grand Prix / The Briton outpaced his teammate Kimi Antonelli Informat.ro"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGhFTmlaYUQxa2xOY0R0NFJ5VVl2bWNscF9lTm1sT2RXTGQ4bTB3M3Y4TV9lUGZJenJ0c08yVDI3SFdKVGJGNUFiajlfVEZPVzRueHVaQ05XX3IwY3Fpa2poSUYycWItdjlTNkZFdzNHOEdMMUpHX2JfZ3NUX0luY0otQ2pwQUxFYzdnNV8xVVJoY01CN2c?oc=5",
+          "published_at": "2026-11-28T20:49:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted - ESPN",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:40:00+00:00",
+      "summary": "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted ESPN",
+      "claims": [
+        "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted ESPN"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHB5eU1TZDlhRHN2ZHcydlNmSFZCWFBWSFltLWZLYWVMenNIakpoZWhURTRaWXhOQ3Vza3VFaElfNVlHSllNb1lFLXFtNWhTQlVoUmcxR0VpZWdoSUdsMXBoMGk1cVZVUWJmelRfU1o1TWU5N1dDNmgwaVdEQWhLbEhKR21pUWFQQzlNTmxiMmttekFTLVROR3FMbE0zTkhGQ0hKOW1FWjhYczFGdkE?oc=5",
+          "published_at": "2026-11-28T20:40:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Mercedes' George Russell takes pole ahead of Kimi Antonelli at Qatar Grand Prix - Anadolu Ajansı",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:39:48+00:00",
+      "summary": "Mercedes' George Russell takes pole ahead of Kimi Antonelli at Qatar Grand Prix Anadolu Ajansı",
+      "claims": [
+        "Mercedes' George Russell takes pole ahead of Kimi Antonelli at Qatar Grand Prix Anadolu Ajansı",
+        "George Russell takes pole at Qatar Grand Prix from Kimi Antonelli The Irish Times",
+        "George Russell takes pole at Qatar Grand Prix from Kimi Antonelli BreakingNews.ie",
+        "George Russell takes Qatar pole ahead of frustrated Kimi Antonelli The Straits Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2MwRE5ISy1zX2ZRM203a05pNlNoaEl1ZjVWSkxuRXl6TnpDdjFac2tkeXlqbXhPZFZUOUwzbmstN0p0X3c2cmRGNm9DaktJczFRV1RzemFLR1JJTmxrWlJzTm5GZ3NUSjl6RWJuWlNTUEx4R3Jac3pPU2hBR1Uxb05fNEZiaEVDaTcxOGVydkpmWHFVbVRrRE85ZWs1SnpMeFhYXy1PSzJxanhxZDhNejdteVRsRUZiaEE?oc=5",
+          "published_at": "2026-11-28T20:39:48+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnJmSHNxQ3JvQ1FSRVNWM0hvZEtUOS1iUXkzZV9zajd0WXNRbkE3ODZWWlJKdWdISjhDSmNOcU5NTkNqYzcwajN4TkdPX0x3Z25abVE1a2E0UG1maktuRHlCWE5OM3RReHZ6NVVWalYtb0Y5VjNxUGI0RXBUTVlBY2FtMVFrdHYyMG5ncWdzQUYxZTJrOTBRR3k2SUZpWG5XeEpvSnRxUWgtRVd6SUdV?oc=5",
+          "published_at": "2026-11-28T20:07:09+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGhJTTI0Y0JKM1g3V2dmZGlBa3AzOG5abXJPcC13YnVaQUdZNmVXbFdqMmdtcmo4S180QjhhVjdwZmIzZVFIRWp1bHRudjNKN2VuS3FKY1NULUM5dHRDNGRHMXJZTmJQVl9qUGJNNXF4a2o3TzBfSHNLVURzaFVZTXlQMUNNTjZlU21BTkxhbGF3cDZGQ1l3UG9aZGNpRGt4amhaamZJT2hvS2RFdTQzbkFR?oc=5",
+          "published_at": "2026-11-28T20:05:41+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2VaZmRoaHFIb3Z0UENBdlZaYlIzcXJjYmluNnRORy1RTms3UTNtV1VWdjZTVHF3M2JNSzN3NFFlcHo2eC00R2NJVDkzYTF4N0h4ZmpOdzJHVy1FelVYQmxmeDZla3JKS1QwNldiYnM4Zm50d0tra25OUERmbUZlb3NUalIyU2d4RXdwRDVSQkt2QUludXhObVFoenA5QnhmWWdJ?oc=5",
+          "published_at": "2026-11-28T19:37:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli reveals reason behind Mercedes qualifying frustration in Qatar - PlanetF1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:39:01+00:00",
+      "summary": "Kimi Antonelli reveals reason behind Mercedes qualifying frustration in Qatar PlanetF1",
+      "claims": [
+        "Kimi Antonelli reveals reason behind Mercedes qualifying frustration in Qatar PlanetF1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1pYaDlidTFJRTAtTnJBeU9JRGd0akdTOWR5a2V2ZTNyTksxXy1fY2VOYTJWc2FJRjBYRG00LUtiYjVsTUFVYjhXRlpDTm9fdm1XRy1YLTNUZFBCdURVNHJyZ0RNVzVmT1JUVm0zT2tCeFhXdnltYnpOOXJxcVdUSEQtSC00c2I0TWZFbE5HSVFwRGNEbzFnQkJCVDhva25PaHc?oc=5",
+          "published_at": "2026-11-28T20:39:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli, Qatar GP 2026 – F1 Photo CC800438 - Grandprix.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:22:29+00:00",
+      "summary": "Kimi Antonelli, Qatar GP 2026 – F1 Photo CC800438 Grandprix.com",
+      "claims": [
+        "Kimi Antonelli, Qatar GP 2026 – F1 Photo CC800438 Grandprix.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDZoUWNKQ0Q5SlEzaXZlTmIyYXRNQ2RCNkRIUlB2eTVEaVFOMlNMWWJ6Qm8tOUp1bUh5a0RGM1JsS21INDdWM3VrcDNld0owWU9MY2FaSXNUWkttVUdHeFAySmhsNTd1RFRlUzdfcFFOUi0tdGFuUVl6SGpQZ2xISGZYMlhEbUFtYUFzVmhYLU9rVWR3SmQ2T0k1bXlKeVU?oc=5",
+          "published_at": "2026-11-28T20:22:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\" - Motorsport.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:18:44+00:00",
+      "summary": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\" Motorsport.com",
+      "claims": [
+        "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\" Motorsport.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0x0N0NmZzF1VHRrU01UNE5COEEyWEh1eDJFMGdEVkFpbWtJV0V0X2hQdWxPUE1DZHhwMzVmTjZWZ0p5a2pHRnZrT1JTYUY4NFZmdlBGamFkWXhidG1hU19PQ2dYZlpTT0EwMzJCV2FJbFdLWGN2MFBodmp4dHBpSHR4cGliMFJFSk5vSHc3WFdrRkVtcXZvT0hMU1Zjd0xwN0NZZ0NhZjlkVFMxRmhzX3NsNlQtX19YVGtDMVR5dGI4SGVXR3E5NlM0NWV5S1J5X3lzcXhxS1AzNkE?oc=5",
+          "published_at": "2026-11-28T20:18:44+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Mercedes boss Toto Wolff reveals reason behind Kimi Antonelli's furious radio messages - SPORTbible",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:15:32+00:00",
+      "summary": "Mercedes boss Toto Wolff reveals reason behind Kimi Antonelli's furious radio messages SPORTbible",
+      "claims": [
+        "Mercedes boss Toto Wolff reveals reason behind Kimi Antonelli's furious radio messages SPORTbible"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakhhaGthR0JXbkY5X0lFUXFJWDZ6VG9sb3ZRbU1xaHRRZHlRQjdoTmMzWFR1eWpCXzdCOGRWa2hDa0xuVF9mVXRIZEtqcFJuYVBhUW9YZWRGVjd5ZlQzSkU1LTQxc0d6aWFWZVd2Ukp4TVVzRk90VUdacGwtR1pTeHZkdVgzd3hHYm52NktTY2hIVEhteUVBUlIwSHRid0xYRndueVdkR3N6d0w2R2laSjB3MnNtOWRfVGJuMmpIcF9oV0FHcU9FdTBCNjU?oc=5",
+          "published_at": "2026-11-28T20:15:32+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli, angry over the radio: “If I ask for something, please do it” - SPEEDWEEK.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-28T20:13:21+00:00",
+      "summary": "\"If I ask something, please do it\": Kimi Antonelli's angry radio after losing Qatar pole to Russell Motorcycle Sports",
+      "claims": [
+        "Kimi Antonelli, angry over the radio: “If I ask for something, please do it” SPEEDWEEK.com",
+        "\"If I ask something, please do it\": Kimi Antonelli's angry radio after losing Qatar pole to Russell Motorcycle Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1hUcVhyMk5UM0FKLTlOc01vVXZ0OXZ4N3ZxRDN3dGg2RHg0Z3duUmM3Y2NFMmp2UEUtbG50QnFuZmxjZzJsUWItbkNIU3Z2Q2hFTFNteURrX1Q2R01hTnJlNUg0Y2dSU0NyS200QXZNY3U5M0QteTZSOGFSUkhsUkIydFRYLTVzLXZEd0x6TEQ5WFhCUV9pQU1TWGdlQQ?oc=5",
+          "published_at": "2026-11-28T20:13:21+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0QycjZFZE9ENkFBMGJVUGdWQzh0WFprOGFVUE5uelpCUFhhb1BzTmgzQ3RNTnhUVWNaaE9KVzl2cXFzejVaVDVxd1JleXdvUk9mb2ZyZzQtZWExSlByQnFtY1lLbmlKWVJBNUgtV1BhcXd5dXBUMHBrQW81MWd3RUJCYWpfWHhGN04xeHJoeUQwaXBSbmVTTU9Pb3E?oc=5",
+          "published_at": "2026-11-28T19:30:49+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
