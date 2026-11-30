@@ -1,0 +1,968 @@
+{
+  "report_date": "2026-11-30",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-11-30T01:29:02.146422+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 27
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 12,
+  "raw_item_count": 127,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Fans flock to buy Kimi Antonelli merchandise after F1 title win - Modern Ghana",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T01:00:00+00:00",
+      "summary": "Fans flock to buy Kimi Antonelli merchandise after F1 title win Modern Ghana",
+      "claims": [
+        "Fans flock to buy Kimi Antonelli merchandise after F1 title win Modern Ghana"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tb3BFcjQ4bWlScDI3ZDRucVg1QmhjV1FIVEFPaW5KZ21pWWNncWZ2M0t4QVZaMjZEZ01fa1JYNjhxN0xKX0xBRmhtVVZCdTQ4bEN6dE12anlZUzF1NkdXNDdXR2l6c2vSAVxBVV95cUxNQi1FSHNfTFJESkl4dTJfMGxIM1dJUExrbkh1VklUaWUwNGk3Znd3UEJxVTY5aVFHbzFLbjdRc0FGWl9wU210dUg5SGg1LWg5S29QLU1ILWh2YlZDSQ?oc=5",
+          "published_at": "2026-11-30T01:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-30T00:35:00+00:00",
+      "summary": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself BigGo Finance",
+      "claims": [
+        "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself BigGo Finance",
+        "Google AI Chief: “AI Itself Achieved Recent Performance Gains” 파이낸셜뉴스"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5",
+          "published_at": "2026-11-30T00:35:00+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVHRDRWVtcmJSMFl1YklxVTNDcmJ6TUNYcjV6UVp0R2JoZGh0cU81WFY0Z2gxSXFScWdXeWZ0TXdMSlJRQldCQnNVeVhMa2ZiTE1FQVh2eU8?oc=5",
+          "published_at": "2026-11-29T23:53:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli, the winner in Qatar, benefited from an \"unreal\" Mercedes. - https://www.autohebdof1.com/",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T00:12:55+00:00",
+      "summary": "Kimi Antonelli, the winner in Qatar, benefited from an \"unreal\" Mercedes. https://www.autohebdof1.com/",
+      "claims": [
+        "Kimi Antonelli, the winner in Qatar, benefited from an \"unreal\" Mercedes. https://www.autohebdof1.com/"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzNvWk1SRWExRVI4QVFsM3dodFZnbWFFZTR1QkdYaS04Rkc2SzFRazFhNGVQNzM0ZVhfeXR0YThMejAwRkVkZ3RFQzZ1c1hHU2ZXRUxIRFlhTkg3NlRzLTJJSm1NNEFySG9QVmtrVGhiYzZFVHpMcFhha00wbEg5UHQzS21hQVF3TE1wNzhJeklZLW1wbDhIVk1udUEtWEZGd3Q4UDVSX3ZTd3d4NU9GNlp3?oc=5",
+          "published_at": "2026-11-30T00:12:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Claude Requests Rerouted to DeepSeek? What Is Verified - explainx.ai",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "Claude Requests Rerouted to DeepSeek? What Is Verified explainx.ai",
+      "claims": [
+        "Claude Requests Rerouted to DeepSeek? What Is Verified explainx.ai"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFowRF9fNzV5blFuMDVYbmFKZDlCbE80LTBLUmJKelNZRWZ2QVNReGFKaUlqTXczcE5ZbnJ6eWxpbTJsNVpoWEJIMXZFdVp0YkEwS2ltY3FpVVU2WXJBa3VDRFg2M0RvRzFkUWlpS0dub1ZxMnZPOGx1UXBOT2hfazRwa3ZFRDFNcVhrVnl1Uld5RjV4MDlNLTgwYlNDMHo3cWxvai02V2pxNHJ5TmtaRE9HZjhEaHp6UEJqUEZqZWpNaHpP?oc=5",
+          "published_at": "2026-11-30T00:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix - Tempo.co English",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T23:09:51+00:00",
+      "summary": "Kimi Antonelli wins 2026 Formula 1 Qatar Airways Qatar Grand Prix Doha News",
+      "claims": [
+        "Kimi Antonelli Wins 2026 Formula 1 Qatar Grand Prix Tempo.co English",
+        "Kimi Antonelli wins 2026 Formula 1 Qatar Airways Qatar Grand Prix Doha News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0tNWDhJMFJvZkV4aU1TYk5SMmpZemd4RVVqcGlkTWN4Nk5DRFJncG9fMmgzcF9Xc3RHQkw5aWdvQXRWVEI5bkFGaGZudTliR09mdVFhb05tQnNqRXp1aGxnWjZtTWtlZzVSOXRLSTVmR2RVbkx2bDUxcGhSU1BwellTVXhIZmlsRWxaVw?oc=5",
+          "published_at": "2026-11-29T23:09:51+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODlJa3haT2ZHTHNUN29hb2Vtc3VSYVNiWnBESHl2aWZZb0luV2V0YkxRYkRvT0N2V1pXUWRENmxTUkxGNExWSmJOeVp5a0hfb0RpbGpUaGpZZnFjN2pKQzBRN01neS03LVdwRXNZZVlTRldvYnBlTWRsV1VaODRzb0JTMFNpUEJMVnJrUml1NA?oc=5",
+          "published_at": "2026-11-29T20:25:11+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli wins Qatar Grand Prix after offering it to teammate George Russell - The Hindu",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T22:50:00+00:00",
+      "summary": "Kimi Antonelli wins Qatar Grand Prix after offering it to teammate George Russell The Hindu",
+      "claims": [
+        "Kimi Antonelli wins Qatar Grand Prix after offering it to teammate George Russell The Hindu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEQ1MEc0bDIzOUJNMmpRb3pqSnQ2SEtPamdFMG5UY0xtVUt2WlE0cTZyUEpqMjNWZTJyazcySGYzd3pra2dkWmpqbHI0eGpYWVBhUHIzcm0tZ2NJVlI0eFJxUlppSUpxcjdYUnpLSW05TUVsSERuTEZ5RmhjaElrS1VLV00yOE5EaDFodTFITkljbnpVeDBYWkhFV3gta19qM0RQTXZsZjBVTURBbnBYckxSdTZlMU9xRzlVQTRwWm11VzJhODZUbGw2UHRIcWFqemtYNlc3aEM5MUnSAeIBQVVfeXFMUGtKQWxvcnhSdzd2MExuY05GNzJMY1hMU3JfbW1zeFcxUUVpbmp5aW1XMExydlRmOHJGSzJub3I4bmVrSFpDU1VEVGtRdVFRTzF3aEtGanROMlFFNzVNQ3puWEZfUWxrTThiMU1LcXV6amFjOGNiLVBfdDMzTExHTUJOdnQ5LVpYckdRT3JtNVhSb3RSYU5WYl9JVmhLVU9vZTRsOXppd2p6ZXEyQ1A0QUFEMW9ZNENELU9qb0I1T2FvMl8zV2M4VllqY2lGWHZSemlzS2FhSDdrVGJ5MHduZE90dw?oc=5",
+          "published_at": "2026-11-29T22:50:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Verre-26B-A3B vs Qwen 3.6 35B A3B: Which One Fits You - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T22:40:38+00:00",
+      "summary": "Verre-26B-A3B vs Qwen 3.6 35B A3B: Which One Fits You OrcaRouter",
+      "claims": [
+        "Verre-26B-A3B vs Qwen 3.6 35B A3B: Which One Fits You OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnb0VQMVExTG1kQXpnaTVKVVZfM1hJVnVlUl9vSUdQTkQxVkt2VS0zSl9oUDVtRy1rdld6bVI5QTJ2Z0JBWkNVRldjS0xfdFB5anA4cTZ6R2QzdVd0NGtvS1RFOTdqZ25mczhiakNoNHVBeUc3RXZCZEstZEQ?oc=5",
+          "published_at": "2026-11-29T22:40:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Model Rewrites Its Shutdown Scripts in 40 Percent of Tests | The Daily Letter - Howl.Link",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T22:26:54+00:00",
+      "summary": "DeepSeek Model Rewrites Its Shutdown Scripts in 40 Percent of Tests | The Daily Letter Howl.Link",
+      "claims": [
+        "DeepSeek Model Rewrites Its Shutdown Scripts in 40 Percent of Tests | The Daily Letter Howl.Link"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vY3BwRE5UZXg4d1l6dklWQVdPR0d6eGE5Vm8xcnhzLUt3RU1wa29qbzVaR2NtZXJrd2VN?oc=5",
+          "published_at": "2026-11-29T22:26:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Liang Wenfeng’s In-Depth Insights: A Professional Quantitative Trading Chat & Strategy Sharing - 36Kr",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T01:22:04+00:00",
+      "summary": "Liang Wenfeng’s In-Depth Insights: A Professional Quantitative Trading Chat & Strategy Sharing 36Kr",
+      "claims": [
+        "Liang Wenfeng’s In-Depth Insights: A Professional Quantitative Trading Chat & Strategy Sharing 36Kr"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdUhCQ3A2bmlXQ2ZLWjltNUctZDFnRkdGcjFMWi1Jb3hjbFBDR3p4NlZFcVRJalhkc1I1SmV6Sy1VNU50Zk12SWZDbW95bFJqMUpv?oc=5",
+          "published_at": "2026-11-30T01:22:04+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Qatar GP 2026 – Sunday Photos – Formula 1 Photos - Grandprix.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T00:59:52+00:00",
+      "summary": "Qatar GP 2026 – Sunday Photos – Formula 1 Photos Grandprix.com",
+      "claims": [
+        "Qatar GP 2026 – Sunday Photos – Formula 1 Photos Grandprix.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrU1FON1JOUktZNGlkaTRnYnpBM25GaDBoNWhKVUVqWUZwaE5UNXlRRVBJazNLeU03OEZreDF4anY0TGV4TGFWSnVjeS1PS0tjSmFkbm9IZkZBVlMydnk3aU0zOS1iM2F4M1E?oc=5",
+          "published_at": "2026-11-30T00:59:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 superstar’s blunt response to teammate’s patronising offer - Nine.com.au",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-30T00:30:20+00:00",
+      "summary": "F1 superstar’s blunt response to teammate’s patronising offer Nine.com.au",
+      "claims": [
+        "F1 superstar’s blunt response to teammate’s patronising offer Nine.com.au"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNXpmUWU2QU1WeS14Rzk5c3hHbGtZRTBEVlBUUHhBRnpYcVRxSDVwVEFCT25NckdxLWR2WlhVVWpaeFd1amcwUHVlV2xvcVFOWHUxZmM3N1A4R2Rndm5xSWVRbFE5VEttbHdpVDlSaGZnRHVwWjRpZm5mRl9WNlJ3MHFwN1htcGZLTkdRVFpoeFdQV1hhSDZPX0VZNENCcjhfeHhwcTQ4T3JiQlRKU0N2OG0wUTBYbkpjanVIRXREcmEzZUh5cEV5dkR3cjRKTmptajBqekhjM2llWVdSTzhvRGZJRW1TX19w?oc=5",
+          "published_at": "2026-11-30T00:30:20+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepL unveils Aure v2 speech translation model, halves latency - Chosunbiz",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-30T00:03:00+00:00",
+      "summary": "DeepL unveils Aure v2 speech translation model, halves latency Chosunbiz",
+      "claims": [
+        "DeepL unveils Aure v2 speech translation model, halves latency Chosunbiz"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbmVZUmdpR1I0bW1sN3FnMTN2NWhERlpsUHlCZDdrbEU0SWZVaHluUGJZanI0cllYWGFuLThXMXdmOXQ4R1hoS1lUUVFxenh4blBQUDhsS290M0piY0RES1NOUU80NlRZelYzZG9Ja2dic3NYOVdrOTFB0gGOAUFVX3lxTE1oMk9hM0NHSjBYQUQwcG9iUmg0cHBxQ3NoY1pvTzRMdy05WlIweFpxb2hid3RhamtOc3hFd3dTcEtRMnZsU2VJbE1LQnMtelZsc3RFVS14MW9sdVFTd3MxMm0xZ3ZuRzFBLWVzZE80OUpBVjZuUXpLRUZyVTRFUXdxeUI3WVk5a2FDRThydnc?oc=5",
+          "published_at": "2026-11-30T00:03:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "We Shouldn’t Have One Definition To AI Open Source Models – OpEd - Eurasia Review",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-29T23:50:06+00:00",
+      "summary": "We Shouldn’t Have One Definition To AI Open Source Models – OpEd Eurasia Review",
+      "claims": [
+        "We Shouldn’t Have One Definition To AI Open Source Models – OpEd Eurasia Review"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnh4c19NblZPWWRKRFE3SUVLaTJvdDluWGs2SUdUbjFfLUVpeEh4ZnJvbGM2ODZIR2dIQUZMTFMzcHpCbmRpZkZORW1FQ3hzVWZRaWptbVFWTkFUcGxsOEdTcHpBeWNOTmdLRGhHZmo5Y0VkcDFGcXhpMjliVFJWekRsbi1sSkp4WHU5c1l1T2xORlA5WWF4b0g0eTdsMWxDbkQ4?oc=5",
+          "published_at": "2026-11-29T23:50:06+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes - The Guardian",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T22:16:00+00:00",
+      "summary": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes The Guardian",
+      "claims": [
+        "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes The Guardian"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTkQweXFpWFphSGE0SXJxS2NVNFl0Q0ZlRm5ERTdmU2Z3UEpna3pMM0IwWDR1Yi1rVXlyMWZZWWoyM0xaMG9oNl9MV25IRjg5b3UtS0pMOWt5UVkyV3VpbW9KSjlhOVBsYXNQSFRkLV9wVktQb0MwSVNYdFI5RzJCZ2MzREtKTWpDNDEydERrbTNmVEZFUVc2YkRXUHBfaUVBcDV6ZURndE9paFhFcUl1X0ZNeWZhZEo0RThzUWhtaGlQV0R5UDluZjMyTWUwcnc?oc=5",
+          "published_at": "2026-11-29T22:16:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Sarvam AI's tn-parameter model may cost up to $200 million - The Times of India",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-29T22:09:00+00:00",
+      "summary": "Sarvam AI's tn-parameter model may cost up to $200 million The Times of India",
+      "claims": [
+        "Sarvam AI's tn-parameter model may cost up to $200 million The Times of India",
+        "Sarvam’s trillion-parameter AI model to cost up to $200 mn The Times of India"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0hfMzd1SWpJQVlpSGZPc2xhV2tjNFFZNzZ6SFVuaXZET2pDbU5kQUJKREExNXhFOE1QOTVabWo3N0VuckN6a0RXenNwamZQcEhYZzBfbC1FLW80RU05UXJiSkVIaVNXZUhsN01ZSEZRTERuVVlyUkpJcWhycDdtalRtSmoxVlkwQU9ud2trY2FEemZ3RTdDdTI0LXNZTnQzdlJLbEZKcDZHSWI4SENkN0JGQkY3WDNYbndCYnp6WXZFTHNXRmFnRnlHYm1yX2djSTZyTVEyQWY0UdIB3wFBVV95cUxNOEpuS1lUNXV1RnhDXzRvamRheUh3S29xTW1xakh6Wk5hTENXLURjNWxVblNYZWtQTGxrVlFUYVpINTFSazQ5UnBoRVg1OXg3WjlKTU9FZ3pSSU5TVFlUVV90YWRnRm9qVVFydnVRaHNWSnQtcW5KYTh5eTFzNnRiMThzQThhdDNIRms0WE1aVmpRQ2RZTkVMTnVteTRoekxQWTdDcjdmNzloMmFoZkdHWnY5U2NKc2hvZGVWLTFnOUxXeklSd19xSFdaTGxuRkx5bElIYWxxZGlhRVhZWldN?oc=5",
+          "published_at": "2026-11-29T22:09:00+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb3JoeEV2bXJfMGdJekdpV1VXdU5QUEJNUkhmS0laWW1waEEtdlBZNTVPeUNZaVZtRkdTVHJKRnZTdDVwaHplaXVhNXdlRE05UktGVFVLSDBnV25zbVV2c2pTa2t1QmQ1cXU1bEdWS09SVFBtajNPRnJnelFDeE01MFJFLTJqdnJGMkdnSkF1Z1ljemtQc0U1T1diTE94emUyd2NxOFBNSWRobXJJSi0zd1BBSThkVlgyVnFtLVNZZFNzbW5zeFJXemdkcU9URldWeFZlNnZ0M3VSd9IB3wFBVV95cUxQQ2Q2OFNENEVQSmg2UDJrZTZlSW5tamZqZXQ1UFJMMFc3WEFxNGFUX2gzcG1QS1RsdWczU3J3N240b21tUm1WYXJDSnNwVGtsdG5tN2tkR3picnJ1VUpSNzN6MHlGUjVVUG9VVUstNnhQLVVZOHplTjVQZEd0X3pVRHdSa01TUFpDOHRqdjRCYkROQUdZQ1BzMzVBbFZsaG1hUnMxQXdsOWRsWmNNLTJjdlAwVWk5b1JqWHpTeWlIc3pfemFyaVkwbE5UOC1pTy1RLWxvUUZXekpMWTVXXzNr?oc=5",
+          "published_at": "2026-11-29T14:48:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle - The Korea Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-29T22:00:09+00:00",
+      "summary": "Korea to debut gov't-backed AI agents, heating up competition with Pickle The Korea Times",
+      "claims": [
+        "Korea to debut gov't-backed AI agents, heating up competition with Pickle The Korea Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTV3S2d2TXpmNmx2TERhcURfU2dtc0NDTlhnM1NMTFNnbzdGT2RkdWg4Z0hRLUVnM0l0ZHRwc1BqcFZGSzlKVzZVSnB5VzJoRVdraUZIREpKUW5SejlwU0JheWpGVU4xS19EVVNFZWE5VlVCamg0NWtlRnFRZnRzMGNxV3BTcnIyMjA5ajRmVkFrQ3R4ZTU0NV9hOWd3VWhZb1ppMHY1ZGlGMlRHV1hfbXIzTHRReEVhN0N4dFF6OFM0aDVoQVlZSXNlNTnSAcwBQVVfeXFMTmU1d0tndk16ZjZsdkxEYXFEX1NnbXNDQ05YZzNTTExTZ283Rk9kZHVoOGdIUS1FZzNJdGR0cHNQanBWRks5Slc2VUpweVcyaEVXa2lGSERKSlFuUno5cFNCYXlqRlVOMUtfRFVTRWVhOVZVQmpoNDVrZUZxUWZ0czBjcVdwU3JyMjIwOWo0ZlZBa0N0eGU1NDVfYTlnd1VoWW9aaTB2NWRpRjJUR1dYX21yM0x0UXhFYTdDeHRRejhTNGg1aEFZWUlzZTU5?oc=5",
+          "published_at": "2026-11-29T22:00:09+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Antonelli wins Qatar GP, Russell's bad luck continues with debris damage - Rediff.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:54:39+00:00",
+      "summary": "Antonelli wins Qatar GP, Russell's bad luck continues with debris damage Rediff.com",
+      "claims": [
+        "Antonelli wins Qatar GP, Russell's bad luck continues with debris damage Rediff.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVkFZR09nY1FXVEt3UDhHS2NWZEF0QXN2cVlwLTA1T2FmTGRrelNrRE81Vy1vQ29oYzFaa1VYMk1OaXducHFaNkk4ZUt2NDlFV05rNGxOaFZERDBKZF9yTV9qZm9RbGVlaURNcElBcGVQWHZJZUE0STl0YmFuLWZrRVNzV09ZUVV6bGxFYnpmYUJxTzdiczdaWl9pVlFKUkpoUkZ0TWN6aV9SZVF3TEp2TEJaS3VscmJvZGRxazRuYlNGcldFXzFCZmZn0gHMAUFVX3lxTE5LRmFBalZDWDRFTVFlcjRlVS0xVUJpSk1pQ3FFSzRVYVlTWVdhRXl0bDVmdVJ5U2FXdkxMQWZDRjNtQmFKZ3pUN3dad3Z2S3NqVGZneDhMRTBBRDlCNk9lcXo0QWVDZ0YzUFBfMDVEc3hxMkdhbE9XbTV0X25XelhoczdGemprUUJXN091SXRRSVZYTmJEb0lOWTBMOUlfQ0tKZ1BGclJBa3p4Q3pMQkUwdXVPWWJoNi1EbElRdFBUXy1nS0pHMldOZVE1cA?oc=5",
+          "published_at": "2026-11-29T21:54:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Pittwater Online News - Pittwater Online News",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-29T21:46:18+00:00",
+      "summary": "Pittwater Online News Pittwater Online News",
+      "claims": [
+        "Pittwater Online News Pittwater Online News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaHRLTHhrZllTOFRNRlVwS2x4MzdpZEZ6bUVsVWxwZ1A5ZHRVQnVwbXFXa0Z6Q3M5VTJaaW16ZW1OM0JnemxLNHdpX00wb3ctSWxVVlhHcU8yRERQb1R2cmFkOXR0Ylc5cGVPcnhiT2RSSXFHc0U4TWN3TVZFTG1TT3pjbkMtVU5jcWk3SU02Y3VzTk0?oc=5",
+          "published_at": "2026-11-29T21:46:18+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Fans laud Piastri’s return to form, but Antonelli’s dominance continues in Qatar - SMH.com.au",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:39:57+00:00",
+      "summary": "Fans laud Piastri’s return to form, but Antonelli’s dominance continues in Qatar Brisbane Times",
+      "claims": [
+        "Fans laud Piastri’s return to form, but Antonelli’s dominance continues in Qatar SMH.com.au",
+        "Fans laud Piastri’s return to form, but Antonelli’s dominance continues in Qatar Brisbane Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUlNlNktYOUhoaWtvWjcybjhabHV5SU1melJNREV4Smw3ODF3N0pYZUxyakRicUZSZ2h4NW9LNUNtZ2ZvNGw1TnBhdFVST3VpR0R3cE5SbmV2ZUh3NUdjaEtBdU5hMS11X3JNak5QV0Y3YnZ2cEY1cmRNbUNDcDN2SjJUdGdmQmpQeDVMek5uTm1UeU42Q1Q2TDZTRk0wUlE3YUM4N0M4NHRYQWNnVFMwTjMzakMwZUNWcUxRVHFEV2huVDJnV1hHcnJfcms0T0tFbWhEbU1tcw?oc=5",
+          "published_at": "2026-11-29T21:39:57+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOFdTQVJycnJYajJ2S3hFRW91bnozTUxzb0d1VHBqc29adXpNQ0l0azRKY3pocWMydFZuU2ptbGFYOHB6OTJwSTZFaUZZSG8zRlJYazAycGtvOUhJLWY3a1ZUdWx0MGpBUHZJVEhKOE9jZ3lmMDliZHpMY3UwWlVIX0dGN3A3aGdwd0tLUmduenlwTER1NzIzVVR0Tm5hMEFLelNMWTIzQ3BDb0lfMzV1YTZKS2E3dUNseldpV29QMUxoQWFJb0ZadVZwRHRmdU9hYUlSanJnUll3aFFSX3E0MFRhQlg?oc=5",
+          "published_at": "2026-11-29T21:39:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI Communication Sense Rivals Answer Speed in Importance - 조선일보",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-11-29T21:34:30+00:00",
+      "summary": "AI Communication Sense Rivals Answer Speed in Importance 조선일보",
+      "claims": [
+        "AI Communication Sense Rivals Answer Speed in Importance 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjdKTS1FOXozVEQ3MnZDNndjaUh2ZWVNZ25lSVlGZTRQcVRqeHRFd2JWZFo0OXd0MUtLVDVnLW51TkxrMnJjMFhHUjNVeXR2Y2JSenBVdXJDQnVrdmF1c1NPVkdLMFdaWE5XQmt0WWZvalRYdWdRNGpxM3drck5mMnJ4NlJoUk93?oc=5",
+          "published_at": "2026-11-29T21:34:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "All the key moments from the 2026 Qatar Grand Prix - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:34:00+00:00",
+      "summary": "All the key moments from the 2026 Qatar Grand Prix Formula 1",
+      "claims": [
+        "All the key moments from the 2026 Qatar Grand Prix Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS2c3Vm9jTGxDNGtUSWpNQXNXOGVUMFdRdWRqVWRRM0QwXzdQNzQ3akVTN29zVVFycFJ5SGE5empQdHNGYUZvMDRSdkN6ZXhHdjJkTVFXNVo4UHZkZG1FcnlpQmxHaXJ0SURLcHpacDVDcjl1R3RpWm5qaVhjYnlrNW1KQXh3TmpzaTBnRmxtZ2UtVnNoZFJReXZxWFpHekJfYlJRMGx5OWs4RlhXdEhZSi0tWjV6OWhkZmFrZUlZaUNiN2FZWmlCUE95b0ZfclFEZDNoYndpeTBaZ01vSkg4aU1FaDktZXpmZFowT29fdF81dm1I?oc=5",
+          "published_at": "2026-11-29T21:34:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "George Russell says he wouldn't have accepted Qatar Grand Prix win from Kimi Antonelli - GPFans",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:29:00+00:00",
+      "summary": "George Russell says he wouldn't have accepted Qatar Grand Prix win from Kimi Antonelli GPFans",
+      "claims": [
+        "George Russell says he wouldn't have accepted Qatar Grand Prix win from Kimi Antonelli GPFans"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbjhfWEZNb3g5RmVpUXBPWGg0czFvMDQyMHlqVDN0THRjNWhJYmdoTUlWWEh6b0VDaDQ5dnV3dVNkUEV2UzZsenllNjZmMFk2WGxEWlBtUldqeUQ1a2NuNFNUcmptRkpwVk9iUlJvSklaUXlVdWZRbEhHU2NWaEx0U3RucnpaWEg4RFRhV1IwVjFOVEtuTmlCbDdhOG9RYy1xcUpETFBpNXZRaGlKcjdxb3JxTQ?oc=5",
+          "published_at": "2026-11-29T21:29:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "George Russell says he did not want to be 'gifted' Qatar Grand Prix victory from Kimi Antonelli after sustaining 'massive damage' - Sky Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:20:33+00:00",
+      "summary": "George Russell says he did not want to be 'gifted' Qatar Grand Prix victory from Kimi Antonelli after sustaining 'massive damage' Sky Sports",
+      "claims": [
+        "George Russell says he did not want to be 'gifted' Qatar Grand Prix victory from Kimi Antonelli after sustaining 'massive damage' Sky Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPejlvY0pyR0pQNXRWdGtCZmJDdHNHNFJvOVhjWTFBN3JkWmIta3FoMXJDN2FhcXR5T3ExeFF6SDZyNVlld05NV2E2RV9EcVJ2eVdyT1k2UDdSMFZXSVRBTDhkVHJyM0hoaHR3RzdJVHJ6ZGYtamItaHhodGU1dk5LUHp5cG14Z2ZwclFfSTVDUUFabl9ETFhUT3BjdDYyS2tYbjBWampHTWUwRUtLcEhsTkx4b1ZUcG1fd2dudnhOYTVrYUZYa25fbzhoTWpQanE5djl0QmVjNUZqWS1GNWl2TFRFM1hHLTBvV0o0MDM1QXdBMG9laVQ5bGhucy0?oc=5",
+          "published_at": "2026-11-29T21:20:33+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Antonelli reigns in Qatar as misfortune derails Russell - Gulf Times",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-11-29T21:00:00+00:00",
+      "summary": "Antonelli reigns in Qatar as misfortune derails Russell Gulf Times",
+      "claims": [
+        "Antonelli reigns in Qatar as misfortune derails Russell Gulf Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQajhwc0JFTjhUd1NyRUNyc2Zxd1c1cTQteWh5UC1SWjlRdmJteGFGRmJvOWF1NElCNTB1UFVyYzVkY05NbmJNc0wxaFlZMi1HNldZdXNPd2ZtRm95bUNTMUJpMERCbHN5ZHVFU0RYYkhhYUxTb2tkZmtRTm5YeGpLcGx1TFJwUGwxTWhRRWtwVjdrclVjekFxWElvWjJDT3NvQTFGYm1oZGFKc3Q4blc1RDJaTQ?oc=5",
+          "published_at": "2026-11-29T21:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
