@@ -1,0 +1,922 @@
+{
+  "report_date": "2026-12-02",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-01T18:00:22.079225+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "error",
+      "error": "no element found: line 5491, column 45"
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 60
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 64
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 136,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "claims": [
+        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "published_at": "2026-12-01T16:30:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "published_at": "2026-12-01T15:56:55+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "published_at": "2026-12-01T15:50:26+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-11-30T22:15:02+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "published_at": "2026-11-30T22:15:02+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Bringing climate risk into focus with GenFocal",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-11-30T19:25:53+00:00",
+      "summary": "Climate & Sustainability",
+      "claims": [
+        "Climate & Sustainability"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+          "published_at": "2026-11-30T19:25:53+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-11-30T17:48:41+00:00",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "claims": [
+        "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+          "published_at": "2026-11-30T17:48:41+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "published_at": "2026-11-30T17:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "published_at": "2026-11-30T15:10:01+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Just leave him alone: Kimi Räikkönen's second act deserves more credit - Motor Sport Magazine",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T17:16:53+00:00",
+      "summary": "Just leave him alone: Kimi Räikkönen's second act deserves more credit Motor Sport Magazine",
+      "claims": [
+        "Just leave him alone: Kimi Räikkönen's second act deserves more credit Motor Sport Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmVIaWk5ODlTcDZQSlgyN2pCcmJQSjlvamVJVXpWTDBCcWVTblNrbzI2WVIzSTJ2dWoyXzQzeHpjQVI3NllLTGpsb2dOZ0pWUFhVMGhOU3o3akxici15WXNJT1RBNHM4N2tnbWlnelRmSkdLS3o2SFE2Y2hJVnFETDdXR0dZSGVsZ1ZWZC05M0psSDk1X0RTTFlORVlobHZjcXVYamxWZF8tcC05WEhDV2pkZ3JIMVVBb2NGS2V1TnlpNUNaUmtpNWZwdw?oc=5",
+          "published_at": "2026-12-01T17:16:53+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The F1 Show: Should Kimi Antonelli have let George Russell pass him for win in Qatar? - Sky Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:30:41+00:00",
+      "summary": "The F1 Show: Should Kimi Antonelli have let George Russell pass him for win in Qatar? Sky Sports",
+      "claims": [
+        "The F1 Show: Should Kimi Antonelli have let George Russell pass him for win in Qatar? Sky Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVJWLUpVWGdULVhLbGx3YnJvZDRoZG9sU2lsNy1FVHA1QUQ2ODc3M2hvWkN2VVN0djhENzhvTndMTXJ3REhFMWxtTlp2QlZ1Q3k0Q01DTGZrUFNidDR2b1hIYUZpVGMyNWV4UEFiQlR4MGFaa3c0dEc2cUczWFJ1LXBudm5wUDZveTFYUk0yYk44WmFGbGJpTklEWDc1MEI3dE5GeFlZRzdpWlVzaEUtMGdDalVCSjIzRXIzYXVCdFFFNzVSU2c?oc=5",
+          "published_at": "2026-12-01T16:30:41+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Data: Huawei Ascend Earns 37% of Nvidia per Hour - FourWeekMBA",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:30:27+00:00",
+      "summary": "DeepSeek Data: Huawei Ascend Earns 37% of Nvidia per Hour FourWeekMBA",
+      "claims": [
+        "DeepSeek Data: Huawei Ascend Earns 37% of Nvidia per Hour FourWeekMBA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVU9ub2dXdUl2LVFmX0JOSXAwVGlSMmUwY0FzUGk0VDBfNVpMdno4ZVdqYXhHSFVQcHJRelg5bFNmTDVfS0hKTzFMRW9iU2JPUmdDa3dJNWNhM0FhQ1NyN1FRZjZBYzg4YVIySTVGWEx6aVJSX2dwWGtzZEFieHRWdE5wWndqOENvM3U0?oc=5",
+          "published_at": "2026-12-01T16:30:27+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Every 10-win season in F1 history, as Kimi Antonelli joins exclusive list - Beyond the Flag",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:11:05+00:00",
+      "summary": "Every 10-win season in F1 history, as Kimi Antonelli joins exclusive list Beyond the Flag",
+      "claims": [
+        "Every 10-win season in F1 history, as Kimi Antonelli joins exclusive list Beyond the Flag"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOW9zdDktc3lMLWtPU2ZRUzNJN25LTl91QlQ4MTMtem00MFdDWmIxVDdhSURIMUIxbjFlakFUbElHZzVDamdrNEdTc0FpUnoxN1E1YVRsbzYwTVJTTTBBMl9WdlFLQ05kem9rUUNtZUlUVnAweUg1a1lPYi1SdWJTWnE5YVZ3SXBYMUNtVWRQZDlqaWFxamhoelp5cTRzcmtFdkNNbDQwU0U?oc=5",
+          "published_at": "2026-12-01T16:11:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "F1 champion Kimi Antonelli given permission to race alongside Max Verstappen at world's most dangerous track - The Sun",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:11:00+00:00",
+      "summary": "F1 champion Kimi Antonelli given permission to race alongside Max Verstappen at world's most dangerous track The Sun",
+      "claims": [
+        "F1 champion Kimi Antonelli given permission to race alongside Max Verstappen at world's most dangerous track The Sun"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1B5SlJELURZeXBtNmZMeTR1dVNfNzE0R1MwMkxJSFUwTGt4Sl9WNFJiaTI1MVB0cHZjQXdNYTZuUnN3T0RNZHZJcFV3RVRONldCcjhYZW8wOWFVTXF2Mkh0eXBiN3ZfVmFiWXZZcC16NWNZNFlIMUNKSmJXLWlwX01RWldYTEptQkotNW9ERXBVbXVybUpjZEQzdHBnYXJZb19YbQ?oc=5",
+          "published_at": "2026-12-01T16:11:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli’s hopes of racing alongside Max Verstappen addressed by Toto Wolff - Crash.net",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "summary": "Kimi Antonelli’s hopes of racing alongside Max Verstappen addressed by Toto Wolff Crash.net",
+      "claims": [
+        "Kimi Antonelli’s hopes of racing alongside Max Verstappen addressed by Toto Wolff Crash.net"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlJJOHZJWUJnRnA5US1iSVd0c2E2M201UFVuQXpCMmhwX3huV3BrQno0d0pFWEs5bGttYVhxMjdYSmRvTm5HN2luVkhvSHZrbWdPSy1BY3pKb1dzRW5wTEJXUE8ydDJSVldSS0FfemNlWDJNcVBsLVZVbklsLUdvemRaQ1NTQ3NPZVZaNzB2MF9UbHJrRTlCNUNwWjJackNYTmlETE53TEwtaFRxV2F6U2d5b0w?oc=5",
+          "published_at": "2026-12-01T16:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Step 5 vs Kimi K3.1 Pro: Three Sources, Three Speeds - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T15:34:38+00:00",
+      "summary": "Step 5 vs Kimi K3.1 Pro: Three Sources, Three Speeds OrcaRouter",
+      "claims": [
+        "Step 5 vs Kimi K3.1 Pro: Three Sources, Three Speeds OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yUlJhUm1BSDNkb19zWEdYSERETEF5eGRXdmRKNnlPd1EtMnk1UWpERkU3bHhiOGNhT1FBZkNyWDNEenBvUjhzTXBHeXVBYUZXeXltMFQ0THo1MWRZSV9BV0syUzc?oc=5",
+          "published_at": "2026-12-01T15:34:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Step 5 vs DeepSeek V4.1 Pro: The Model That Isn't Real - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T15:19:11+00:00",
+      "summary": "Step 5 vs DeepSeek V4.1 Pro: The Model That Isn't Real OrcaRouter",
+      "claims": [
+        "Step 5 vs DeepSeek V4.1 Pro: The Model That Isn't Real OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pMnduanE4cnRoQjNQT052Q293dXNkVlJlT3lfeDVNdmU0Y3ZnLU01cnAxMkcxX2ZIV0dpNU1YWjdQSDRJRnAzaDktaGNueFVMVnBvbkhvX3EyMUtaZ0szcG8xMWctNEdpRmc?oc=5",
+          "published_at": "2026-12-01T15:19:11+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine? - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T16:50:38+00:00",
+      "summary": "Was Antonelli’s offer to give up Qatar win for Russell genuine? Formula 1",
+      "claims": [
+        "Was Antonelli’s offer to give up Qatar win for Russell genuine? Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdzEteXptWk9mRzZaTWY3UE8zeHl5Y1ZVLUdEQXhOZ214QTRJOVZjS3g2dm5wN0tsdEZjdGI4WW5ZNXpzbUFRbnpROTVjUEpmdzVrQkFLZ1YwSDF6MmExaVRmaldzUmpzNnVnNnRuRjJSVDFQTjhhblFKbERrUE5pYWZ4U2IwQzdmWkJsdHFDaUFNRUo1VlUwZE1pa0VWa3NUNG9aUnk1RlhWdDB3RDNmenRCbGVzYjRzU1M2MUE0LUNSQUZSQWc?oc=5",
+          "published_at": "2026-12-01T16:50:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Zimbabwe trains 40 innovators in advanced AI modelling - Herald.co.zw",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-01T15:35:53+00:00",
+      "summary": "Zimbabwe trains 40 innovators in advanced AI modelling Herald.co.zw",
+      "claims": [
+        "Zimbabwe trains 40 innovators in advanced AI modelling Herald.co.zw"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWng0X2VRUkF0eWlnSThRN1NWcjZqbzBUeFBQMGxXLWdPanF0Skg4YlVLZklkT1loazJjS3NOenMwcFdURjRXWkhMbTdPWGRPRFFIZnhnWFAyR3RfOGZfajlPV0MzWWJtazA1X1lwZ3dibC0zS01xV0t2MlRMM2JNY2U1UHNxOHhyOXVNVEw1UQ?oc=5",
+          "published_at": "2026-12-01T15:35:53+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP - Motorsport.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T15:14:03+00:00",
+      "summary": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP Motorsport.com",
+      "claims": [
+        "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP Motorsport.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDlXaHlVczFFb3Nxd3lENmpVcWRDd05PcG1ocXZCYVdZWXNJXzQ3eEtmU01iUWZ4QlcxVGpSZXJfYzFCTzhYU3lvRVpUS0N1ek5ZTmdFZWJaTVdYcEVXT3JRWHl5VmFIM1Nab2hYV2RIQnJzcEFGQ1pPN3BEWlpkZm1nci15LVRIb18wWVl0eWl1WGFtV29mdzQ0cjlDMHFJMWZfLS1sY2k1MUlVMDl5RzUtQ2xrWnlUcUNVVjJzWFZwU2NIbUM1NkVmd3RLelJSVVRF?oc=5",
+          "published_at": "2026-12-01T15:14:03+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli supremacy at Mercedes questioned: 'It looks too easy' - RacingNews365",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-01T14:40:00+00:00",
+      "summary": "Kimi Antonelli supremacy at Mercedes questioned: 'It looks too easy' RacingNews365",
+      "claims": [
+        "Kimi Antonelli supremacy at Mercedes questioned: 'It looks too easy' RacingNews365"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkdvUEJlTmJRTHJyMmtXemdPeW1MWnlfQ0NDalVCNWhLWF90ZElBeUU0OGc2TUR5R3Z4NlJGM3dwU05DRC1WQkYySG8waUVia0tkZ0hlMzZtZ3o1aGtUVkxacmkwbVhZRFl1NDFDd2xkcDQxR3BERW5GTTFOTTNkckI0Y3puYWluRXVaaTZUaGd4ck5mNlE?oc=5",
+          "published_at": "2026-12-01T14:40:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The Best AI Agents for Android in 2026 - TechBullion",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-01T14:12:01+00:00",
+      "summary": "The Best AI Agents for Android in 2026 TechBullion",
+      "claims": [
+        "The Best AI Agents for Android in 2026 TechBullion"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaelpVZmd4U2JkSF8wZ2lwZUxsZ0VLV0VlUktpSzFqRkZEMEV4TTBlZzRGbnFNWW5QbFJ0QnluTUd4QUh2eVFheFBLejFCZ0JoTXVGMkVKbEtSQkc2d0dqdEtJZ2FITlJnRkRVSHZVbUU?oc=5",
+          "published_at": "2026-12-01T14:12:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance | Newswise - Newswise",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "summary": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance | Newswise Newswise",
+      "claims": [
+        "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance | Newswise Newswise"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjdlUnVXaTNJLUYwTXJaUmRhdVk3X2FTazZmNHprcEp6d2lhU0kxdWtNRlpsdWFUNW4yeHQ0dlhPZTdxc0pYSzNOR09qYnoxcEVPTGRPcnVwVE9RRkNLQzMtOXV0RUY5U3lIdFBIUWU5MG5OdXB2S2xUdDU3Q04yTEVMcXlzcENCTW9VSHU5RV9rSDFLX1NjMm0yUDNIYVozektPRmpuT05nSDRWR3NENdIBsAFBVV95cUxQTjdlUnVXaTNJLUYwTXJaUmRhdVk3X2FTazZmNHprcEp6d2lhU0kxdWtNRlpsdWFUNW4yeHQ0dlhPZTdxc0pYSzNOR09qYnoxcEVPTGRPcnVwVE9RRkNLQzMtOXV0RUY5U3lIdFBIUWU5MG5OdXB2S2xUdDU3Q04yTEVMcXlzcENCTW9VSHU5RV9rSDFLX1NjMm0yUDNIYVozektPRmpuT05nSDRWR3NENQ?oc=5",
+          "published_at": "2026-12-01T14:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Cisco AI Defense Completes FedRAMP Class C Assessment - Cisco Blogs",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-01T13:49:46+00:00",
+      "summary": "Cisco AI Defense Completes FedRAMP Class C Assessment Cisco Blogs",
+      "claims": [
+        "Cisco AI Defense Completes FedRAMP Class C Assessment Cisco Blogs"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSUFfQUd4cGxrMVJrZlhLRDNWSlhUZUVWQ2dydVBlVU5FaExlMmhQOGFpR3JWdkNGaFg0VEtHNC1pbEhBUTdDT2NoZWtCU3RORnd2bVh1SHIxNXVXNUhxMzFNLVN6RkNFZXJlMktMU1NrNF9QVjN6Tk1GeENDd0hSRG9PM0s3aDg?oc=5",
+          "published_at": "2026-12-01T13:49:46+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Vietnamese student's AI model detects emphysema on X-rays with 92.2% accuracy - Tuoi Tre News | The News Gateway to Vietnam",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-01T13:41:00+00:00",
+      "summary": "Vietnamese student's AI model detects emphysema on X-rays with 92.2% accuracy Tuoi Tre News | The News Gateway to Vietnam",
+      "claims": [
+        "Vietnamese student's AI model detects emphysema on X-rays with 92.2% accuracy Tuoi Tre News | The News Gateway to Vietnam"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXpJOC11anpFVlVoTTBNYnlYcTZyT3BnRjNPcUo3cU1iLWFSeWVwUUE1cFB2bWhveTN0U0ZzOUp3TUt5TVhMS21QNTNldWI2V3ZNbzhwOTBtODNMVElnazdxX0h1d1hKQW8tZGxDSkdoRkV4RXNIMTlKQzd6eThCQlBiWmRpRkVsMUt1aS1FU3o1RU5uVWRDeFFrcnE5bjRkYm5XVkhvVC13LUlUdWZYSlVvTXc3cUxDcXZrT0Zn?oc=5",
+          "published_at": "2026-12-01T13:41:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
