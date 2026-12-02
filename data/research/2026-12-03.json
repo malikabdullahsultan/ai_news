@@ -1,0 +1,955 @@
+{
+  "report_date": "2026-12-03",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-02T17:37:57.526814+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 56
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 76
+    }
+  ],
+  "successful_source_count": 12,
+  "raw_item_count": 145,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "published_at": "2026-12-02T15:59:23+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-02T15:15:05+00:00",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "claims": [
+        "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding...."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "published_at": "2026-12-02T15:15:05+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "published_at": "2026-12-02T15:06:47+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-02T15:01:09+00:00",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "claims": [
+        "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+          "published_at": "2026-12-02T15:01:09+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "claims": [
+        "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-01T22:38:11+00:00",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "claims": [
+        "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+          "published_at": "2026-12-01T22:38:11+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-01T22:06:04+00:00",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "claims": [
+        "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "published_at": "2026-12-01T22:06:04+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-01T20:38:20+00:00",
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "claims": [
+        "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+          "published_at": "2026-12-01T20:38:20+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Wolff: “Why Not?” — Kimi Antonelli’s Wish to Race at Nordschleife with Max Verstappen - MotorBiscuit",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T17:26:22+00:00",
+      "summary": "Wolff: “Why Not?” — Kimi Antonelli’s Wish to Race at Nordschleife with Max Verstappen MotorBiscuit",
+      "claims": [
+        "Wolff: “Why Not?” — Kimi Antonelli’s Wish to Race at Nordschleife with Max Verstappen MotorBiscuit"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGo5bU5VUkx6QWdMRmZZeGFjSUZqYUlUTmpBWU4zNVBKZ1JVTUpYX0libXFETGh0dmE0M0xxWGp4RmR1Nnl2SkdFNDdhLW53dUVIVjJXVDMzUF92cFRxMDdaUFU5cWU2dnVQd2xGWnBjQVFLU0pEdFRiY3ctTk8yTmk2a2xrWktYQThUNFVrNUFCQU1HMVdCa2JuYXpXWlNTeGY0dDVIT1hNWll1?oc=5",
+          "published_at": "2026-12-02T17:26:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Meet Shakeem “Kimi” Spencer - Trinidad Express Newspapers",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T17:11:12+00:00",
+      "summary": "Meet Shakeem “Kimi” Spencer Trinidad Express Newspapers",
+      "claims": [
+        "Meet Shakeem “Kimi” Spencer Trinidad Express Newspapers"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWURmRTFyd1VrbkhsNGlfU1lHVEV6NHBqQWdSeldFcmxfNjltVEczX09DRmo5bEwzYVlKSDBrQkxmQk1SOFhwYUp5czdjWUQxeEl0Rl9LWUhJX3k1a3pSOVJ6Um5qMUwyRFdqQ2ZZajAxcHFabE9zelpBc19VNmZhOFJFcldSc3ZQSUk5amUtTHhXdC15S0Y0WC1NRmlycEZ1bmZCdGM1U0M3SjhUSURzOTFpaVhCNHlQc2fSAb8BQVVfeXFMTnBMNjJLZEdlV2NnV2xRQVRfTUhCU2tjN3FISFBUaHZJY0QyaTdyQnQyZHd5Y0tCRkUyUGRhRnFRNU9rYTdiRmJBcTI4QlJSb2R2WXlKY1RKLXQxZ3RJc0ZOSUpYRUc2Sm9DVFg5OXpmcWUyWkw1eDl4VTQ2SWRkS3VPRTR0bEdpR0NUdnB1MlZSZFpZcDg2b0dRaVRYRUZjRGNvQms4S2REbUlzNGl0RHRoZ3A1OWRJRHhYWjUxVVk?oc=5",
+          "published_at": "2026-12-02T17:11:12+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "1129 MIX KIMI 10.jpg - Trinidad Express Newspapers",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T17:00:43+00:00",
+      "summary": "1129 MIX KIMI 10.jpg Trinidad Express Newspapers",
+      "claims": [
+        "1129 MIX KIMI 10.jpg Trinidad Express Newspapers",
+        "1129 MIX KIMI 06.jpg Trinidad Express Newspapers",
+        "1129 MIX KIMI 05.jpg Trinidad Express Newspapers",
+        "1129 MIX KIMI 03.jpg Trinidad Express Newspapers"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSG1CWEZ3UmF4eGpRdFk0cEpKNExvNXZLcmR0LTNZNVNoWm9xcjNqQmh1R0ZSWlhzZFF3a2xxbHlFX0pES0hFSWI4Si14dURTZUNEMnh5bmJtcTNnMVo5NGNSTDNoTzRDQlEtbUdoZV9lOTNnMUl4SWYwV0hVMDBRVFlWVDlqbTFkN0hCREg1UjlXQWExNTB2VjB3RWE?oc=5",
+          "published_at": "2026-12-02T17:00:43+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbE1sWTNRamZjRmNTb0ZGcVNSVmg3TjkzSU44RE5EeEE2RGVpOFVQcW5yWVFuSklYRmhaMjZtWGNVZmdwR2owVi0tdjRxT0drNF9MSU5ISVg2Ny1ETDhFblU4c3ZCZFgtOEFUc0p0R1Q5dGE4U0toVmhYeno3blJtQk5WSERrdXIyXzNXRGFYSHJZRjZLQXVENDdDVy0?oc=5",
+          "published_at": "2026-12-02T17:00:41+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOS1LLXhfcDNTcHQ0aC1OQTNYWElSNjVmblNMX1NIM2Z6ZnVVX0dRUnpqWWhFOE9UNkFPUXVHbFVuVTlvX3dpZ2w4QkJhVVdRTUVjdVlRYkVHSTlQSmhIWDJDNHEtQWhHbGwzWDFlRDNYTmNHZ1FCT1gyUzhpN1U0Wi1wRThOOG9TMkV4dm05UGVHbkg0alA2Zk9Jd2E?oc=5",
+          "published_at": "2026-12-02T17:00:40+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekNmN0lpaTd3QnNjZWszaHJaU3FxVWlYZGd3dF9tc3V3UXdxSEpIeVRiRGpYY08wdExCNFRQRllyNGx0QXJqWlNvVEtMcE9RNWtYMzNkaWZUd2Z1NnhPWVNEN2pHNHZfTkVuOFduMzNwbnFyaV90U3VtVmhmcDBjdDJVdER0SVctMkdaRE9Ob0d0c214UnBBVDJRaGc?oc=5",
+          "published_at": "2026-12-02T17:00:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "AWS Says AI Agents Are Now Core Cloud Users - 조선일보",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T15:56:23+00:00",
+      "summary": "AWS Says AI Agents Are Now Core Cloud Users 조선일보",
+      "claims": [
+        "AWS Says AI Agents Are Now Core Cloud Users 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2dUTVRYdWtJdjJGZElLeGNPRUFXblNFZi1ZMks1RjdhazFjVkZ6YmpBRHlMVlo3d1JYNVVwTEhHSXlTY1hHdFdsbW43X0taSEpFbDZuaWVEZU9fUklnQWllWW9tRWNrTHdhdUZQVHhnNHBNQkpDVlpfc2l5SFVvUTR5bFRFN0I0?oc=5",
+          "published_at": "2026-12-02T15:56:23+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T15:52:19+00:00",
+      "summary": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips Crypto Briefing",
+      "claims": [
+        "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
+          "published_at": "2026-12-02T15:52:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Domestic computing shares rise as DeepSeek open-sources inference code for Huawei's Ascend chips - Global Times",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T14:54:00+00:00",
+      "summary": "Domestic computing shares rise as DeepSeek open-sources inference code for Huawei's Ascend chips Global Times",
+      "claims": [
+        "Domestic computing shares rise as DeepSeek open-sources inference code for Huawei's Ascend chips Global Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2ZTF2aWpWUTdOeEEtS25DZGxtZ0Uxc0VBRkpFSUkxWU83UVZTVmw5QXVCWVdLU1pjeVQta2NaY1doYkZfYjFaS1JPNkc0cHF0ejdvRUJ4ajUtY2RZWVZXOWhB?oc=5",
+          "published_at": "2026-12-02T14:54:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek’s DeepInfer code targets Huawei Ascend 950 - NeoTeo",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T14:26:40+00:00",
+      "summary": "DeepSeek’s DeepInfer code targets Huawei Ascend 950 NeoTeo",
+      "claims": [
+        "DeepSeek’s DeepInfer code targets Huawei Ascend 950 NeoTeo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVV8wbF9aYVZoaWZXaGpRbU5RQjRJMUpKTWVUSll0bnR5TlNpZHhnZk04WEZHVDM1UnlZdlFNRlNaNGxGNWltRmhnSEZxSy1Vem5FdTNOTUNmZ0lISzZud1pEMktsbENvM0taTk5sUGJTN3pMOGtrQTMxOW1WRmFFYzlR?oc=5",
+          "published_at": "2026-12-02T14:26:40+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "I am testing Qwen 3.5 on the Acer Swift Go 14 AI – What can this 89-TOPS laptop really do? - Notebookcheck",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T14:24:00+00:00",
+      "summary": "I am testing Qwen 3.5 on the Acer Swift Go 14 AI – What can this 89-TOPS laptop really do? Notebookcheck",
+      "claims": [
+        "I am testing Qwen 3.5 on the Acer Swift Go 14 AI – What can this 89-TOPS laptop really do? Notebookcheck"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcnZNR0tNSFV3MHNXMGU5cWR5ZzBWSWwwWFhETzAtT1dfRTVWdzFCbGFRNk93LWh0Y05rdEFUZGdidXJvdHBhd3NBS19OOGZjai12ZmtVbGVfQkVESGhVemdzVk1VU3ZIT0c4T3JnZy02NUhnaVNFY0JSVlhWQURWY2UwTXh4V2w5TjBmdWZaUXp0dWUtM0J6cWpxelVUTnVRWjl0c19nUjdWRDd0RU5YME8yMDBrcXQzVnlBQUNLQk50RnBrQkNSUkh0SVA?oc=5",
+          "published_at": "2026-12-02T14:24:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Amazon Launches Ergo AI Model With 1.1 Trillion Parameters: Features, Speed, Price and India Availability - theopenpress.in",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T16:18:44+00:00",
+      "summary": "Amazon Launches Ergo AI Model With 1.1 Trillion Parameters: Features, Speed, Price and India Availability theopenpress.in",
+      "claims": [
+        "Amazon Launches Ergo AI Model With 1.1 Trillion Parameters: Features, Speed, Price and India Availability theopenpress.in"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEIyM1lTV28tN05BNkhyWExmcTdta3hiSkRENG5FSTNDaGVfdk9fX1dpakV5Y0pVaWlSOEZlMmxIeGtrSFFTT3RnMFZSY2tWQmhfVDJPbmJER3VCcU44eTdfOS1YLTVHbFQ3aENYQ08yYnRnSnVscS1PUlo0OWpyTGtpQ2xuU01tbEdoQ2JqM0VPb3llSnc?oc=5",
+          "published_at": "2026-12-02T16:18:44+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI Models Now Outperform George Hotz at Coding - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T16:00:09+00:00",
+      "summary": "AI Models Now Outperform George Hotz at Coding Wisevoter",
+      "claims": [
+        "AI Models Now Outperform George Hotz at Coding Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NRzFJRHZBbW05eVRkSkF4Y3EwZFlvOEZMWUdvT0hsNVFvVEl0NHEwdTlXNVJvWllBQThjbTN2V1Q0NFRsdUc0U1NIMVQ5VzFaS1lqYUJFbnBNbzNaUjNBZHkzRFk5eGd6Z0RJaUpJcnE1bk80U3NnajBKMG0?oc=5",
+          "published_at": "2026-12-02T16:00:09+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kenya puts on notice firms using citizens' data to train AI models - The EastAfrican",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T15:30:00+00:00",
+      "summary": "Kenya puts on notice firms using citizens' data to train AI models The EastAfrican",
+      "claims": [
+        "Kenya puts on notice firms using citizens' data to train AI models The EastAfrican"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3M0SVFQRHRiRG9SNl80TnoweFNtanhydHhyVHd0WXhkUWVONjdhUG9zUHU3d3BvZEk0RElNeVdiZXMyVEZpWE1uQmRHYmRPTVVRc3hXa0xPOGZfRDdwaFJ1SlF2YThacjRYdG1NT21ENUQzU1RxUGFZWnJ1N1lRVEdGOG8tNWFoM2dydE8zak5jbG5jdC1DS1pMVQ?oc=5",
+          "published_at": "2026-12-02T15:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Eternal launches enterprise AI platform Ether for external businesses - The Economic Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T15:26:51+00:00",
+      "summary": "Eternal launches enterprise AI platform Ether for external businesses The Economic Times",
+      "claims": [
+        "Eternal launches enterprise AI platform Ether for external businesses The Economic Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcjlmNHBuTkNhOEpmdVNEWkhSUjBqNTBSZlZQQkRveV9nLTBMUEZJNXQ5R0xVS3lINWNOUlhoVEwzWVRqR1pVMjdsZW9xeWxqTUxfaDBrX3J4NUdqTEhKX2R3WVZucE40U0pZSlRFclRLa013a2JYUzBleW9HZUFISWV3NkJBWnYyLVhVMlZIbTZpa0o4MVJOZlhMTGpUakVILTJlUTA2RnV4eTdoRkVNdzBCZUZQeEVlNmRJUjlQbFFXcnhSdEtRVk90OWdWS3pONzk2eUdTQndITUdtUWNScVBGSWQzYnfSAewBQVVfeXFMTUJqUVFtel9pNFo2ajBXaU5pQWxJb3pzQVVZXy1lVWxtSU01LTB6ZWVTSnF5MnhCLXdqYVllQUtQT19HY2pTcmptd01GY1J1V05GWW0teGJxR3VpYXBzUlBQUjFSRFZCdEhVYUJuMl9DRGZXeEp2OUIxTXVZVnY0Smc5TldXSDBMRXZvZTBvNDJrM2F4VGZHT1hVWHpNQWZETFBMWkdzakV6RW5rOGtEY2k0TjB4LUxUelluRGkxa1UtUk1vdmttQm1kSEplclowYzg5UVEwX3pJNFlOOUZXMmRrN21hQ1JqV1FnbDE?oc=5",
+          "published_at": "2026-12-02T15:26:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses - The Indian Express",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T15:19:42+00:00",
+      "summary": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses The Indian Express",
+      "claims": [
+        "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses The Indian Express"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHdRUkRQUTdQbmQ2c3hFMFRvVGQ1OWRzR0JrRmZNWWVUVmMxVDdla3NrMUNaeFpSVTZoRS04M3JuaFI4c0hxZ2hjbWZ3cVIxTkpxdDJobkxxelRNRFF3bTJ5TTktNFJBSkRwTzZSdkh1anU1SUMzNS0yc0N4NE1MeWI0M3JCeDBHNzV2UDZfdzA3V2UzZi1VUnRhd094bmdUcmxWUV95QnhMUC1fZGYyLXhLMWtiamUydno0ZE4wMGNQU3l1TTQzcDhsUFFtYW9IaW03QkFDUDdVdFBRZDdB0gHmAUFVX3lxTE1sWkJEMHVZNWpwNmZQblN1ZWtRaENLTFhUaTR3c2VZSzc4UU5TU0pwb1N2cld1bzNtU1dad3c2cllmeS1zemp5aEpnY0phTTNEaWFXdGtsZWZCTGRhS0ItRkx6WWpWQ21uUnFZNVRmYnA2OVNGWVZsYW10eTg2Q040MHhDdkZzUzJvYnVvNnNlWGdiRGF3eWMzOU5McW5wTGVLWFJmTENISXRrRGlHQ2xTeUZldVdHYkdiYXoxSU1mRV9KRFVDY2lDMUZzdy1xSXpzcHZiUUpGdzMtd3E0ZDEtaDhtTnN3?oc=5",
+          "published_at": "2026-12-02T15:19:42+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Rihal launches AI model to transcribe Omani dialect - Oman Observer",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-02T14:49:34+00:00",
+      "summary": "Rihal launches AI model to transcribe Omani dialect Oman Observer",
+      "claims": [
+        "Rihal launches AI model to transcribe Omani dialect Oman Observer"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG9kaXJDNVQ1UjlfUWVUSVJPX3E2M21tcWE2U1N0dGpRdVc1eGFFZmNscDZXOWFaZk80Nm9CQUhjZHVrb2V1Wk9nTDJyWVFKbTJvdHpERF9CQ2dIZV9JUGo1cVo3UGFtdndwWVd4QWdWM1RJNUQ1UlAtcTRmSmYxTnVmQ0xTcGFoZ2cwdnlMbVgwWkRwZml4VFFWa0wwb0ZnUGlKbWJoVdIBWkFVX3lxTE85eW53RXJtMWlnemZLU1cxNmhjVW9sS2Z3U0NXODc2TERmWHJiZ0dkVnd2dndReUttR1IwN0FHTmNEOTVJZnRxekdZUTdGSVZWcXlza2g2N19tZw?oc=5",
+          "published_at": "2026-12-02T14:49:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AWS Builds \"New Cloud,\" Also Releases \"American DeepSeek\" - 深潮TechFlow",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T13:51:32+00:00",
+      "summary": "AWS Builds \"New Cloud,\" Also Releases \"American DeepSeek\" 深潮TechFlow",
+      "claims": [
+        "AWS Builds \"New Cloud,\" Also Releases \"American DeepSeek\" 深潮TechFlow"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQei1ZU2s1Y2NxTTVtV3VQdkd3anNlTnBkNk9DMWxNVDJTZHAxcEQ3Zl9QUExGUUhmZkNCVWlIQTZBT0ptRVJzWE05Zkd2Q2wyb0Y1dmFGZFhaVTF5eVBFVkhGM21DUTV2T0x5YVhrcXdrVm1Eb2xnbUQwMUVhX1loeXgtSGctQnlKdHJtRldQYzBCMHFMclhXWlpGbFB1TUVw?oc=5",
+          "published_at": "2026-12-02T13:51:32+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work - MarkTechPost",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-02T13:42:13+00:00",
+      "summary": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
+      "claims": [
+        "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+          "published_at": "2026-12-02T13:42:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
