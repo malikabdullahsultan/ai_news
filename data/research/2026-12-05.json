@@ -1,0 +1,969 @@
+{
+  "report_date": "2026-12-05",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-05T01:56:45.260972+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "error",
+      "error": "no element found: line 5482, column 256"
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 47
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 9,
+  "raw_item_count": 168,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T21:18:39+00:00",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "claims": [
+        "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "published_at": "2026-12-04T21:18:39+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T19:22:27+00:00",
+      "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...",
+      "claims": [
+        "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+          "published_at": "2026-12-04T19:22:27+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T17:49:28+00:00",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "claims": [
+        "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "published_at": "2026-12-04T17:49:28+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "summary": "General Science",
+      "claims": [
+        "General Science"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "published_at": "2026-12-04T16:05:12+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "claims": [
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T15:50:52+00:00",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "claims": [
+        "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+          "published_at": "2026-12-04T15:50:52+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published_at": "2026-12-04T15:30:06+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "claims": [
+        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "published_at": "2026-12-04T00:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "SubQ Savant vs Kimi K3.1 Pro: 4M vs 1M and No Weights - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T01:15:08+00:00",
+      "summary": "SubQ Savant vs Kimi K3.1 Pro: 4M vs 1M and No Weights OrcaRouter",
+      "claims": [
+        "SubQ Savant vs Kimi K3.1 Pro: 4M vs 1M and No Weights OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rMWwxb2hVWUhaNTlsWVU2SUpLQktMSkhtU1hIa0szMUEyZklQZ283ZGwxSjNmLU9heVpZUUd5eW1iRjdlNExVd2FvVThDUDBvWi1INzk2YXk3dXFXS0dUeU1nTFFvUDJvQzQw?oc=5",
+          "published_at": "2026-12-05T01:15:08+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "SubQ Savant vs Qwen 4 Max: Is the 15x Cheap Enough? - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T00:42:24+00:00",
+      "summary": "SubQ Savant vs Qwen 4 Max: Is the 15x Cheap Enough? OrcaRouter",
+      "claims": [
+        "SubQ Savant vs Qwen 4 Max: Is the 15x Cheap Enough? OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MbEdIVHRXT0ZBWHF4M0k0OHctQXJhTmlFNVgzNEgwWlpVRldpVDJZTG9tWUYtbS1aNk1QTnFBTmM3c0R3cFFNM1BpcENZWWl0WVJSZXhqQTFiQ2lNQjRPNU9ENURZUmM?oc=5",
+          "published_at": "2026-12-05T00:42:24+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T23:56:49+00:00",
+      "summary": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped OrcaRouter",
+      "claims": [
+        "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
+          "published_at": "2026-12-04T23:56:49+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Italy Set to Mint €3 Limited-Edition Coins as Kimi Antonelli Ends 73-Year F1 Championship Drought - Yahoo Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T23:25:55+00:00",
+      "summary": "Italy Set to Mint €3 Limited-Edition Coins as Kimi Antonelli Ends 73-Year F1 Championship Drought Yahoo Sports",
+      "claims": [
+        "Italy Set to Mint €3 Limited-Edition Coins as Kimi Antonelli Ends 73-Year F1 Championship Drought Yahoo Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkhNSnk3dlRtVjZRQXFSVTNPS1hUTGRta21ibmw3T1U2TWEzZXJTbGFMcmEtU1hDZXJ3TzBjRmcyYmx0RTdkd3ZqRjBMWWFLM05Zcjl0dGpmcms3MTBlcWEyMXktNWp3SVNlb0hwaXBZeGoyaGlMSjZEUVlBRHlvM3Fn?oc=5",
+          "published_at": "2026-12-04T23:25:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Vasseur warns Mercedes: George Russell won't \"accept to stay behind\" Kimi Antonelli - 懂球帝",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T23:02:00+00:00",
+      "summary": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli Motorsport.com",
+      "claims": [
+        "Vasseur warns Mercedes: George Russell won't \"accept to stay behind\" Kimi Antonelli 懂球帝",
+        "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli Motorsport.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42RDlwc1lWZzhvaUR6cWhrMFdNNWg4Y3h6UV91OTlGSERrOThNNWtsN2RXakNlWHh1Z1VHUEFzSU9UTWc2X0dVTTZ3dW85Snc?oc=5",
+          "published_at": "2026-12-04T23:02:00+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNck5UWEFnYkFfVm00bUJLRHNrRVFtYW1QaktxUXQ2Zm8wbVg3Y0d1VEpRNmtrQTc5eldVN2M0b25PNmRraUtkN3JCdFR5WmFyWENSQ1Vrbmd1MmtueFZQWTJSQ2xWeUtHZVluSmptdF9ZZG9FLVFhU2lNZkZ4azdDMWZncVJVdVRWOGx3cVNTenctN29wTlBLdzJhSjZUQnY5a0VseGMzdHd4T2xZVXlzWEotLU5UZTN4c21uLXdFeEJfbzJqcUZDcQ?oc=5",
+          "published_at": "2026-12-04T22:46:36+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "GLM-5.4 vs Kimi K3: Latency, Price and Open Weights - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T22:51:02+00:00",
+      "summary": "GLM-5.4 vs Kimi K3: Latency, Price and Open Weights OrcaRouter",
+      "claims": [
+        "GLM-5.4 vs Kimi K3: Latency, Price and Open Weights OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rUWVxVFZ1UjZuRFdfck9OOE5udjk0Y1ZQWHM1Rk83LTZEMkR6UFZadjhQb1ZCV2M0Y1FJV2pTcTh6emEwUXNrUEhNTVFDZnF0eEFNVHpOdHdXWEZmS2c?oc=5",
+          "published_at": "2026-12-04T22:51:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Weighs Limits on Open-Weight AI Releases - BankInfoSecurity",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T22:31:15+00:00",
+      "summary": "DeepSeek Weighs Limits on Open-Weight AI Releases BankInfoSecurity",
+      "claims": [
+        "DeepSeek Weighs Limits on Open-Weight AI Releases BankInfoSecurity",
+        "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjdsNFFuYWNqUnFfUFdKNGJTM2FMOExNVURPTDFMQ0dDRDFnb3ItZmI1aTZiVmpoSTVwVFQ4Sk9GZ2VXVXpOeVZnSnpkMVF3NjYtZnl5T0xhemh6YlF0bS1lX0ZDREtEYWphcklYOEM3ZW9wOVlHaFpCek1wVmIyOVNQc1VUcEJmMlBUU2JZaWdMblVV?oc=5",
+          "published_at": "2026-12-04T22:31:15+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
+          "published_at": "2026-12-04T09:15:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T22:20:52+00:00",
+      "summary": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence OrcaRouter",
+      "claims": [
+        "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
+          "published_at": "2026-12-04T22:20:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Lebrel Launches AI Hub for Chat, Images and Video, and Partners With Phala on Confidential GPUs - StreetInsider",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T01:52:16+00:00",
+      "summary": "Lebrel Launches AI Hub for Chat, Images and Video, and Partners With Phala on Confidential GPUs StreetInsider",
+      "claims": [
+        "Lebrel Launches AI Hub for Chat, Images and Video, and Partners With Phala on Confidential GPUs StreetInsider"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcTRRY3R1VnlVM211U3hKdERVSHViRFZ3T2hJLTh4Q2N5TmU2YkQzY0lFRmlvRE9mZGZlT1JQeXhyZi15SlRoaXluOExEZmxhQVl0c0w1WXlSZHJzWmhmcndaZzlPR003Zmtib3diRmVYbXdXZ2pON2drSUNwUU44R1RFakRRUk1DcTRDcWNRM3Q0LVBQcFhkZEVSVEtaLU50b0JISXRNY1RhelRyNFNlMlowQUhtRlRWN3NyOUNGX0swUGZSVmQwRWt4Q00xT2pwUy1ILUdOWFpYTXZGOXBfaHRDaWRkUQ?oc=5",
+          "published_at": "2026-12-05T01:52:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek Order Raises Stakes For AI Supply Chain Diligence - Law360",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T22:11:00+00:00",
+      "summary": "DeepSeek Order Raises Stakes For AI Supply Chain Diligence Law360",
+      "claims": [
+        "DeepSeek Order Raises Stakes For AI Supply Chain Diligence Law360"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXT1Vtd3FRWFhlaEN6Z0h4TXFHc2pjbkpoeWFnY1hJUy1nNUV4VWx4VHI1b2tMOUEzbmtBM0kwdUlCaFpYU2VSWWliblFvU1NOS050WVJB0gFWQVVfeXFMUFdPVW13cVFYWGVoQ3pnSHhNcUdzamNuSmh5YWdjWElTLWc1RXhVbHhUcjVva0w5QTNua0EzSTB1SUJoWlhTZVJZaWJuUW9TU05LTnRZUkE?oc=5",
+          "published_at": "2026-12-04T22:11:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "AI Giants and US Agencies Issue Rare Joint Security Warning - Bloomberg.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T22:04:08+00:00",
+      "summary": "AI Giants and US Agencies Issue Rare Joint Security Warning Bloomberg.com",
+      "claims": [
+        "AI Giants and US Agencies Issue Rare Joint Security Warning Bloomberg.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHFJU0NwVWtlb3ZsUUlZQTNQWFFXV1loYUR0bkstTWVLc1lLcGk1QTNodzl1MlVLUEI0ejBBZHhFZHhza3pzajJwZUt5bVNKV3U3TmVWeEY5SW4wZ09aSGtYS1Y3bEpCUFVONXBacFhobGVtdGlqamtRNkRFRElvNl9sc0R0TFR4cmF2SE5TQnplMC1qVDEyUXJYLXEzQy1FX09GM0RHVDloa2VWUXZNV1hKQkpLWEs2V2dIdQ?oc=5",
+          "published_at": "2026-12-04T22:04:08+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "‘He Must Have Done Something Wrong': Kimi Antonelli's Mom Brutally Roasts F1 Champ's Laundry Skills - Yahoo",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T21:16:32+00:00",
+      "summary": "‘He Must Have Done Something Wrong': Kimi Antonelli's Mom Brutally Roasts F1 Champ's Laundry Skills Yahoo",
+      "claims": [
+        "‘He Must Have Done Something Wrong': Kimi Antonelli's Mom Brutally Roasts F1 Champ's Laundry Skills Yahoo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkJfS0F0VWNBYnVNdzNiUk9PU2tYSTVmS1BEdmQ1Tzl5NDhTaV9ncDF2NXh6SlQ2RGtaaHluSlVZNTlzQWgtMVRqZUJHdVFYdGVfQXlVWFlaem5vRFctTEJyLXF3MFZhWnJrMFhpQkE1bW50X2VXZmRUOTNyUDRtN3BXcE84a3lQQnlXdVhCVzcxUnJyM19rSURKODZ5Y28wb0E?oc=5",
+          "published_at": "2026-12-04T21:16:32+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "MiniMax Says M4 Matches Kimi K3.1 Pro on AI Index - www.tokenpost.com",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-04T20:42:15+00:00",
+      "summary": "MiniMax Says M4 Matches Kimi K3.1 Pro on AI Index www.tokenpost.com",
+      "claims": [
+        "MiniMax Says M4 Matches Kimi K3.1 Pro on AI Index www.tokenpost.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aQzZLV002QlpjZjBsZXctd0NGTWNzMDIwRGg1dDZ2SFJlQmxRQ1EyemVoTktuV00tUC1fNENIZEM2ZXo1OHJxRzVjU1U4dkt4eklaSnk3NmZzWnM?oc=5",
+          "published_at": "2026-12-04T20:42:15+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "MiniMax M4 matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at under half the cost - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T20:36:09+00:00",
+      "summary": "MiniMax M4 matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at under half the cost Crypto Briefing",
+      "claims": [
+        "MiniMax M4 matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at under half the cost Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjBTem5yZGtFSDhsYU80RGV5aFFhNGFJdTAxWVBIbmc5UmRJNS1KSzNzS181S0NnRXhhTk5WTV9uNFVjN2F3QTk3eWdldWtqQWpHZ3dtWDllSGFid25YWmlvb2xxeGRmQ0s5WVhMYUxSblFkbllMT1ZXazQ3ckZOR1M2TQ?oc=5",
+          "published_at": "2026-12-04T20:36:09+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Wolff says Antonelli needs to win more to prove he's a 'generational talent' in F1 - CTPost",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-04T20:07:14+00:00",
+      "summary": "Wolff says Antonelli needs to win more to prove he's a 'generational talent' in F1 Athens Daily Review",
+      "claims": [
+        "Wolff says Antonelli needs to win more to prove he's a 'generational talent' in F1 CTPost",
+        "Wolff says Antonelli needs to win more to prove he's a 'generational talent' in F1 Athens Daily Review"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEFaX0VWQTdlS2hkclpkT080WDNJdkFHTEdQRzV1UkczazJTNEFELUgtTmg2THNBMVJaeHE2THpYQUNKQXlEYUg5N21sdGpiZklLdkExRkVKVERMODM4clI0VWUzYUVoeC1CTFA3cmtjVEtUOWJNbjVsblZ0eFRsMi0yY244NFBIaW9YejM2OHlkWUZ0OHBoRHM2QmhUUTg?oc=5",
+          "published_at": "2026-12-04T20:07:14+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWWRLcmNMbE5KTjF3a3dJQmFRUFp1OUYycGltbU1KUVl2eF9LcTlBeVdUWnd2OVdxOEdvMFBvYlBYMEdGYkV1RjJZMEhXSUIzOWhINXJYaXV0VUV1VXVZck1naTdEbkRNemFERGtuaXNSeUlNYnFjT0h4bFVTYzF6eW9PYUtZTEQ0SHV1bTVFTmYtaWxMUnY3eFc5RjRpLV9Rd0JpU282Z1dNOVFiRGRaN2hCcWxPMVZJem9mSHNKZXctSVZmU1FDbW5feDJBeWoxS3BHbkRzQXB6TkdBeUdQYlVqcVdYZ3BVenBaSTJKcThDX2tXUzRZNldIUHByTklCM0cxLTRvYzRIcVRDN1E?oc=5",
+          "published_at": "2026-12-04T15:32:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Anthropic Says Pretraining Loss Can't Set AI Limits - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-04T20:05:00+00:00",
+      "summary": "Anthropic Says Pretraining Loss Can't Set AI Limits Wisevoter",
+      "claims": [
+        "Anthropic Says Pretraining Loss Can't Set AI Limits Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUdjei1tM2l3cU8yMnZJbmY3eU8zQnpDaFNKRDB3eU53V0NqNXVZNUlYVFpDb2dIZkZJUFNTS3NvTnpKLUVXMkp4cWJvaEVsZ284c0psckI4MlNXbTdMc1FvZVZNVm9BQXkzZ1lIVk5kRHlHTlZEWFFTMFJ1cEtBRzZXNUNfak5XMzNDbDhHaFE?oc=5",
+          "published_at": "2026-12-04T20:05:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    }
+  ]
+}
