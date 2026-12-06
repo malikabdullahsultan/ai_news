@@ -1,0 +1,942 @@
+{
+  "report_date": "2026-12-06",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-06T01:03:17.636456+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 49
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 61
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 118,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "claims": [
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "published_at": "2026-12-05T09:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T21:18:39+00:00",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "claims": [
+        "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "published_at": "2026-12-04T21:18:39+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T19:22:27+00:00",
+      "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...",
+      "claims": [
+        "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+          "published_at": "2026-12-04T19:22:27+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T17:49:28+00:00",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "claims": [
+        "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "published_at": "2026-12-04T17:49:28+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "summary": "General Science",
+      "claims": [
+        "General Science"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "published_at": "2026-12-04T16:05:12+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "claims": [
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-04T15:50:52+00:00",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "claims": [
+        "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+          "published_at": "2026-12-04T15:50:52+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published_at": "2026-12-04T15:30:06+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AWS introduces Greenlight monitoring tool and Ergo open model for AI agents - TechGig",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-06T00:45:57+00:00",
+      "summary": "AWS introduces Greenlight monitoring tool and Ergo open model for AI agents TechGig",
+      "claims": [
+        "AWS introduces Greenlight monitoring tool and Ergo open model for AI agents TechGig"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUstQlhxejBCNDdBSHMtMXc2MnJ2QVBmMFhuRmF3WE5ud09tTjBFUVJ4UG5hVmlOMjNHMFhzalBuMTNXbk4yQzZueFJEWVlzRmNtLUwtWHF3TUpwWUpiczZWYVo0clBYVlBkSHlvc3BYX09qeTVKVk9xaDdRellQcS00REg5amRzTE9IT19rd1NOeGotU1hHR2lIb000S0NEMTJGZzhwbW9uRzF5QjlVV09hTdIBuAFBVV95cUxOT2hGQ2tDenZqdTBxNTFkTm84SDNWOWdJLVRUOFZtYTlJMFl1TWQyNHYzQTJPdVl0NzM1ZUd5Q19PS2YyQ3BBTmlneVFxbC1pQmNVUllGRjN1akpxWDJ3RERsRTJUUFJsdExrcE5ucmJpZGp0V1J5UGdVRFdxbzFWanphS19oekRUMWdhUXhRQld1czRkYW5neWo1SVZkdkFWSjBWbl9HUHpfWlVydU4tei1talczU2Zp?oc=5",
+          "published_at": "2026-12-06T00:45:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Mercedes Star Kimi Antonelli Makes Honest Admission After Qualifying - roundtable.io",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-06T00:43:01+00:00",
+      "summary": "Mercedes Star Kimi Antonelli Makes Honest Admission After Qualifying roundtable.io",
+      "claims": [
+        "Mercedes Star Kimi Antonelli Makes Honest Admission After Qualifying roundtable.io"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlBoYXBTRDNoR3YzU0JTaC1kVVZzcDFqb25yYzV2LXBydExlYnA0OWc1WEFwWGdEdkwta3pNS0VOc3dVZk5STUhhZGwyMThGd3JkUjc5Nmx1bkJSb2toU3FwV0NwUjhsYkpjUVpJR244b3FNUVJfTjNsbEcyV0I3MTdYSmxpc0p0RW9VR2VmcXQ0eEtlcFFvbmp6UlBvQ2R3ZE00TTVDMnc?oc=5",
+          "published_at": "2026-12-06T00:43:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek proposes three-tier risk framework restricting public downloads of AI models - TechGig",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T23:33:28+00:00",
+      "summary": "DeepSeek proposes three-tier risk framework restricting public downloads of AI models TechGig",
+      "claims": [
+        "DeepSeek proposes three-tier risk framework restricting public downloads of AI models TechGig"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV2lydnBKRjJxNk9oeXRDM0ltMVR6c2VJTXlKVWlydDJ6WW5qaWpXR2Z4M0VvTHU2UEpFWGlwUHktREhTSzV4NFlMSkdUMVZVaEtZMnZYYjVFU2tieUVYSmF1RGpTVm9XVHkwajNsMG04Q2dQU1hjT1luU1FqYVBWU1c4cUU4Y3RBN19VdktIZTVoYVBtdS1zZTZuSlptUXh1Nm5UN0h4U3BUd0M4QUQwTDRoV0NGcXpjNVRCaWFweTdjd2xZcWNXYjNhS2w3ZVFRemFQemZ3cjhsMXg1eWhBTS1NSnktSkQ0aXVDY0psaGRSRXlwMVdyY2Juc0rSAcYBQVVfeXFMTUdxMWlxOEFsdEEzNUlJSUcwZF9RY1lodlJxRG16WEtRSFFqbU0xWjNPTDk4UVQ3VXVHM0V4VlpzNVQwVmtNQ09GMlJQREFLWklfQnBudk03QlltRFpJVkg1TkxTdVV2R3ZmZlBfNWVHRTRpek11ZlBxeU9KVDFfdkFwb0hLNkFKZ1J3c2JBSzd6d1E4bDZxYVJjS0RXaldWeW1vcVpQZjQ4UXQyOXJPTW13NHVBUXgwMURGTDJZMl9rMDRwQnZB?oc=5",
+          "published_at": "2026-12-05T23:33:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek and MiniMax show Huawei’s Ascend chips can run frontier AI in production - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T23:06:57+00:00",
+      "summary": "DeepSeek and MiniMax show Huawei’s Ascend chips can run frontier AI in production Crypto Briefing",
+      "claims": [
+        "DeepSeek and MiniMax show Huawei’s Ascend chips can run frontier AI in production Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92cFJQZk5IR2UwcXRuUFdUbUR4YzZJWG9lZ1Y2d1pZN3FGLWVzMUpTUXEtVk1oVXlQVW0xV0ZBcTFQVTctQkUwNHBHWklUeWZHZExkamE2cEUwSy1IWE8tNG5ja043RXMtQ0VxYi1kdy1rVlJEMWc?oc=5",
+          "published_at": "2026-12-05T23:06:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them - digitimes",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T22:53:00+00:00",
+      "summary": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them digitimes",
+      "claims": [
+        "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them digitimes"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMV9yaTE5Z01NajVkZGFJdlhjUERUOWpWZU03YXByV2dSemRmSlpnYWFkVV9RRHByRWw0STZ2TFllSEZjcWdENjF0ZndFbU0yVEZWaXIweUJOVHdKTzBweThJTEI3eGM4TXRROHBnVW14UFpmbGN5VXBtR3puMWpRbEEwMWhYSnAyRGNZWE1tMEQ?oc=5",
+          "published_at": "2026-12-05T22:53:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Google Adds Gemini 4 Neon to Search AI Mode - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T22:03:00+00:00",
+      "summary": "Google Adds Gemini 4 Neon to Search AI Mode Wisevoter",
+      "claims": [
+        "Google Adds Gemini 4 Neon to Search AI Mode Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BUERrcHBkVHdWR3NBeUs0VzVIcjZhN1UyREJ2WGdmc3dIUl80Q1hYNlhKdTQ4LVRXRTNUbHAtVXlDY3pSZzFtX1RyNWZRcFprNkpNb3pmMkVMTG5RVkgzeWQtenNZcHBHNzV0VzEzOFZVYzBNZ1VISXlmSWpKdzg?oc=5",
+          "published_at": "2026-12-05T22:03:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News - Breaking News, Latest News and Videos",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T21:49:13+00:00",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online ABC News - Breaking News, Latest News and Videos",
+      "claims": [
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online ABC News - Breaking News, Latest News and Videos"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTN2QlVXa1JqTGY5NEMwamhDX2c3U1l2cTJ3bFJZekF3TkhOZjVabVlzTExxVUxRazZ6aC1RUEZYel9zMnFwdDhvSWUzdDZMUU80dnJTSExDTmgyOU5uaHpNc050T0xTd3kwLXlUNGJiSnRsRW9lS0JoaWNJb2lHX1Q2N2dBZkY5emQ3N3kwX3AwUUNvOW43Wnk4M2MwV01STFNKT3Z2Z9IBrAFBVV95cUxQZ0FMSWhMSVlWRzR0WkUxWHBXTEJCanBTWFVJdW9tRVVkT0d2TFdBUXp6R2FWamZ0ZFVQNWw5STBFVGd6bWlwTDNsOWRLX2d6ZWNKOUtPei13SUNUZV9LNlBld3ZwSFpKSE53d2F1LURyLU5UR1BCeGR4MGdFelFWTFhQZzBodC1tcnJwMWNycEtDaGUwU3ltOGJJNmpIaXBKa2J0VGF2cnF3dDA5?oc=5",
+          "published_at": "2026-12-05T21:49:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Nvidia Tests GPT-6 Astra on 16 Coding Benchmarks - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T21:04:00+00:00",
+      "summary": "Nvidia Tests GPT-6 Astra on 16 Coding Benchmarks Wisevoter",
+      "claims": [
+        "Nvidia Tests GPT-6 Astra on 16 Coding Benchmarks Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTY1WG1fbnlpV195SmpodjFydXplZzY2ektyR2dfOGRGVFZxYXN4NXlZRVoxVWN3MnYySU1XcDI1alM1MS1LNTZkZXY2QnZjUGF2aXJDajNnajZ2UEZFcTRpNDZPeC12dVRrZ296cnVlbXZOZ2lzTWljYVlrTnY5UVJR?oc=5",
+          "published_at": "2026-12-05T21:04:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "AI Token Prices Fall as Demand Rises - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T22:45:00+00:00",
+      "summary": "AI Token Prices Fall as Demand Rises Wisevoter",
+      "claims": [
+        "AI Token Prices Fall as Demand Rises Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWk1BQ1QwNDVPR3g4MVF3dGpsN296d1N3bkIxdVJEVlF5aTJrb3hnUWNNTVh3RTd0U3ZjRzFJckxhMXZPYlFZcHg4ckcxY2pnTGQta0tDd21CdTc1ck90M080Um9IUkRONE9tZGViZkFHVFZKU05IYzRzQzlzUGx6dA?oc=5",
+          "published_at": "2026-12-05T22:45:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Sonnet Humanoid Robot - A smart Robot powered by Groq - Hackster.io",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T22:14:35+00:00",
+      "summary": "Sonnet Humanoid Robot - A smart Robot powered by Groq Hackster.io",
+      "claims": [
+        "Sonnet Humanoid Robot - A smart Robot powered by Groq Hackster.io"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm1CMGIwbmFGZTNLWUZnT2NNRkxCLXRldmJuSmplMWhOa2tybDRwd09rT3d4YU9sRTFvVjhYQXljMUE5cktPRnVEdXh4T3dsRjFQMzNXZUN0ODdqcl9uSlNROWJoOHJ0T3RKLTlIbDhNcTk0S2djUmJ1dHAtc19hQnVQQnZXeHdfOWFLR3A1eGQtVTVielQ5djJJTQ?oc=5",
+          "published_at": "2026-12-05T22:14:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Macron Proposes Global Body to Vet AI Models - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T21:24:00+00:00",
+      "summary": "Macron Proposes IAEA-Style Global Body to Audit Frontier AI Models www.tokenpost.com",
+      "claims": [
+        "Macron Proposes Global Body to Vet AI Models Wisevoter",
+        "Macron Proposes IAEA-Style Global Body to Audit Frontier AI Models www.tokenpost.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXBkbElaNzJKQWJEMmRZR1VVT0ZhMVowWmhtdVd0LXZoUHhROVB3eGEwTlJydUJ3VDUzUUhMbjU2c05VTXlacmQ0ZXl1aFZ6UmZPOGM5blprVTcxSFVrdzhvcUdNNmhic24tNTNNekdaT29BbEYxdVVPdkp6dFVsdEh6dnVXUQ?oc=5",
+          "published_at": "2026-12-05T21:24:00+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43M3k4V0w4QkVjcVYyX1E3NktZczRZUV9sSDhmLWpZYURZM1BYTExRUXBiRGViakRXNWt3YzZVQUNhMkNVSEYyMWRIeWlYOUVNeHh0cWJrdmFUcnM?oc=5",
+          "published_at": "2026-12-05T21:06:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "First since Ricciardo: Rising star’s shock qualifying result - Nine.com.au",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T21:06:51+00:00",
+      "summary": "First since Ricciardo: Rising star’s shock qualifying result Nine.com.au",
+      "claims": [
+        "First since Ricciardo: Rising star’s shock qualifying result Nine.com.au"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS1NCSnhNcTh4Uk53SjNqS3dZdlBCNFoybkRYTWFkWjg1a2ZWd3FXRWxNTjBiUms5LUdrVTFNZl9jZ0haQ2c0NmpFOFZBQmRJSVoxY01EWnV1V1RnMjVUREl4V2hiOTNEOEVJSWRVQ1NOV3Exbk1EZ1RTdXVpaGoyZXRHZTdYeHE4b3Z5YlY2dFNHWUFEVXVLUGNfQTF1aEZJSE4xOGdveTEwblFvWVdHR2FnUzRvUTQ5bEFTSnZCVko1eXdVTjFqVlFZTkoydmlBOFFuRlpwS0I4QnM3WWdqTjg5ekZQZw?oc=5",
+          "published_at": "2026-12-05T21:06:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "MiniMax M4: New AI Model Cuts Task Costs by Over Half - KarloBag.eu",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T20:21:57+00:00",
+      "summary": "MiniMax M4: New AI Model Cuts Task Costs by Over Half KarloBag.eu",
+      "claims": [
+        "MiniMax M4: New AI Model Cuts Task Costs by Over Half KarloBag.eu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUtmblA3WGNaQWdOWXJYcTVKMzNTdkpQV21WZEVVZDc5OW10NzFFQnYyYkxmVmhjYzMycnJhRXdJUWt6MzZHWHRWTTg3bXBBXzRySkhobVluMWdNNXZ4ZW5KeUlFQUFObmdydVg4ck1iVHFScG1Fa01KV2xndkk2Yi1tck5TZG5KM1NDamJhZVBoOWt3UnRHenhPazNxRXI0YlhidF9QTkd2bmFYS1pFdS02OHFRZndZUWRiazFR?oc=5",
+          "published_at": "2026-12-05T20:21:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "What to Look for When Hiring an Artificial Intelligence Development Company - Social News XYZ",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-05T20:19:28+00:00",
+      "summary": "What to Look for When Hiring an Artificial Intelligence Development Company Social News XYZ",
+      "claims": [
+        "What to Look for When Hiring an Artificial Intelligence Development Company Social News XYZ"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemF3SjNFMGhOSmZiY3RSZVVGeVdHeTRVaDVxNmd4c0J2ODJRd0lRdVEtNGFEUldJRW1NZ2UwejdUQURYd1lVYnZoaTAzMHdCMTRBOVZ2ZnZEYU84OXNjNUNfb21iLUV1b1lnUnowR2hzc3doLVlGLTBJLUJQWC10eWljVm41bTN3c2QyOW5IUmVVRUlGWm5zTTZZZFVXMFFWYlZRZnRIUHdoNkJEMVpIM2NSMHTSAbQBQVVfeXFMTnphd0ozRTBoTkpmYmN0UmVVRnlXR3k0VWg1cTZneHNCdjgyUXdJUXVRLTRhRFJXSUVtTWdlMHo3VEFEWHdZVWJ2aGkwMzB3QjE0QTlWdmZ2RGFPODlzYzVDX29tYi1FdW9ZZ1J6MEdoc3N3aC1ZRi0wSS1CUFgtdHlpY1ZuNW0zd3NkMjluSFJlVUVJRlpuc002WWRVVzBRVmJWUWZ0SFB3aDZCRDFaSDNjUjB0?oc=5",
+          "published_at": "2026-12-05T20:19:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Mercedes find 'magic button' overnight, Kimi Antonelli and George Russell target Abu Dhabi win - grandprix247",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T20:00:00+00:00",
+      "summary": "Mercedes find 'magic button' overnight, Kimi Antonelli and George Russell target Abu Dhabi win grandprix247",
+      "claims": [
+        "Mercedes find 'magic button' overnight, Kimi Antonelli and George Russell target Abu Dhabi win grandprix247"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGVoYkxJY2ZnQlotUVlaUjNYb291alEyYnNqQmtyT3pzMUZmeXZRZ3pJR05CTU4zV1R1V3JnYVdtUzFVdkRBdFhXcDlreTl0ZVVkN0I2QTZjMk5WdFJGUHEyX0hhRm4wd3hPejJwME9FTF9oMWpKeDVGaHFEQXEzWkppa2NweUNfeW1tZjhkT080UUVHT0E4TzVicmtfRDBkaE02MEgtMVFnOGhkdTFMQV93UGFQUjlPajhvRV9jbldmdzZ4UHowQktHWUtTVVU4RWVLMjE0QXZFM3BDLXBsWUlISEE?oc=5",
+          "published_at": "2026-12-05T20:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Alibaba’s Qwen4-35B-A3B arrives with a million-token appetite - Digg",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-05T18:40:49+00:00",
+      "summary": "Alibaba’s Qwen4-35B-A3B arrives with a million-token appetite Digg",
+      "claims": [
+        "Alibaba’s Qwen4-35B-A3B arrives with a million-token appetite Digg"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaMm02TzQwVlhRVWx2a3Y4QUlOLTYxNzNrbmZuQnpxU1lfeEExa0wzM1ZZa1paZTlYY0d4VTJsaHYtZ3p2?oc=5",
+          "published_at": "2026-12-05T18:40:49+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
