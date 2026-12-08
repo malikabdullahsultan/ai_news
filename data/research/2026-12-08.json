@@ -1,0 +1,956 @@
+{
+  "report_date": "2026-12-08",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-08T06:28:35.852960+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 63
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 87
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 154,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-07T22:00:28+00:00",
+      "summary": "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received...",
+      "claims": [
+        "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
+          "published_at": "2026-12-07T22:00:28+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "published_at": "2026-12-07T18:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-07T17:32:34+00:00",
+      "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "claims": [
+        "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+          "published_at": "2026-12-07T17:32:34+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "published_at": "2026-12-07T00:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek takes stake in Shanghai robotics startup - TechNode",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T06:15:50+00:00",
+      "summary": "DeepSeek takes stake in Shanghai robotics startup TechNode",
+      "claims": [
+        "DeepSeek takes stake in Shanghai robotics startup TechNode"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnlQZnU1dGNOekpzbDR6LUlOZ2tLY09VOW5aYjA4ZnFqOUIyTUhrQnZSOEVXWU5ua0toZGNHWEVRYXVWMG1YLTd4QkZoWkZBRnZUS29uc1pFM253TnpMTy02Umh1Q3k4WXRrc1l5SlVkYXRIcld6MEhKclVWdm5XNXg1NjROWlpxckE?oc=5",
+          "published_at": "2026-12-08T06:15:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro Review: 47 on the New Index, 1.56 TB - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T06:04:46+00:00",
+      "summary": "Kimi K3.1 Pro Review: 47 on the New Index, 1.56 TB OrcaRouter",
+      "claims": [
+        "Kimi K3.1 Pro Review: 47 on the New Index, 1.56 TB OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zdldmNGRsZnZQblBLTllXZGpxQVhrOW8wTjg0VnpIYjV6VEtTdk5BM2tDT0lZZTlYM2JFa0lzbWdJYktIdzVxVDVsQ2VHeC1MR3dGSlY2M3I3d25nLWRlSg?oc=5",
+          "published_at": "2026-12-08T06:04:46+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "How to Use Kimi K3.1 Pro: Setup, Effort, Vision, Cost - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T06:04:37+00:00",
+      "summary": "How to Use Kimi K3.1 Pro: Setup, Effort, Vision, Cost OrcaRouter",
+      "claims": [
+        "How to Use Kimi K3.1 Pro: Setup, Effort, Vision, Cost OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dHlEaFNUd2VIVWZMbHVxLWhRd3M1MVJEbnVmSXpWeTFrS2FMRHVoOEdUbThpTkVRNGNldTlER3ZxNFZPZF8yelBhUjZRbEVLb3pQQlVlUG1pbzJ6SG81ejZrNU5ZQQ?oc=5",
+          "published_at": "2026-12-08T06:04:37+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Agentaus 1 DeepSeek Model: What's Actually Confirmed - NeoTeo",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T05:38:33+00:00",
+      "summary": "Agentaus 1 DeepSeek Model: What's Actually Confirmed NeoTeo",
+      "claims": [
+        "Agentaus 1 DeepSeek Model: What's Actually Confirmed NeoTeo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVhxd040cVFFeFBQUFQ5bExMbkR0U1QzT2c0Q19wbGNsNThnN2lfUTgyb1hCVWxRVElNbFRjOGRJSTdDRVVpMzlmSk8ycVEtMll4a1NUbnZ3aWFGZ3dHNlZjNWpORTlEM1NyRFcyOU9YUzdzRzM1VXRzVE9ZcjdtcFlYMzhYa2YwY2JVcEZzUTNwNHdPV3pMN0dLbTAyVURCSFE1NXZDQllRUFF0dkRKVDBR?oc=5",
+          "published_at": "2026-12-08T05:38:33+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Formula 1 test in Abu Dhabi: Champion Kimi Antonelli and Hamilton in action - SPEEDWEEK.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T05:06:19+00:00",
+      "summary": "Formula 1 test in Abu Dhabi: Champion Kimi Antonelli and Hamilton in action SPEEDWEEK.com",
+      "claims": [
+        "Formula 1 test in Abu Dhabi: Champion Kimi Antonelli and Hamilton in action SPEEDWEEK.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMURxZTdZRnlaSGczR19jZklMQnQ5NVdnZ1Zld1dfd2Q0UmJsY0NYbVdBR2ZMemItM2NEZXFvc01Ka0dleU44eXZuVnVyYWtnZURFdW8taWtFR2tYR19Fc1UxUDdINEdURHVkdFZiLXJWTlpUc1dYd1ZUSldVV0lWLXpuOFNIQjNCMndDbDg5TGN2MjVDNk52M29henRtek9FdTVGbGpuSUJmM2c3NFo3a0hDaTRCZGRURWhSNzNB?oc=5",
+          "published_at": "2026-12-08T05:06:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "NVIDIA's secret China deal helped DeepSeek bypass US chip curbs - NewsBytes",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T04:55:14+00:00",
+      "summary": "Nvidia’s secret Mellanox deal with China may have helped DeepSeek bypass US chip restrictions Firstpost",
+      "claims": [
+        "NVIDIA's secret China deal helped DeepSeek bypass US chip curbs NewsBytes",
+        "Nvidia’s secret Mellanox deal with China may have helped DeepSeek bypass US chip restrictions Firstpost",
+        "Nvidia’s secret China deal helped DeepSeek beat US chip bans and catch up to ChatGPT India Today"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXRsaV94Z0YtNm1ueGg4bm1WZ2E0SFI0RGRlNEZxaGkxOFlPZXFZclJ4Xzh2T3p4SmxzN0FVVzJkTVRORE5QQ2FjdXlEeDNiYV9ySUQ2VWpnTF80ai1BMVBzVFo1N0E1VWhIWDg4MGY2blNHSXpJamMyeHN1bmR4QXNzd0QyRnp3TEZHUERWdml5eXZBdF9tQzA0NzljVDZySUZYQ3pVQWNmZWRFRXlEeEdn?oc=5",
+          "published_at": "2026-12-08T04:55:14+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGwxMXp1aHhjaFN0UlFJd2JuSlV5Sk1WWFp1SHNlOXhKWnRTQ3ZQZnRBZ2JsN0U0YUwxNE9Rb09yZTZxWTY1Y2FyaUpuMzZZRVE2WVlwYzFsZG5DOTlkSUZzSmFnS3BkcmFqUGZpRHFaMUcxRWkyM1VTMG9KT2xJS1JjU3lXNFJxaDNYTzZOeFByRTY2QWdoZFhJb0M0d04xc3dTVmNGOFcxSTVtbUNKa21pZ2h1T3NSOE5JNE9kb2JDNTZqY0FJd2VGcjJwMFRQVDFJ0gHYAUFVX3lxTE9nUzBxZnBfOGZUb0pma2xWOWxZb1NXZ210cHp3elRvTFpaMFFYNWUyNnVTcjVtdU9QRHlYUlZEYW94R1VUaV9BM0FKbVdMZmtvNmdJMjJyU2hkRmhwcWs1ZVhjdE44VE5Jalg1YmQ2RFFWemtyc21ESXlpNTFkblVkOWtCS3Q1U1ppTGMyYnpHMHBPOF9kMFlrSG4wQzYzUHN4ZjdFODFYVDBFZWJhbmFjakVRTGtVZ1hHVjFSRUFjWDlZYU9pdmtCV1d0V2xTaDlhQTJORWdZYQ?oc=5",
+          "published_at": "2026-12-08T04:27:14+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR0Eya1FnN29kUnFaYzhCaktVWllCT0o0bW9yel9DbFRGa0tMc1NaTVFpdkdZanUweTcwZ3phMm5Ia1VibUl0QTM5cFRNM3oxT2JhcWFlcGNBV3d4TWhnbU1iQ2xKS3FrRVI5VjVkbjNhR0xZNGdSUlZNRTNjNGZaMWZvQnZlVGtFU3hCUzVWdEFlOGxWbllWaWhmek50N1dNQ2h4ZVhzVkFHbm5aTnFCR1VzNUoxZEJvbHljRjEwVTZJc2xjVUhmUFNXWWhFbEdkbmdRVXpXNDVjZnpoN3NianRpMmg?oc=5",
+          "published_at": "2026-12-08T03:01:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T04:11:04+00:00",
+      "summary": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws Tempo.co English",
+      "claims": [
+        "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws Tempo.co English",
+        "How OpenAI & Anthropic AI Models Exposed Encryption Flaws AI Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUXBJeU1Ealp5T2FRZm5uQ0JPRmNTLTE5b2tpa0k4ekJRZm1yV1NHMDVOZlJyRXNwN2sxSFZ3YmZMaFg5UXJaeHBsRmJzbU81SThtQlNDeGItb0V4dEY1YTFRRFhSOThvdmdHZ2hWWmsxb3VLWnRkZE1VSnpuSGpjMDBLaW8xVWZLTXlRVkF2QnFvTUtyRFdTVTE1aGxPbEdfTjVhaTVn?oc=5",
+          "published_at": "2026-12-08T04:11:04+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5",
+          "published_at": "2026-12-07T11:17:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Tencent lifts restrictions on employees using external AI models after backlash - People Matters - HR News",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T02:53:07+00:00",
+      "summary": "Tencent lifts restrictions on employees using external AI models after backlash People Matters - HR News",
+      "claims": [
+        "Tencent lifts restrictions on employees using external AI models after backlash People Matters - HR News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFZJdlQ1aU9EeGM3Zy1scWtrS2xHUkhHeG9nbUJjbng2VEV0Y1BlYTI1dmhqTkctSEdJeHg0ZTJVSGxYLUU0M2VVOVJtdHNOUGdubWFzWWVWT2h1c19hQ2dkOUtkVTBtRktneHpQUUV6LVVSY2taZnllTS1EdUk5MW91Y3lEUW92Q0gxYzhxZGw4XzNIUDl3UTg2MVZnNDFnbl81S0ptOHRoa3NNakJad3lXUTNyblNPTVgxSkJwYVY3VTBsRmUxNmxKTmc5N3RyNWlXZHBudklwdTVR?oc=5",
+          "published_at": "2026-12-08T02:53:07+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Why AI Regulation May Be Optimizing the Wrong Frontier - The Regulatory Review",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T05:18:13+00:00",
+      "summary": "Why AI Regulation May Be Optimizing the Wrong Frontier The Regulatory Review",
+      "claims": [
+        "Why AI Regulation May Be Optimizing the Wrong Frontier The Regulatory Review"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUVXU0cyZTJ0MjlxM0VMZkdrcGNSQ1h4eU9Bak5mTFltZi1SbzZZeDBNdlREN3dkVjlXVlRPdERxRy1WWmcwWl9mbExoUGpRLUNRbUJGSnFUTXhFVktNVTk5YmlzZGlvRmlNMVd0M0xwTThsOHNiQXF0LUFnVVN4ZFJhQU00UElDN0UwUHhuRXk3MFlxM3NGODhoMUUtRXRPeGJn?oc=5",
+          "published_at": "2026-12-08T05:18:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Mistral's new AI model can cut car crash simulation time to mere seconds - Business Standard",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T04:58:43+00:00",
+      "summary": "Mistral's new AI model can cut car crash simulation time to mere seconds Business Standard",
+      "claims": [
+        "Mistral's new AI model can cut car crash simulation time to mere seconds Business Standard"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTjJxa2VMOGRLX1ZrWlhSOUQ4cGRJa2pwRU5oS0MtQnEwM2laRGNYQVJDQThmMjM0N0tQbi1oSW1DX2NXRHNVUUJycUVtV2Z0MlBZN3hOWmtyQjRUdy1qNGQ2UEt6Qzg5dGdSZUlPTElIVEJiLTdxY2pDUzlHQkhSQkdfWHJHVmZSQjNZQkNZcVdUT1NwZHFVOTFlNUJPVklCUXBaQ0laR1lMNXF6dURfQllVNy03aVl2QUxfTXg2bENvM1JKUTdZalNMSkRfbzFiRkZCaVhCSkVZNThnbkJvTFoxRTZDOGFXVE1ManQ5bWdtQ0XSAfgBQVVfeXFMUFlsRjZzMEpBRHRPWDg3NGR2dWFSSlc1ckw4SDkzanAydG5pd0tkVEFkaEpBQm5aTWZNSXlicVgyT0VBTkc4VTJvZm5oT1NMVFBWcU9BQUt0a1ZNdG56TllZYTRKRFB5X2hwZkNxUkN2WllOS181cFE5Y2dFbFlVQjctWDlIR2t1VUtYNXJCajJoRDUzTWJGdjkxZ0lxa0RKWmZRVzlSUkdnMk1pb0h2V2wtXzk4T0I0Vnh1TEMwNjVZbk53UFVLSHVjY2E5ajI4eDQ2TlRVb0UxcENQNlE2WUFUUzRvcnZvcUVPdDk4dDBrRVc3cTdHTjM?oc=5",
+          "published_at": "2026-12-08T04:58:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "'Sovereign' Australian AI uses part of China's DeepSeek model - Information Age | ACS",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T02:45:54+00:00",
+      "summary": "'Sovereign' Australian AI uses part of China's DeepSeek model Information Age | ACS",
+      "claims": [
+        "'Sovereign' Australian AI uses part of China's DeepSeek model Information Age | ACS"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTl1NUNuVlRDT2Y4bEFkbjZVUGFTcnBmbGI1VHk3VlcwaGkxaDBfTm02cUw1MVYwb1pLVmdQUk8xdlAtNUlkeHhGeVE5ck5RNmRYU1pRd0hMNEZEb1Y1MnZKNUp2MlBZSzZGOWJIN2hnVEpfbGM5TjQwS0RnTnpOcmFZSnNueVRrTDVVZkRmVlBTSUNCXzAtZkZ5NlREVk1CSXlF?oc=5",
+          "published_at": "2026-12-08T02:45:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "KAIST Traces AI Causal Paths to Fix Wrong Decisions - DongA Science",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T02:45:00+00:00",
+      "summary": "KAIST Traces AI Causal Paths to Fix Wrong Decisions DongA Science",
+      "claims": [
+        "KAIST Traces AI Causal Paths to Fix Wrong Decisions DongA Science"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVWm9zNUxBVS1RN2ZEdlRIdFJmdXlxVmFFUTRsMHlMcEZJczZfWDJDQnc2YjM0bGd6Qy1lLTRCbkVlUmxKR2VNR1ZHNW9ianRZaURqeQ?oc=5",
+          "published_at": "2026-12-08T02:45:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "A RMB 600 Billion Disruptor on a Budget: How DeepSeek’s Open-Source Model Outpaced Closed-Source Rivals - 巴士的報",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T02:38:00+00:00",
+      "summary": "A RMB 600 Billion Disruptor on a Budget: How DeepSeek’s Open-Source Model Outpaced Closed-Source Rivals 巴士的報",
+      "claims": [
+        "A RMB 600 Billion Disruptor on a Budget: How DeepSeek’s Open-Source Model Outpaced Closed-Source Rivals 巴士的報"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmJGVjhOZUJILS01ZzZWbm91M0xmM0s4c0RLXzctMmtrUlRvdVlxamtMa0paVE5RT1lqdlNjV09lbVFFXzRNMm9ENGpqTGNSendZaGR5YVJmQ2c0cU9vcS0zUVo4NmhZV1BWdE1wc2p3dlQ0V0lSYTJTcjhQaW5VdU1BbjJUWmxlT25hYzZ1cjJONzNhVERpeEtNTVhPNDAzeGlTNV9BaWl2YkE1TXJSR0tPYjlROUxZWGhTU1o1dlpFS2RnZFVyRE5qMDYtOHNoUHhnbkYxX0hnMXFTREJQbUVWLVVHWDlR?oc=5",
+          "published_at": "2026-12-08T02:38:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "China’s Artificial Intelligence Strategy And The Challenges Of Labor Transformation - Analysis - Eurasia Review",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T02:26:05+00:00",
+      "summary": "China’s Artificial Intelligence Strategy And The Challenges Of Labor Transformation - Analysis Eurasia Review",
+      "claims": [
+        "China’s Artificial Intelligence Strategy And The Challenges Of Labor Transformation - Analysis Eurasia Review"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcFpFZFRzLUdSM1BwUjN3d09wdVFKOGlzTEV2SjkwNko1U0ZxdWxPdzNZUm4wcElVWXJVSG9PWWNYR1k2RVhMdW95UURFNV9WSFNqcHotSUUwOUZwTV96eExMVjVfOXpuTkpoaVB4RzlYQ19WNHpvXzRaeWR5dVN3TVF5VFBNQ19KcHFUSnk0QUZBaTR5RTJSTk1DSnBUVDgtOXQwMTlwMVlwYzV2Z2dUaldaNk81SkZqQmVTRkp4cGtvZ2FPQ2ZDcVpoQQ?oc=5",
+          "published_at": "2026-12-08T02:26:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The 5 Faces of Power: Inside Kimi Antonelli’s Historic F1 Season - Yahoo Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T02:21:00+00:00",
+      "summary": "The 5 Faces of Power: Inside Kimi Antonelli’s Historic F1 Season Yahoo Sports",
+      "claims": [
+        "The 5 Faces of Power: Inside Kimi Antonelli’s Historic F1 Season Yahoo Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNXZQTzFXbkstampfczlWODlUdV84YTRyMU5nZ0hqbnNUS2hxRk1nWF8wZVBOeXlweW8yVXpnNGZGVTBuYmY5ZWJqVGI4X0pDRTczYm9sNnFGM0RrSENJc3dpRVBNLXZuUFdQX1lHNVVLaTZtbWxEOFMxRmdxNUNDS3l2alMzN0k?oc=5",
+          "published_at": "2026-12-08T02:21:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Microsoft Releases Free Local AI Models for Android Apps - Wisevoter",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T01:54:00+00:00",
+      "summary": "Microsoft Releases Free Local AI Models for Android Apps Wisevoter",
+      "claims": [
+        "Microsoft Releases Free Local AI Models for Android Apps Wisevoter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0xMa3V6UnFRNVIzV1RzbW8xdGhTcmZqQk5ydFh3T1lqUUpnRDhwal9LSlM4Z05jaElHLTVJUG9oM08wOERocGU3YWVfMFpQTkVrbE9BQW1yWmRGWEdmRnQxeWxGWC1nZ1hSVm9FWER4dVJZOUs5SjVlMGpReXBQRWZMRHRrbjBj?oc=5",
+          "published_at": "2026-12-08T01:54:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "TN mulls expanding AI computing access beyond Chennai - The New Indian Express",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T01:38:13+00:00",
+      "summary": "TN mulls expanding AI computing access beyond Chennai The New Indian Express",
+      "claims": [
+        "TN mulls expanding AI computing access beyond Chennai The New Indian Express"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGRZaEZWT1pmUW9DM2NiUmZ1aWNuTjIycVJlZWFtY25SejdELUhia3BNVjE2ZWg5bGlxWVUyeHRhODh2aWNtc0JxU2ZJeERHb0FRRkhLTE5iMHZqZThSSXc1cGc3MFdlZnpwd2Q1QWgyZ0lLNE5VdEY3eGJ5QUprREhnQnJ4eWlESHpUeWgxZmdCMmZ2Rl9LbkJDSlZuQ1gwUHgzMFJHNlFXZVhXMFJuRFFxQlBKVDDSAcQBQVVfeXFMTTV2Nl9ybDNhTU1XbU53UVNoQ00zdVlHUzJaVmdpTlhfMjM2WlRJdVVfTmx5dDhGN1BZZ3IzNDAwdXRUMUpER1EzcW9la2hFenFRb1BvZWw3c0kyZ2JHMVRKUlM5ZmZ5RUR0UXNJQzd1eUQwa29pRmJHbmtnYUZBaXBaeVo0N1pESEhBaUZHVTAzSjRyOGh0NDF1eFU5VEcxUDdhUm9NWHJuRHRuOHFJZ2xzOF82UXNtY0wxVGtzMjZEZUhFeg?oc=5",
+          "published_at": "2026-12-08T01:38:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Chinese AI firm holds back launch over mounting cybersecurity fears - TAG24 NEWS USA INC",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T01:12:11+00:00",
+      "summary": "Chinese AI firm holds back launch over mounting cybersecurity fears TAG24 NEWS USA INC",
+      "claims": [
+        "Chinese AI firm holds back launch over mounting cybersecurity fears TAG24 NEWS USA INC"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0FHYkxGRlFxdkdEZGFQWUlocmExOUdNSGx0QVcxdXZ5VDVaVXpnVFhuZHdpTElDb3dWOU9DYVNTc2lPLVNRbElUelpWbnd4d1AxbXZueFZpcEg2VWQ3RXNxajV1WGJzek1sd0l6N1l0ZWpQVGFsQVlOelBGWUxYM0VUM1MxTDhSaDMtZklkOTVhaEJ1cnlMVlBmT1lsbWdKRTJRMy1pNXAydXJMTGNiSEY3b3ZVZUJ0X25xbVBmOFYwdk1aZFY4Y9IBzgFBVV95cUxPVjhTbkxXSTA1RGtIMWpWT0RkWVpMRVJNXzZnVzlyMUR6RUlhMjZEb2htR1pJRGV5X3hidWtHeER4bENTUGthc2puU1ZxZm9FcklXM1kyNmJMSzMtZFZqdXNsYmFYOWlSVENiTGprMEs1UFQxMVFldEJBSk1xSFN3eWgxbnJ0a0NBS0hDbFNUU0VZMHNidzlYSnM3ZFNHUHE3NTk3ZEhjbzdsWDFBamJBdUlQd2o5SUx3NTl5QU5NMkY1akdKYmd4R3ZWbHJfUQ?oc=5",
+          "published_at": "2026-12-08T01:12:11+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Antonelli - F1's record-breaker - SportyTV",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T01:12:00+00:00",
+      "summary": "Kimi Antonelli - F1's record-breaker SportyTV",
+      "claims": [
+        "Kimi Antonelli - F1's record-breaker SportyTV"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHpqS21QSE1HX28yQ3NRWG14SWdMbTU2bWhJcHczeHgxQ2IxMFc1cWpzOGpnQ2V4Rm9ucjdadVRRbWRFZnhMcWdzbUxLUWtlSEdUZVo3NlJXRGI4Y0JxSTFqdVYyZ1EwTVJZUktfb0RjSE43M19jOEs3WlBmeDNpbTVGZGFjd2tjc2ozem1RaU9wY1lK?oc=5",
+          "published_at": "2026-12-08T01:12:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Chinese AI firms restrict access to models over misuse fears - 联合早报",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-08T00:47:23+00:00",
+      "summary": "Chinese AI firms restrict access to models over misuse fears 联合早报",
+      "claims": [
+        "Chinese AI firms restrict access to models over misuse fears 联合早报"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeW5DRE1vc0ctMWdkS0M5NVlrNmh4d0VQVGN0TEljV1ZNTXlmRExLRkdOUXN1MnNXeWZrZGFjdENpdlhIaTlWN2VTYWtPM0I4cC10cWtjVG5xU0JXZ0VHTWJ6dW5fSGVuQXVIWVBsc2JKcnhaekcteGlORmE0aG9oVVZodFJOajN1UGNDZzkyUjNQV1VxTU1JU0lQcmJjdw?oc=5",
+          "published_at": "2026-12-08T00:47:23+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
