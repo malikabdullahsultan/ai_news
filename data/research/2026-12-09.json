@@ -1,0 +1,960 @@
+{
+  "report_date": "2026-12-09",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-09T04:10:42.476511+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 335
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 67
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 419,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-08T22:34:04+00:00",
+      "summary": "Climate & Sustainability",
+      "claims": [
+        "Climate & Sustainability"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "published_at": "2026-12-08T22:34:04+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-08T21:50:30+00:00",
+      "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...",
+      "claims": [
+        "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+          "published_at": "2026-12-08T21:50:30+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "published_at": "2026-12-08T20:06:21+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-08T19:47:53+00:00",
+      "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
+      "claims": [
+        "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+          "published_at": "2026-12-08T19:47:53+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-08T18:58:34+00:00",
+      "summary": "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf...",
+      "claims": [
+        "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/",
+          "published_at": "2026-12-08T18:58:34+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-08T18:23:10+00:00",
+      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
+      "claims": [
+        "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+          "published_at": "2026-12-08T18:23:10+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "claims": [
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "2026-12-08T18:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-08T17:25:01+00:00",
+      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
+      "claims": [
+        "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma...."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+          "published_at": "2026-12-08T17:25:01+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08031v1 Announce Type: new Abstract: Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar materials, microscale features, and embedded functionalities, which is difficult to achieve using any single AM method. Here, we present a convergent additive manufacturing (CAM) strategy that combines aerosol jet printing (AJP) with liquid crystal display (LCD) printing. LCD printing rapidly constructs complex 3D matrices from rigid, elastomeric, and hydrogel materials, while AJP locally deposits high-resolution sacrificial and conductive features. Their coordinated operation enables embedded microfluidic channels as narrow as 15 microns and metal or conductive polymer based electronics within deformable and nonplanar 3D structures. Representative applications in self-calibrating wearable sweat sensing, and sensor-integrated soft robotics demonstrate harmonious integration of fluidic, electronic, sensing, and mechanical functions within printed architectures. By combining rapid 3D matrix fabrication with localized microscale functional patterning, CAM addresses trade-offs among feature size, material diversity, structural complexity, and embedded functionality, providing a versatile manufacturing framework for integrated microfluidic, wearable, and robotic systems.",
+      "claims": [
+        "arXiv:2612.08031v1 Announce Type: new Abstract: Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar materials, microscale features, and embedded functionalities, which is difficult to achieve using any single AM method. Here, we present a convergent additive manufacturing (CAM) strategy that combines aerosol jet printing (AJP) with liquid crystal display (LCD) printing. LCD printing rapidly constructs complex 3D matrices from rigid, elastomeric, and hydrogel materials, while AJP locally deposits high-resolution sacrificial and conductive features. Their coordinated operation enables embedded microfluidic channels as narrow as 15 microns and metal or conductive polymer based electronics within deformable and nonplanar 3D structures. Representative applications in self-calibrating wearable sweat sensing, and sensor-integrated soft robotics demonstrate harmonious integration of fluidic, electronic, sensing, and mechanical functions within printed architectures. By combining rapid 3D matrix fabrication with localized microscale functional patterning, CAM addresses trade-offs among feature size, material diversity, structural complexity, and embedded functionality, providing a versatile manufacturing framework for integrated microfluidic, wearable, and robotic systems."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08031",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of Embodied Reference Interaction (ERI). In real-world interactions, users naturally and efficiently combine linguistic and non-linguistic cues (\\textit{e.g.}, pointing gestures) to specify target objects and assign tasks. To bridge this gap, we introduce ERIBench, a comprehensive benchmark designed to systematically evaluate the performance of MLLMs in ERI. ERIBench defines five essential dimensions, \\textit{i.e.}, Visual Perception, Visual Reasoning, Intent Inference, Safety and Task Planning, covering 10 distinct tasks and 6,535 high-quality question-answer pairs. Extensive experiments conducted on 14 state-of-the-art (SOTA) MLLMs reveal several critical bottlenecks: insufficient capabilities in complex multimodal reference grounding, inadequate understanding of spatial relationships, and significantly struggle with distance-aware boundary safety judgment. While targeted fine-tuning yields certain improvements, it has not yet reached the ",
+      "claims": [
+        "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of Embodied Reference Interaction (ERI). In real-world interactions, users naturally and efficiently combine linguistic and non-linguistic cues (\\textit{e.g.}, pointing gestures) to specify target objects and assign tasks. To bridge this gap, we introduce ERIBench, a comprehensive benchmark designed to systematically evaluate the performance of MLLMs in ERI. ERIBench defines five essential dimensions, \\textit{i.e.}, Visual Perception, Visual Reasoning, Intent Inference, Safety and Task Planning, covering 10 distinct tasks and 6,535 high-quality question-answer pairs. Extensive experiments conducted on 14 state-of-the-art (SOTA) MLLMs reveal several critical bottlenecks: insufficient capabilities in complex multimodal reference grounding, inadequate understanding of spatial relationships, and significantly struggle with distance-aware boundary safety judgment. While targeted fine-tuning yields certain improvements, it has not yet reached the "
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08034",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08036v1 Announce Type: new Abstract: How do we evaluate robots? As robots increasingly operate alongside people, evaluating their performance requires looking beyond task completion and traditional engineering metrics. With AsimovBM, we aim to lay the foundations for a standardized benchmark for mobile robots operating in human-centered environments, showing not only which robots perform better, but also in which areas and why. AsimovBM extracts sixteen interpretable behavioral features from robot simulations and combines them into four human-perception dimensions: Perceived Dexterity, Perceived Safety, Perceived Social Awareness, and Impression. Using explicit thresholds and literature-informed weights, the framework aims to make evaluations traceable to specific robot behaviors rather than to an opaque scoring system. We present a preliminary evaluation involving two contrasting Unitree G1 policies across three simulated social-navigation scenarios, alongside a human study with 120 participants. Participants distinguished the policies significantly on perceived dexterity and overall impression, but not on safety or social awareness. Notably, AsimovBM identified the same preferred policy on both significant dimensions, despite its metric weights being defined independently of the human ratings. Calibration showed numerical agreement between automated scores and huma",
+      "claims": [
+        "arXiv:2612.08036v1 Announce Type: new Abstract: How do we evaluate robots? As robots increasingly operate alongside people, evaluating their performance requires looking beyond task completion and traditional engineering metrics. With AsimovBM, we aim to lay the foundations for a standardized benchmark for mobile robots operating in human-centered environments, showing not only which robots perform better, but also in which areas and why. AsimovBM extracts sixteen interpretable behavioral features from robot simulations and combines them into four human-perception dimensions: Perceived Dexterity, Perceived Safety, Perceived Social Awareness, and Impression. Using explicit thresholds and literature-informed weights, the framework aims to make evaluations traceable to specific robot behaviors rather than to an opaque scoring system. We present a preliminary evaluation involving two contrasting Unitree G1 policies across three simulated social-navigation scenarios, alongside a human study with 120 participants. Participants distinguished the policies significantly on perceived dexterity and overall impression, but not on safety or social awareness. Notably, AsimovBM identified the same preferred policy on both significant dimensions, despite its metric weights being defined independently of the human ratings. Calibration showed numerical agreement between automated scores and huma"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08036",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Distal-Stable Beam for Continuum Robots",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08040v1 Announce Type: new Abstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under external loads can cause substantial distal pose errors. Existing approaches to increasing distal stiffness primarily address loads applied at the tip, while the response of the distal pose to loads acting on the compliant intermediate section has received less attention. This paper presents the Distal-Stable Beam, a passive structure designed to combine intermediate compliance with distal stability through geometric coupling among two parallel rods and one convergent rod constrained by guide disks. Geometric analysis establishes distal orientation preservation under ideal rod-length constraints and derives a bound on the change in the base-to-tip direction, identifying conditions for approximately straight-line tip motion. A linearized static model incorporating the finite axial rigidity of the rods predicts the stiffness distribution along the beam. Motion capture experiments with initially straight and pre-curved configurations showed that the end-to-end direction changed by less than 1$^\\circ$ under a 1.25-kg load applied at different locations. Measured stiffness ranged from 0.20 N/mm in the intermediate region to 3.17 N/mm near the distal end, yielding a 15.8-fold stiffness contrast. Finally, an actu",
+      "claims": [
+        "arXiv:2612.08040v1 Announce Type: new Abstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under external loads can cause substantial distal pose errors. Existing approaches to increasing distal stiffness primarily address loads applied at the tip, while the response of the distal pose to loads acting on the compliant intermediate section has received less attention. This paper presents the Distal-Stable Beam, a passive structure designed to combine intermediate compliance with distal stability through geometric coupling among two parallel rods and one convergent rod constrained by guide disks. Geometric analysis establishes distal orientation preservation under ideal rod-length constraints and derives a bound on the change in the base-to-tip direction, identifying conditions for approximately straight-line tip motion. A linearized static model incorporating the finite axial rigidity of the rods predicts the stiffness distribution along the beam. Motion capture experiments with initially straight and pre-curved configurations showed that the end-to-end direction changed by less than 1$^\\circ$ under a 1.25-kg load applied at different locations. Measured stiffness ranged from 0.20 N/mm in the intermediate region to 3.17 N/mm near the distal end, yielding a 15.8-fold stiffness contrast. Finally, an actu"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08040",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08041v1 Announce Type: new Abstract: Continuum robots are promising for operation in unstructured environments because of their flexibility and compliance, but their low structural lateral stiffness remains a major limitation. In this study, we propose a stiffness enhancement method for rod-driven continuum robots based on geometric suppression of passive S-shaped deformation modes. The proposed structure introduces intermediate disks that constrain local inclination and redistribute deformation into multiple segments. First, the lateral stiffness characteristics of the simplest two-disk structure are analytically derived using beam deformation theory. The analysis reveals that the lateral stiffness is maximized when the intermediate disk is placed near the region of largest passive inclination, achieving approximately 5.83 times higher stiffness than a conventional single-stage structure. The model is then generalized to multi-disk structures, and the predicted near-optimal disk spacing relationships are derived. In addition, the bending energy required for active deformation is analyzed to evaluate the trade-off between stiffness enhancement and actuation cost. Experimental validation using fabricated prototypes aligns with the theoretical predictions. The results indicate that the proposed method can substantially increase stiffness while requiring only a limited ",
+      "claims": [
+        "arXiv:2612.08041v1 Announce Type: new Abstract: Continuum robots are promising for operation in unstructured environments because of their flexibility and compliance, but their low structural lateral stiffness remains a major limitation. In this study, we propose a stiffness enhancement method for rod-driven continuum robots based on geometric suppression of passive S-shaped deformation modes. The proposed structure introduces intermediate disks that constrain local inclination and redistribute deformation into multiple segments. First, the lateral stiffness characteristics of the simplest two-disk structure are analytically derived using beam deformation theory. The analysis reveals that the lateral stiffness is maximized when the intermediate disk is placed near the region of largest passive inclination, achieving approximately 5.83 times higher stiffness than a conventional single-stage structure. The model is then generalized to multi-disk structures, and the predicted near-optimal disk spacing relationships are derived. In addition, the bending energy required for active deformation is analyzed to evaluate the trade-off between stiffness enhancement and actuation cost. Experimental validation using fabricated prototypes aligns with the theoretical predictions. The results indicate that the proposed method can substantially increase stiffness while requiring only a limited "
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08041",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08042v1 Announce Type: new Abstract: When a robot trained by behavior cloning fails to complete a task, its overall success rate does not explain where or how it fails. A low score may reflect difficulty at a particular task stage, or different failure patterns across trials. We introduce PhaseDiag, a diagnostic framework that complements overall performance measures with stage-by-stage evaluation. By assessing policy behavior at meaningful points in a task, PhaseDiag provides a more detailed picture of a policy's strengths and limitations than a single success rate can. We apply PhaseDiag to behavior-cloning policies trained for 50 (BC-50) and 500 (BC-500) epochs in the robosuite simulation tasks Lift and Stack. The results reveal differences across task stages, training durations, and evaluation conditions that overall success rates alone would not show. They also indicate that longer training does not consistently improve all measures. These findings demonstrate the value of describing policy performance as a profile of capabilities and limitations, rather than reducing it to a single number. PhaseDiag is intended to complement standard evaluation metrics and support more informative analysis of policy failures.",
+      "claims": [
+        "arXiv:2612.08042v1 Announce Type: new Abstract: When a robot trained by behavior cloning fails to complete a task, its overall success rate does not explain where or how it fails. A low score may reflect difficulty at a particular task stage, or different failure patterns across trials. We introduce PhaseDiag, a diagnostic framework that complements overall performance measures with stage-by-stage evaluation. By assessing policy behavior at meaningful points in a task, PhaseDiag provides a more detailed picture of a policy's strengths and limitations than a single success rate can. We apply PhaseDiag to behavior-cloning policies trained for 50 (BC-50) and 500 (BC-500) epochs in the robosuite simulation tasks Lift and Stack. The results reveal differences across task stages, training durations, and evaluation conditions that overall success rates alone would not show. They also indicate that longer training does not consistently improve all measures. These findings demonstrate the value of describing policy performance as a profile of capabilities and limitations, rather than reducing it to a single number. PhaseDiag is intended to complement standard evaluation metrics and support more informative analysis of policy failures."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08042",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08044v1 Announce Type: new Abstract: Robotic apple harvesting is constrained not only by fruit detection but also by uncertain detachment, compliant branch motion, foliage occlusion, and potentially harmful robot--canopy interaction. Collecting sufficient physical interaction data in commercial orchards is costly, seasonal, and difficult to reproduce safely. We present \\textbf{OrchardWorld-Sim}, a physics-grounded digital-orchard workflow that uses randomized-action and checkpoint-restored trajectories to learn action-conditioned predictive models for apple-harvesting robots. Built on OrchardBench, the workflow generates synchronized RGB-D observations, robot state, executed actions, contact events, fruit-detachment outcomes, and post-action observations across domain-randomized canopies. A 15.4\\,M-parameter latent-dynamics model predicts harvest success, fruit detachment, branch contact, damage, target visibility, and execution time to rank candidate actions and abstain when expected utility is low. From 20,394 valid decisions collected on 4,880 randomized trees, the model improved detachment prediction over detector-only features (AUROC 0.778 versus 0.664) and harvest-success prediction (AP 0.469 versus 0.245). An action-aware gradient-boosted baseline without images came close on success and contact ranking, whereas the world model was clearly better at predicting",
+      "claims": [
+        "arXiv:2612.08044v1 Announce Type: new Abstract: Robotic apple harvesting is constrained not only by fruit detection but also by uncertain detachment, compliant branch motion, foliage occlusion, and potentially harmful robot--canopy interaction. Collecting sufficient physical interaction data in commercial orchards is costly, seasonal, and difficult to reproduce safely. We present \\textbf{OrchardWorld-Sim}, a physics-grounded digital-orchard workflow that uses randomized-action and checkpoint-restored trajectories to learn action-conditioned predictive models for apple-harvesting robots. Built on OrchardBench, the workflow generates synchronized RGB-D observations, robot state, executed actions, contact events, fruit-detachment outcomes, and post-action observations across domain-randomized canopies. A 15.4\\,M-parameter latent-dynamics model predicts harvest success, fruit detachment, branch contact, damage, target visibility, and execution time to rank candidate actions and abstain when expected utility is low. From 20,394 valid decisions collected on 4,880 randomized trees, the model improved detachment prediction over detector-only features (AUROC 0.778 versus 0.664) and harvest-success prediction (AP 0.469 versus 0.245). An action-aware gradient-boosted baseline without images came close on success and contact ranking, whereas the world model was clearly better at predicting"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08044",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08045v1 Announce Type: new Abstract: A difference of a few words can sometimes create a large change in meaning, but what if the words change and the meaning remains the same? Embodied AI planners can turn open-ended language instructions into robot plans, and, in foundation model-driven robots, these planners often sit above the policy or skill library that acts. Surprisingly, we show that simply rephrasing an instruction can make these planners consistently fail. We test six kinds of rephrasings, from reordering a request without changing its meaning to adding \"but not the red one,\" \"only if the basket is empty,\" or \"never mind,\" on five planner designs and five foundation models. Even though nearly every setup handles plain instructions well, most fail on more than half of the instructions of at least one kind. Furthermore, we find that how a planner is built matters as much as which LLM or VLM it uses as its backbone: with the same model, one planner might wrongly act on instructions it should not, while another will almost never act on instructions where it should. While stronger models are often better, we find they still frequently fail. Finally, we show that simply inspecting the final scene is insufficient to detect failures: about one in eight plans that break the instruction still end with a correct-looking scene.",
+      "claims": [
+        "arXiv:2612.08045v1 Announce Type: new Abstract: A difference of a few words can sometimes create a large change in meaning, but what if the words change and the meaning remains the same? Embodied AI planners can turn open-ended language instructions into robot plans, and, in foundation model-driven robots, these planners often sit above the policy or skill library that acts. Surprisingly, we show that simply rephrasing an instruction can make these planners consistently fail. We test six kinds of rephrasings, from reordering a request without changing its meaning to adding \"but not the red one,\" \"only if the basket is empty,\" or \"never mind,\" on five planner designs and five foundation models. Even though nearly every setup handles plain instructions well, most fail on more than half of the instructions of at least one kind. Furthermore, we find that how a planner is built matters as much as which LLM or VLM it uses as its backbone: with the same model, one planner might wrongly act on instructions it should not, while another will almost never act on instructions where it should. While stronger models are often better, we find they still frequently fail. Finally, we show that simply inspecting the final scene is insufficient to detect failures: about one in eight plans that break the instruction still end with a correct-looking scene."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.08045",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Muse Ember 1.1 vs DeepSeek V4.1 Pro: one side is empty - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-09T03:40:35+00:00",
+      "summary": "Muse Ember 1.1 vs DeepSeek V4.1 Pro: one side is empty OrcaRouter",
+      "claims": [
+        "Muse Ember 1.1 vs DeepSeek V4.1 Pro: one side is empty OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VeW8tS0Y4VnE5OVYxdDAwTzhoYm5lSFFPWFBfQjVmZGNWeW82SzlIbkVaM0o4cHRwd3B1SmVCTU55WFpEN043ZTRLNXNfN0F1UnRsNUJ6XzY2c0JsTWlhSWIxWjBtX0RaX0xRNzhSMFVwTnBy?oc=5",
+          "published_at": "2026-12-09T03:40:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Nano Banana 3 vs Qwen Image 3.0: 8K Against a 2K Wall - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-09T02:50:30+00:00",
+      "summary": "Nano Banana 3 vs Qwen Image 3.0: 8K Against a 2K Wall OrcaRouter",
+      "claims": [
+        "Nano Banana 3 vs Qwen Image 3.0: 8K Against a 2K Wall OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxOGFFaWtwY1dFOXVGaHphUTItMFBtdGU3TWpBQ3QyakxTdW03cmtqSHgtNG83UVEzaXc5NzF0S1ZYc2FZR1FzVVE2NUhCLWtfZ1BReVBoZEhoZXFySmk2U3VkblNZWkdiOTI2a0tRWQ?oc=5",
+          "published_at": "2026-12-09T02:50:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test - The Defiant",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-09T02:12:21+00:00",
+      "summary": "Modeled Kimi Test Estimates Up to 5x Tokens per Dollar for Nvidia’s Rubin www.tokenpost.com",
+      "claims": [
+        "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test The Defiant",
+        "Modeled Kimi Test Estimates Up to 5x Tokens per Dollar for Nvidia’s Rubin www.tokenpost.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzQwcHJ6T0xCMWhGc1dCS053d3p2aDd6aTh2blFaeXl6dHJ0TnZSUTZCclVjLXN1VEhiUmZpeUd4aWh2cGlSLWlQYnVJVDNqZjhqS0JkOUJ3U2llZVJOQ284U2pqOC03SVlUMUlhc0FBQTd1OGU4MmJOdHFJQzZjM1dGaEFKWDAtVFNPbW01aU9yazdNblZpWnN5c2FkRE9rdzh3?oc=5",
+          "published_at": "2026-12-09T02:12:21+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JUzdtY25hQ2J2UEo2ZTVjdFZiNy11bTlFSUhVei1pRnpLdVpFbHlIY3BXUHhIMjNnNzVlbjZTc0FhMU9zVlV4QjRGb1lGUWZaSXdUV2w0RHd0Xzg?oc=5",
+          "published_at": "2026-12-09T02:04:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Moonshot AI Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges - TechGig",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-09T00:13:15+00:00",
+      "summary": "UK AISI says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges MLQ.ai",
+      "claims": [
+        "Moonshot AI Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges TechGig",
+        "AISI: Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on Cyber Ranges AI Weekly",
+        "UK AISI says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges MLQ.ai"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTjhDY2p3VWp4ckZ2ZmMxOGxTVEtlVE5yOGxFVHIxSVJPQ0tZd3RwcnhXMmJjUGtiRjR1Zno4eWNYdmU2NmlWMlJzQjZSV0RHLTU1ZnNFQ2tYMnJ4NlFnNnRZYzF1S0Q1VU9nalpRZ21BamRSczcyR2xtd1RWNHVMQ1RDQ1NRZWdfZ2FiU3hrUnR5dG9NVGQ3cHdicVBrQlRSNm40WThuMUx3RU3SAasBQVVfeXFMUE44Q2Nqd1VqeHJGdmZjMThsU1RLZVROcjhsRVRyMUlST0NLWXd0cHJ4VzJiY1BrYkY0dWZ6OHljWHZlNjZpVjJSc0I2UldERy01NWZzRUNrWDJyeDZRZzZ0WWMxdUtENVVPZ2paUWdtQWpkUnM3MkdsbXdUVjR1TENUQ0NTUWVnX2dhYlN4a1J0eXRvTVRkN3B3YnFQa0JUUjZuNFk4bjFMd0VN?oc=5",
+          "published_at": "2026-12-09T00:13:15+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dWSFhUU2hSbnc4UGlfVW9BWmxSMWtVajNVZ2hlUWpGbWp0LXN0X1BNbjFaaV9EN3VSWUhGWTlHN3FpRDZ5SUU5NnZzVl9XdEdOZ01PbzJkLWNmQ1RyTnJhdm1wYzl3UjZsLTFPZGNKS0FwVkVOZ1E1Qm1qWWtQb2hCTFhGdVZsVWVjYy1yaldKZjJzaXFFalY5YWk?oc=5",
+          "published_at": "2026-12-08T18:27:49+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFI3OWpsVFJSS3Y3MlhKSFJ5NVR4V2lhNFdDc3Fsb3licFdOYVp4T2tqV3dLTEw1NUd3MmNKTDRDeVVMWnZRWnI1ZVE2Mjl4Qk82b1pic3pJNmNIT0hXM1hjdGFRQ2ZNMTdnRjI5V3A3el9oWWoxNG83X05ScFMwc3pIaE8zTC16Q2RIUkV4Tm5VdC1VNHBXX1hia1lKLTJORFg1MDAxS3phTk94cncyQ3NJZ2dZNG5idHRfck5vZE9RcUdIck1KUUZKeWZWdVBrZ21tUjYtc2lGdw?oc=5",
+          "published_at": "2026-12-08T17:37:07+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Qwen 4: 57 billion parameters offload 20 billion - El-Balad.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T23:57:30+00:00",
+      "summary": "Qwen 4: 57 billion parameters offload 20 billion El-Balad.com",
+      "claims": [
+        "Qwen 4: 57 billion parameters offload 20 billion El-Balad.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vUEFTQ0lKa2lJWnlmclNNMU5Pbm9ScXJKLWpwYXZ0OFRkM3NOU091QlBOZ3BNd1diWGs1SnFmbWZlLW5UNVlwTA?oc=5",
+          "published_at": "2026-12-08T23:57:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "OpenCode says GLM 5.3 and DeepSeek V4.1 Flash are now 60% off - Digg",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T23:33:22+00:00",
+      "summary": "OpenCode says GLM 5.3 and DeepSeek V4.1 Flash are now 60% off Digg",
+      "claims": [
+        "OpenCode says GLM 5.3 and DeepSeek V4.1 Flash are now 60% off Digg"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WMTFNb1VtT0hHNjVOcXEtNFVGc3haRXVGN24xXzN4ajltSEppTzA4eUFKV3V1R2NzWUhWNWJfNXJxQQ?oc=5",
+          "published_at": "2026-12-08T23:33:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Nvidia's Hidden 2019 Beijing Deal Boosted DeepSeek's Network - AI Weekly",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T22:57:21+00:00",
+      "summary": "Nvidia's Hidden 2019 Beijing Deal Boosted DeepSeek's Network AI Weekly",
+      "claims": [
+        "Nvidia's Hidden 2019 Beijing Deal Boosted DeepSeek's Network AI Weekly"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQanQwWnNsaVZuZEtjM2VoOVBnUWltS1hNMDhNdWR5TklTMDY4c2tNeTdsTWZxd0VZRmpmVzVVTmxfQjA1RjhqQnpwbUI1Q1BXbDlnOTZkbm1GNkI0blJSb2pfZ3dLcXVjdWNHazBnY3FtY1BQSnZURlA0dmlOV0pyOFZKYmY2MGJqTnlkcndB?oc=5",
+          "published_at": "2026-12-08T22:57:21+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi and Claude Fail AISI’s Hardest Cyber Range in 12 Attempts - www.tokenpost.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-08T21:24:28+00:00",
+      "summary": "Kimi and Claude Fail AISI’s Hardest Cyber Range in 12 Attempts www.tokenpost.com",
+      "claims": [
+        "Kimi and Claude Fail AISI’s Hardest Cyber Range in 12 Attempts www.tokenpost.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81X19jdkREcHpqSlU2Mjk1NHBZM3ZrSGdRbXNVSlBHbW1NYnpWdzBUWDV0aVJYX0xWV1czSnU1bElzZWZUQTA2S3kwbXRKY0xaOEs0MG9uQ0h5aGM?oc=5",
+          "published_at": "2026-12-08T21:24:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    }
+  ]
+}
