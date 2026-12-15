@@ -1,0 +1,951 @@
+{
+  "report_date": "2026-12-16",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-15T16:05:35.882926+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "error",
+      "error": "no element found: line 5456, column 1102"
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 57
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 9,
+  "raw_item_count": 169,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "published_at": "2026-12-15T15:47:52+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "published_at": "2026-12-15T15:13:08+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "published_at": "2026-12-15T15:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "published_at": "2026-12-15T14:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "category": "models",
+      "company": "OpenAI",
+      "region": "US",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "claims": [
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+      ],
+      "primary_sources": [
+        {
+          "name": "OpenAI News",
+          "organization": "OpenAI",
+          "region": "US",
+          "kind": "official",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "published_at": "2026-12-15T06:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "coding",
+        "models",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-15T00:07:43+00:00",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "claims": [
+        "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "published_at": "2026-12-15T00:07:43+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-15T00:00:09+00:00",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+      "claims": [
+        "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "published_at": "2026-12-15T00:00:09+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "published_at": "2026-12-15T00:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek V4.1-Flash-1214 uses Nvidia, Huawei chips - CASRAI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T15:33:23+00:00",
+      "summary": "DeepSeek Says V4.1 Flash 1214 Trained with Nvidia Chips and Huawei Ascend 950DT Briefs Finance",
+      "claims": [
+        "DeepSeek V4.1-Flash-1214 uses Nvidia, Huawei chips CASRAI",
+        "DeepSeek Uses NVIDIA and Huawei Chips to Upgrade DeepSeek V4.1 Flash Series Models AAstocks",
+        "DeepSeek Says V4.1 Flash 1214 Trained with Nvidia Chips and Huawei Ascend 950DT Briefs Finance"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczlGU2Y4Nm04aW9GNi11dHQtTzFfS3UtS3ZNS0w3YVFsaXYtSHFXVzBpWEJiWlJ5RmJUZEs5M3RNRkU1T3RXRGZqZ3BiRjVzd0N6TTlPM3hXUjhGZ2RMMzRhSVQ2NE1JR2s1bTk4bVVtc3pFVnE4bjJhWVpUT0NLOFYwcUtIQQ?oc=5",
+          "published_at": "2026-12-15T15:33:23+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkxjVnhoZ3NscmJLeEVtSjJBQ0VhTmZQQkpNb19DM1hBMlZJQnRVa2tjemsxV25CMXlPeXJscW1LVEZybGRmeXk1R2NNLXVvbFFfZHN0V1dQaWhwN0FvN1FENHN5TExCbkZYZnU1cXl5YTRCTFAxN1B4a3FrSFhBRkZhNXhwUQ?oc=5",
+          "published_at": "2026-12-15T01:55:00+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkdOQkhYcFBqM2FqRnJEQUx5SlB0MzZVSDlvNEN4RmNzcEtxRk9IY0RINzlhc2RST0dBT0FVODhubzhRTktaQ0NmVXNuU25iYzk3bWdQNklPNGl4QU84YkF2cTBoMDlCXzRzYm9QaVdrQUM3MldTU1A3TlRZbHRSZ0RRd0tUZGpYQ3h1SC12VVY?oc=5",
+          "published_at": "2026-12-14T21:37:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks - The Rundown AI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T15:20:45+00:00",
+      "summary": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks The Rundown AI",
+      "claims": [
+        "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks The Rundown AI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJQ1V3aVNyRjF6WDdsUk5udjczbUtlOVhReFZ5T0sxQms1ZjZ5alhMWmkyaEREclpFUklFLS0wRnVsZy02V2xaV2FKeU1MQVplejRvSm1rdlh6SldHU0lpamdOUklkQ0d2YUJrVEQ1aXVxenAyS2pZ?oc=5",
+          "published_at": "2026-12-15T15:20:45+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance - Notebookcheck",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T15:06:00+00:00",
+      "summary": "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance Notebookcheck",
+      "claims": [
+        "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance Notebookcheck"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcHRPdWpibVdzZTVhM0FLT2x6Q3Z0cUF2R0F3Rncta1BLWWdTQnI2anNrRTI5M1lSQ0VEdVpCQ2NRR3lKTHJWZWM0UjVtZnNnQ0VBMGhnaFJibDZUVHhxRFJwZjF2bEZYSkZrTUtHYzQ0VVRZQVFMN2hVS0J0dHN2U1l3WXU4YTh5dTdvYWFXOHJsd1BUaTFmTDRDd1BsSG1rcnlZT29hVjg4emhtZDlHbTFGY2hFbmphQzZ2Z2pRMkJ1c0lHeGV0RDN2Sm8xd2N5enZWbTFR?oc=5",
+          "published_at": "2026-12-15T15:06:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use - eWeek",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T14:21:58+00:00",
+      "summary": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use eWeek",
+      "claims": [
+        "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use eWeek"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44SV8yMTVLcHhvc0tQTUNncldFVFBMNnZCalBqOUJMQjdqeEtOUmpsSnlfSWxIOXNnS1U2TklsVDhwT0JMNzB1YkpuYXhWQkZjdG1UNmFUNFBqdEVCOEtobjRGcURoMUZPZkdLT1ZabXliYVhOZzF2UmdZSlc?oc=5",
+          "published_at": "2026-12-15T14:21:58+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion - Motorsport.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T14:00:10+00:00",
+      "summary": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion Motorsport.com",
+      "claims": [
+        "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion Motorsport.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM1RlRUd1MWhsOU04ZmsyZWZhd1ByRENfVnRUckhCTnpPeDFpUGhRd3N6MWhsZUxxdm9hWjdyYVZyUl9ucUExLUNXY0twMjFrSWNHcWdRMFp6U3QzZlBWN0RqU25aa2h5aFBTV2I3b3Y0U0gzdm9PVnhXTHlBLWcwQl9kTHRTYXN2Slo5c0dZX280VnRUMnJURTJENnFSNE15Tkh2YlJWLWo3NmdBTTlDUF90azdtVENrZWR2cUpJN0x4RXNGaGlLLUpKX0Zld3Rh?oc=5",
+          "published_at": "2026-12-15T14:00:10+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei Admits on 60 Minutes That 'We Don't Know' What Happens Inside AI Models - International Business Times UK",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T13:58:50+00:00",
+      "summary": "Anthropic CEO Dario Amodei Admits on 60 Minutes That 'We Don't Know' What Happens Inside AI Models International Business Times UK",
+      "claims": [
+        "Anthropic CEO Dario Amodei Admits on 60 Minutes That 'We Don't Know' What Happens Inside AI Models International Business Times UK",
+        "We Don’t Know How AI Models Work: Anthropic CEO Dario Amodei UrduPoint"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVZFR1RiTnpHel9pYlAwRW5vNWFlUFpMOGZMYkU2eXJ4SDVSTElyTW02UEwtMU51OTZ0dTdwazRuVVVKZ0c0aTlNWkFZUi1Bb1NyemZYblNVbWtYRVcwcy1FUHVVVjdyY1p2Z0QtZDhON0RnQlJYZGtBLTJpaFU5bjNzY3dPVU0?oc=5",
+          "published_at": "2026-12-15T13:58:50+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaS1oYkc5WVFmMEJSaWpqNzRQNmZsN1VxakE2eHU4aGt0d1dGdFRFdlJZYVdLYXdzMkRnb18yNUh0R2pLLTdBTnZIT0RwS29qdEdqX1lDaVA5bkUtYmJ6VDN2SDRKMHViTG9xNk02QnlVZ1JvejFfSXN1NEpUOFhtSFNMSnp6cy1RZUk5Unl2U3BFMmtsTGpjYXp4TS1WeGVMNU0xZFd4TmdJNk5WUDZ2V2ZmNUhRYldUWDNFeFBmWnd1Q0VZbXJicW93QWRIVTd6azNiM25R?oc=5",
+          "published_at": "2026-12-15T03:55:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model - China Daily",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T13:57:13+00:00",
+      "summary": "DeepSeek Combines Huawei and Nvidia Chips to Train Latest AI Model, Signals China's Push for Semiconductor Independence CXO Digitalpulse",
+      "claims": [
+        "DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model China Daily",
+        "DeepSeek Combines Huawei and Nvidia Chips to Train Latest AI Model, Signals China's Push for Semiconductor Independence CXO Digitalpulse"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yOW41YUhrYTV4Z01yMmFVTnBYaEdMYktKY0Y4VGlFUTZLdUZFUFNQVGJ1ZVJMSmd1VzN4UUd5VWZ5eHVmLTBVWXV1SG52Y0NhY2pNSlNWUWhCNVlpU3VqSjExV054Nk5lMFRZQWdUcnJCRko2Uk51a1h3WkpuUQ?oc=5",
+          "published_at": "2026-12-15T13:57:13+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0IxcFgxRUUyNlJsX3ZldlpxVW9NQzRacFVkdThRdlJUT3AweEJmQmFiUFZKaGJaVHBwaHl5cm9KMWRnWFlzSzRVd3NydVRGYjFtdXZwTHdTS0FWU202WlhYSU4tY1dJTEoxZDFHR1BKREhPZnRkTWo1eWVpalRaREhnVTQ4czBTUS0xOHNnbS1CZTk3d21HUFFIVHpOX29GdWRzZF9jUWlvWTU4c0NTU1hIMi1PVE1pTDdZOTBpZUk4N3JiVEo0MnNjWUVVX3NKWkFQMDNGYVdGcjRLdi1zS3JpU3g?oc=5",
+          "published_at": "2026-12-15T07:30:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T13:22:02+00:00",
+      "summary": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? The Motley Fool",
+      "claims": [
+        "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? The Motley Fool"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZXc0tEOUROZHJLYkJxeHExaThUNHFrSWZhSXdBQS1CVldvdmVpemlkaFM0TEJjUENSRzNoQUVjZWZNSE5IY05FUG9uVER0bDdhNnpBSUNCVW1sMU9pU0p5UkM0Um1jZWhqZGhueld5WTFzSFJEakVzalNPUURldWd3cUQ1bVFhN3FUZXVzYUMyR0hhUlFyU2N1eEhBTnlYT3lfRmVaUk5hSHVQeVg2LTZ0SWt4dlU2M0hfZ0pnemw1TjRzYTdBajFadHdyUQ?oc=5",
+          "published_at": "2026-12-15T13:22:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Kenya firms face Sh5m fine for using citizens’ data to train AI models - Business Daily",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T15:45:00+00:00",
+      "summary": "Kenya firms face Sh5m fine for using citizens’ data to train AI models Business Daily",
+      "claims": [
+        "Kenya firms face Sh5m fine for using citizens’ data to train AI models Business Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXVQYTlpWDhJWmg5RGtVRUZmMDJlVjJpelpkR056MmFiQXdNaHVnRHVZY09uellOZ3Nkc0VFZWRFUmZlZElMOTZlSWc5OTZZOGdzMDItcVhWaHJxYlJsb0FRd3J1Wm4yS3pzS3NwODZaQ3NkMFBjaW5aSW8yTEZ4ZkNSR1dQbWU0SXRmbjJhRHN1ZW8wa2lEU184a3BwMk9sVUhEclM0TDNLWTREWnl6ZUVHd3NQRHMtcTduX1lWdGJoQnczeVpB?oc=5",
+          "published_at": "2026-12-15T15:45:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Artificial Intelligence - AI supply chain risk could bring businesses to a standstill - teiss",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T15:37:37+00:00",
+      "summary": "Artificial Intelligence - AI supply chain risk could bring businesses to a standstill teiss",
+      "claims": [
+        "Artificial Intelligence - AI supply chain risk could bring businesses to a standstill teiss"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFhSWWo1TjJMWW5DMjdiZFlvT19hR3FwR2NtMkVWQTQ1ZUE0MGZqN2dGZGtqUmNORXN6Y2owaUV4bGViYjZSd1AwZnNfQm5QUlE5dl8teGpTaGtrZExoWHhNSENFYlhUcVQtUVFWYUc4MlEwcnRxU3kwX29RcW5oRjRnM1dmWXdFS2diMlpVR010eG1ZUHlCVkJnWnJyU1d1TmFvdW1EeXlOdEpyZnI3eWdOV3J1dnVZSmlOZmxkay0?oc=5",
+          "published_at": "2026-12-15T15:37:37+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Cerence AI & Qualcomm Move In-Car Gen AI to the Edge - AI Magazine",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "summary": "Cerence AI & Qualcomm Move In-Car Gen AI to the Edge AI Magazine",
+      "claims": [
+        "Cerence AI & Qualcomm Move In-Car Gen AI to the Edge AI Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzN2MzlEUC1LTUJiRHd3THZ6NmlVOEtXb2hRVkFld1FHVzNhSDI3Uko1QW9xOWF0MHFBbllyRkF6MGR0MVluNW4zNTczYkljYWpUckhKZVRRVGNUcVlHMnk5MlpnbjhkTTRkNlRJb3U2bkNMMG9UalFGRG1hR3E0V21QSTNDeHdHOVVMN3pSbkVGQmlsUnNCeUctcGlNdmhNejdRWGVZS2dXejZXR2V6S1FGdU5QT1E?oc=5",
+          "published_at": "2026-12-15T15:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "UK Seeks Sovereign Defense Artificial Intelligence Model - Aviation Week",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T14:54:29+00:00",
+      "summary": "UK Seeks Sovereign Defense Artificial Intelligence Model Aviation Week",
+      "claims": [
+        "UK Seeks Sovereign Defense Artificial Intelligence Model Aviation Week"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0I2czNuYUNTNUJnaUw4dy1Yamo4T21kZXBqamNPWHFNbi1mYzd5RWs3YVY0MXJuYWRmdzhhdkVqdDRDSmVfa2htbV96anlEa0FMcndEZ2xzZWxESHVfeGpDQ1Q5UHdhSzgydlFqeWNzX2F4cl9ZMTRudzd0RWFwRWRIdzU2WjNIeEhzZThna05XMk5ZYmwySUVURTlWaGwzNXFjUkpWQWZ4SEU2YWN1eXZsM0I?oc=5",
+          "published_at": "2026-12-15T14:54:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The singularity has started: evidence for the major AI shift in 2026 - Bruegel",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T14:37:30+00:00",
+      "summary": "The singularity has started: evidence for the major AI shift in 2026 Bruegel",
+      "claims": [
+        "The singularity has started: evidence for the major AI shift in 2026 Bruegel"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURrSnM4QnJsZzlvU0p3c2FWSFpyeUFMYWJFMnlPY1JEelZRWWFEdkdINlJsajlOWEFtREg5YTdCUWZBSXFZMDF2amtRUWhMNU5tX1lvM05pSFRDM2lPYi1feFR4WU5vNmc0eGhmVEwySFhRSFpJLXVNbmIzMUtvN2Fta3pPczNaZ0lhTFl3?oc=5",
+          "published_at": "2026-12-15T14:37:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Russell reacts to Antonelli fight after Canada Sprint win - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T14:22:19+00:00",
+      "summary": "Russell reacts to Antonelli fight after Canada Sprint win Formula 1",
+      "claims": [
+        "Russell reacts to Antonelli fight after Canada Sprint win Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSXRXWHlFd1hMdzlaVXRLOEVXUnNlRDJmSjk5a0htTDlpUnFJRVdfRl9IRzVocUVDQjFTWHUxcWFMbG5RTVpiajQ0WUhMYVAzcmNjMmE2SnBiaWxYQ21OenFrV2tpVF9LM1BONTUyTGJIVktDTktDTzFPOTJjM2lyZHhDcHZTSngxMUlSaVZoWnlKcHJLeFNQaEx5ZWhCU3htQlJJUzlyckVTQVp2elZiTVJ4VHI3cDFpekxGV0tRdUVFbjNLWEtueDA3VEFJNFBQb09yR3hjMjZoN3M1em1zSzZKN1YwYmlFVWRFbGVaSE8zNUtza0JWQlFKVFJwQ19MdUt1V0J1ajkxNFFZVWc?oc=5",
+          "published_at": "2026-12-15T14:22:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "How Antonelli’s season compares to other young champions' - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-15T13:59:00+00:00",
+      "summary": "How Antonelli’s season compares to other young champions' Formula 1",
+      "claims": [
+        "How Antonelli’s season compares to other young champions' Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYnZhLU9SOC1CNHBPemw1Mnk0eTVJT1hrMHFDcm5teG8xeFJkcDctMkdCWUtHSXFsdkNXVnVLaEdYaXBxQzFJSENJbUpQaHJJN2hjRWlEMGV2ZnF1YWc4QlJmcTdlSG9xOWhlU3Zma01oV0hOREVBSy0wQ2FIVjZKQW1kYVFDSFdJdjBnSWhNdmo0aHRlbFVzMXdkVDI2YnFTZWRUc2lqSS1Rdk9fNGppODlGZ0hzVEczNmpfdWN6ZEZObEVfQkdBNFE1WlFYbmZ6bXR1NGVreDRzRXJvSm1lVzA0eUJ6WWF3aEpVMVFvMFA?oc=5",
+          "published_at": "2026-12-15T13:59:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins - Science Daily",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-15T13:24:47+00:00",
+      "summary": "AI could help prevent rheumatoid arthritis before the pain begins Science Daily",
+      "claims": [
+        "AI could help prevent rheumatoid arthritis before the pain begins Science Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5",
+          "published_at": "2026-12-15T13:24:47+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
