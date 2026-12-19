@@ -1,0 +1,958 @@
+{
+  "report_date": "2026-12-20",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-19T22:23:21.890442+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "no element found: line 11423, column 1"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 48
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 9,
+  "raw_item_count": 153,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-18T22:05:00+00:00",
+      "summary": "Machine Intelligence",
+      "claims": [
+        "Machine Intelligence"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+          "published_at": "2026-12-18T22:05:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-18T19:40:00+00:00",
+      "summary": "Algorithms & Theory",
+      "claims": [
+        "Algorithms & Theory"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "published_at": "2026-12-18T19:40:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-18T17:40:22+00:00",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "claims": [
+        "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+          "published_at": "2026-12-18T17:40:22+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "summary": "Health & Bioscience",
+      "claims": [
+        "Health & Bioscience"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "published_at": "2026-12-18T16:53:57+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "published_at": "2026-12-18T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "OpenAI Etched Kimi-K3 kernel: what roofline means - NeoTeo",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T21:58:34+00:00",
+      "summary": "OpenAI Etched Kimi-K3 kernel: what roofline means NeoTeo",
+      "claims": [
+        "OpenAI Etched Kimi-K3 kernel: what roofline means NeoTeo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORk1BbXJaWURUb2hlNFdnWlBPeDdmNUJMOGlvNktqRXplc3d6SmJTR2YtbFRwMVVWd3FxTnFPMElYVkN3YnpfYl9ZZ3BtZXR6N25fRXhsbEJLeEtXbVhZV3F0ZEVTTkJJekRDX0p3LWV0UlJwMm0wRE53ODRoTmxibHc4Mk9QdHdpaVBGM1haVXpxck5YYWZRbHNGeGwzU25GNlE?oc=5",
+          "published_at": "2026-12-19T21:58:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Mistral 5 Flash & Nano Vs DeepSeek V4.1 Flash - theoptimist.news",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T21:30:25+00:00",
+      "summary": "Mistral 5 Flash & Nano Vs DeepSeek V4.1 Flash theoptimist.news",
+      "claims": [
+        "Mistral 5 Flash & Nano Vs DeepSeek V4.1 Flash theoptimist.news"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13WEhCWXFIUnhsckRXTXA5a3ZUV0JmSmstNU5xSkFZRWdvQ1pST09xR0M2ek5sS25yZEZCT055TFhneU9tMEFuN2FONmdNX2FpOTNYU2tDRE9fcGhOSS1fYnFWVnl2MnhFSEhoM0lneHQ2WGduNlVmYw?oc=5",
+          "published_at": "2026-12-19T21:30:25+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "20,000 Fans Welcome Kimi Antonelli In Imola To Celebrates Historic F1 World Title - Sportscape Magazine",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T21:27:48+00:00",
+      "summary": "20,000 Fans Welcome Kimi Antonelli In Imola To Celebrates Historic F1 World Title Sportscape Magazine",
+      "claims": [
+        "20,000 Fans Welcome Kimi Antonelli In Imola To Celebrates Historic F1 World Title Sportscape Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbTZ5cU9INF9FNVo2UmNHWTR0Y0IzbHhfeU1HdkFoLWF4Sjc1SDNJV3p4a3VFNlVlV1hxS1B5V0RzckxjS3E5VllIU0JEalotOU9hWU1SclRJZ3hXeG9TRjlIVEJMb1F5RzZMUnlEQUdrd0kzWEs1bkdxdTlOd0JiMGNidXdadmdsaE1nZDBiS2pWZUFBb25hcTZsV2k?oc=5",
+          "published_at": "2026-12-19T21:27:48+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "LIVE | Watch Kimi Antonelli finally lift F1 title trophy at FIA Awards - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T20:08:31+00:00",
+      "summary": "LIVE | Watch Kimi Antonelli finally lift F1 title trophy at FIA Awards GPblog",
+      "claims": [
+        "LIVE | Watch Kimi Antonelli finally lift F1 title trophy at FIA Awards GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmE4T0xaYWJ3MzdnQW5zenFja1BfbVA2QkhHcDFOY3QxeUY4SVp1c1JIVkd1NGl5UkM3TUg5VkkxVnpJWWRmMFVNWW1SNXBjX2NhQ2x6cm1NMVVlTjQ0SmdXckRDdjlNNmp5UU0ydVY0a0lZbGY5bWxIT1RRc25oNXlFYnFZS3ZSOE9aODJCdnJ0Z3Y4S2tpV0VudnFyMkx6?oc=5",
+          "published_at": "2026-12-19T20:08:31+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T20:00:26+00:00",
+      "summary": "AMD Blog: Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash Locally With 192GB Unified Memory at 32 Tokens/sec AI Weekly",
+      "claims": [
+        "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s AI Weekly",
+        "AMD Blog: Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash Locally With 192GB Unified Memory at 32 Tokens/sec AI Weekly"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZqSXBwTXNNNkJuTThiOXQyaFhfcUFhLUp3cmJkbmRQSC1obTNKbTdxTG9ReUNDRVJtNVRrQTZMcXN1YkxNcTlmTmhlSkNpcGdlQUpPSUlTSUo0ajFxWXNvTjZ0UXVyQ25qOEdRMkdEY1JEU0ZKd3NraVNQSlZkM3pkOENuQjd1enhkbUZpaw?oc=5",
+          "published_at": "2026-12-19T20:00:26+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmJLNi1lUUN4ZGVEQUdWQnluQWJGeXhZcGloY2lsU1VjUnpUcGpIU0NQWHNUY0U5SldoZ1NoVTdtb1hxSW1ZTWoybE5jVDhpZ0ZPeTVyd3pYb2Z3UmRueXBGOVR1RU9aX2xPSGtDUVpSbnVqbXA2OVc5RWlIREZRZXVCUFFhTFRqREE4VVlGQ2lUektvZ2ZKWEV6bFJFMkpX?oc=5",
+          "published_at": "2026-12-19T20:00:26+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli celebrates F1 world title with fans at Imola - www.news.gp",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T19:56:00+00:00",
+      "summary": "Kimi Antonelli celebrates F1 world title with fans at Imola www.news.gp",
+      "claims": [
+        "Kimi Antonelli celebrates F1 world title with fans at Imola www.news.gp"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGc3ODN5ZmlyS05IZTRIV25aOFhfLXFpSHZhLTluVjItWGZrY3M1S0FvWHJmSlVDazNVOEtFd0Ztbm1vY051MlkwSVFSZXVoSi1FTGVpM0VnU0RPazdCLUVabGlCWkZ1WmRQaTZQSzQzYXU0SGRRVnBCUXBOaE1iN3ZrTTR3bE41eVE?oc=5",
+          "published_at": "2026-12-19T19:56:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The hidden picture behind Kimi Antonelli's title triumph - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T19:30:18+00:00",
+      "summary": "The hidden picture behind Kimi Antonelli's title triumph GPblog",
+      "claims": [
+        "The hidden picture behind Kimi Antonelli's title triumph GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3lncXM0dER4UDVBbXc5Yk5lSGl4WVEzejhTMGNBUmo2MEhsYTREbXNPbUJrUWlMLVdIdE52a3N3VEhKS0JSLUNESzd5aS03Q1hyZ1ZPNDUyUGJYYzlSWE50SlNnMjBuczV0QWphdkdtUEV3Tm9fYV9oRldPQlpXXzhqenVGSlZqQ01WTm9XWDhCYjd6?oc=5",
+          "published_at": "2026-12-19T19:30:18+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek edges out Kimi on GDPx at one-fifteenth the cost per task | StandardDB - Howl.link",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T19:16:49+00:00",
+      "summary": "DeepSeek edges out Kimi on GDPx at one-fifteenth the cost per task | StandardDB Howl.link",
+      "claims": [
+        "DeepSeek edges out Kimi on GDPx at one-fifteenth the cost per task | StandardDB Howl.link"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PR0RKNUkyUVhSUkZtUlFyNTZmSkVhd3FaMVlJRzVjTUMzc1VjVWJCb1FjZ2tGU0szYUVN?oc=5",
+          "published_at": "2026-12-19T19:16:49+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Antonelli ends Day 2 of second pre-season Bahrain test on top ahead of Piastri and Verstappen - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T20:48:56+00:00",
+      "summary": "Antonelli ends Day 2 of second pre-season Bahrain test on top ahead of Piastri and Verstappen Formula 1",
+      "claims": [
+        "Antonelli ends Day 2 of second pre-season Bahrain test on top ahead of Piastri and Verstappen Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNbTlfbzE4N2pXUlh1OTNFQmhwUnl0enNLQjJoVGtrY3F4RVROQVZYMTM2VTJmdVAzeExiT19YLUdfeWR4cWkwRDZudW5xWVdaUks5bS05U1BTeGtpS1hibTZEaUNOUThaZzduZWFOa1E0RmZIaF9wekhuTm9nNnBVcDlNRTdzX3lLYXBMRXFhdVd3NmFfNFMtRWgzdzZmTkY1dHBta2hReVhIOE8yMFpxcTNSZFRYN0VRMUtOWEN1QWNJVldHTkVmbVZ6ZmZNQU9sS0RhcE1zNE5QMzd2SXBrZGY3b3I4eE9Sd3F1dmNwQVp2NlJfWjhlMDZJbEZ5YzhoM0hyUDBFU2YzM05ndTRZNWFiZTZ6d2ZHdUtmeFY1VG1fcjhfVlVTQWFLMUdIN0ZoYWJ3Z09kSlpFT3R4VzZfNmNPTGE4ak1vcFVxdC1FN3Y?oc=5",
+          "published_at": "2026-12-19T20:48:56+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Can an AI Model Learn to Read Your Thoughts? - Psychology Today",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-19T20:47:22+00:00",
+      "summary": "Can an AI Model Learn to Read Your Thoughts? Psychology Today",
+      "claims": [
+        "Can an AI Model Learn to Read Your Thoughts? Psychology Today"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5",
+          "published_at": "2026-12-19T20:47:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Antonelli given hero’s welcome with Italy homecoming - Motorsport Week",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T19:09:50+00:00",
+      "summary": "Kimi Antonelli given hero’s welcome with Italy homecoming Motorsport Week",
+      "claims": [
+        "Kimi Antonelli given hero’s welcome with Italy homecoming Motorsport Week"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1JZN2dsRGExZ0xoVGZENUwtSTVTUVc2MWY5N1VqSFBMZzc5Z0xqemZpVlYwQnlOakJBNFdWbFozUy1oZUhneWtfZGNRdGV1eUd1bWFSYjhKanpXOGtHZXAwQlJPSWxuQ29HTi1QbkFmTW9fMkJncldsdThEUWVhMDZob3ZJN0t0VEk1elE5d2w?oc=5",
+          "published_at": "2026-12-19T19:09:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Alibaba’s Qwen Played NetHack 104 of 120 Minutes in AWS Test - FourWeekMBA",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:47:59+00:00",
+      "summary": "Alibaba’s Qwen Played NetHack 104 of 120 Minutes in AWS Test FourWeekMBA",
+      "claims": [
+        "Alibaba’s Qwen Played NetHack 104 of 120 Minutes in AWS Test FourWeekMBA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWF8tUktxSTJBSjZHN1VJeDdTY3NRUkt6VWhfT18wc3NjVWFxbVVjZTlRdTNTUV9vMGtqRWpycUN4blNzS2gwcmRXNE1wcFpWd3VWek1VTzM1WUk1bUFSMWNzUzF5azh0VGtvNmw5cG14S0drTTlPQ25WeDZhdTZxRFQ1clpvTHdUdklPYlQ4YWU?oc=5",
+          "published_at": "2026-12-19T18:47:59+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Welcome to Kimola! Antonelli stunned as 20,000 turn out for epic homecoming - GPFans",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:45:00+00:00",
+      "summary": "Welcome to Kimola! Antonelli stunned as 20,000 turn out for epic homecoming GPFans",
+      "claims": [
+        "Welcome to Kimola! Antonelli stunned as 20,000 turn out for epic homecoming GPFans"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFlnT25kSTlPNm84cGNfZ2FpWDkxbXEyZnlFT1BnM1VBOG1EaW1IU2VldlEwS3ptYlAtZ20yUG40X0xvWmNHZHBuRjVzQTJFRkt3THJKTXdvWnZiQUJtOENXclNfajVucjcxTFozWHM2eUpORUktb0RYVlZraFFMbVM5QlJYdEczSElWMVNMYmNpRkVJNmc?oc=5",
+          "published_at": "2026-12-19T18:45:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Italian fans celebrate Antonelli's historic F1 title at Imola - The Straits Times",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:43:00+00:00",
+      "summary": "Italian fans celebrate Antonelli's historic F1 title at Imola The Straits Times",
+      "claims": [
+        "Italian fans celebrate Antonelli's historic F1 title at Imola The Straits Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmxqRUFMdU1zSkp1YjZoWS00SE0tcG9MTldMTHBTczhtRjFuUW9rRTBLTV9fMkRGd0hGaGpsQUIxQzNVcFpuX1Vjbl90QXlaZHVYS3IwdVZQSWR1VEpudGRDa0txbDBleDUtMmRxQWJVdVdrSWp1OE5QT3NVYUNBajUtTDRaLWZTMnBvelZFT1pkOFJEWllVLUFkLXhNUVF0Vy1LUmZ1Z2lSTGc?oc=5",
+          "published_at": "2026-12-19T18:43:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "‘We should have done better’ – Rueful Wolff on ‘not great’ Hungarian weekend for Mercedes - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:28:41+00:00",
+      "summary": "‘We should have done better’ – Rueful Wolff on ‘not great’ Hungarian weekend for Mercedes Formula 1",
+      "claims": [
+        "‘We should have done better’ – Rueful Wolff on ‘not great’ Hungarian weekend for Mercedes Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMWNxX2RFQlUxcUE0WDBQOXJzamZoSnVTMTl3dkdoSTBDWTk0b3N3SHpDYUVBSzEtcDJZcEV3YV9nRUF0bV9tU3p4T3E3Z3ktWmkyaWVRTktLNXR2cjJTZmlQdXdoeWxKVUYtVmNRNWJ4LTVKVERmdmY4aHQycGZqUW42dFpwSWpsRE5FanBiMlpCV0ViVWIwU1kxRzc3OVBfRkVYcmdiMTVqLTZTY2pLZlhzY0RJOERZLXhmSm5MOGVBVlVfR243Umw5TkRaem9ucjBHS3R0dXh5WnZmcFI3LXJKZGJLRWc?oc=5",
+          "published_at": "2026-12-19T18:28:41+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1: ACI Honors Antonelli at Imola with the Karting Trophy That Crowned Him European Champion - jiji press",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:27:45+00:00",
+      "summary": "F1: ACI Honors Antonelli at Imola with the Karting Trophy That Crowned Him European Champion jiji press",
+      "claims": [
+        "F1: ACI Honors Antonelli at Imola with the Karting Trophy That Crowned Him European Champion jiji press"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRU9LN3JJNEllVU5OQ0ZhVWpXM1FJODVZX2hneGZDYkdiajR4UENWVE1FMmVWU2JBeXJ1LUhNX3FVd0pjYnhPVGJ3ZDctaW1yOE5nWkRHaVdPS3Fncm5GTnNyZWpmRGI2N2hJTWxNdl81bE9Ia25yUVY0UGJEVkxkZVV1eXA?oc=5",
+          "published_at": "2026-12-19T18:27:45+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Thousands celebrate Kimi Antonelli at Imola - News.com.au",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:25:40+00:00",
+      "summary": "Thousands turn out to celebrate Kimi Antonelli at Imola News.com.au",
+      "claims": [
+        "Thousands celebrate Kimi Antonelli at Imola News.com.au",
+        "Thousands turn out to celebrate Kimi Antonelli at Imola News.com.au"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjJwV1BabUdBbk5hX1B2Z0lWVWh3RENtdlhrMXNJM29mNEkwU3V5M2tPUEdiWWNXYVZhU1B2UDUtT2xmVkNBMW1qQ1d0a2syYzZZU3ZERy12T0NiUnBVVk42cjdLVDZIbWgwZ1lxRXRYaTN2d0ZjdlZXUHZ2NmRkQUdseGEtaW1ST3MxLUNESmJUR2UxbG81bkp5R1BZRWNkMEFiLXpuTlp4TExQeVY4SGlB0gG3AUFVX3lxTE1OUnB6Q3BBZjNfdzJjeWlMRzNfWFEyVVVyR0dleEJWanRmSUNjbWpVc1h0a3Z0eU9nX0d5NzZxZG1BandlaXNGZV9meldRV3lxVk1NVUhhaUphU1pJM0s0OXBSSUdTRVI1RkVqLXF5X2p5a0dLSUQyVHQtTFRqR1dremlGdlh1VWhxS3Z0aFRiQjdrWERyaFNra3ZVU2FsZGJYZ2RqRFVacWlSRTVuQzhvbWpMdXRLWQ?oc=5",
+          "published_at": "2026-12-19T18:25:40+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTl5RkhOQ1F1V1Z6allMVjMwV20zXzJtM1NiSnFEUVNQLUdGOGEtTE1pano1NEhjS3JRaDFEQjJXQlhORU8ySm5pQ20zeUFfb2NsSUVZajNqTURpMFRDZFF0djN2LUkyaWxnQlVDNTJLZk53NlBCS2o2ZUVLS19DQmdGZzl3OFVmT05PVTR1NjZEOUlNeTJvYzVZRnN5dFNYZWUwdWdzUy00WEZkTXJ5UURMVTFsVXZsOEgzenFkV0JQd9IBxwFBVV95cUxOZU1sdUlDQ1dvV3d2ZksxN1FEUE5iWkFuWVU3ZHo1N1RpY3FzNkxfY3hlc0RHS2xmdldzWkYybWt2M0YzQWFSTzlreHY1V21qWE85U2VIS05Ra3VlZUZsR0NRaHZIdnAzTDJqa0RhbHBsVnBYMkVUYnhPNVpwdjZQR25qSXVaa2lOdXQ0QjloYVg3cGpyVDlHczRQWWV4N0RjZUgxZ0pNLVhWZ0hXdWlwYmtBamY3c0VhcEV0MHlqVHRPMGYySnBZ?oc=5",
+          "published_at": "2026-12-19T16:18:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Flash Tops Open Models on GDPx at $1.32 a Task - FourWeekMBA",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:15:13+00:00",
+      "summary": "DeepSeek Flash Tops Open Models on GDPx at $1.32 a Task FourWeekMBA",
+      "claims": [
+        "DeepSeek Flash Tops Open Models on GDPx at $1.32 a Task FourWeekMBA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV0gxMGpZZ1ZjRHZUWWQ3bEJfRGc5d0dQYWpka0tLbDZ5TW5ROEF5TlJ5aWR0eFdvbmwxbDU2MEF2d3A4WE5kd0dFRE95R2xTQTdSZklhbDJuMDJUT0JYNFVGYnVHNG1DeDYxLWw4OHdnU2NQcWRqV08tc0lCMkd2VlhMSkRzb2paZGc?oc=5",
+          "published_at": "2026-12-19T18:15:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi vs ChatGPT (2026): Which One Should You Use? - Fello AI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-19T18:05:55+00:00",
+      "summary": "Kimi vs ChatGPT (2026): Which One Should You Use? Fello AI",
+      "claims": [
+        "Kimi vs ChatGPT (2026): Which One Should You Use? Fello AI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iMXBncTdBMzNSRE9aMjU0c0VYZnVLOXdhYUtuTlpuOU5ibVY1YlctTjhvZzJITDVsQ00wQ3ZZajM0WUxNdlBaRUhWQ1E?oc=5",
+          "published_at": "2026-12-19T18:05:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    }
+  ]
+}
