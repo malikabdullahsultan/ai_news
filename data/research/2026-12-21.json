@@ -1,0 +1,951 @@
+{
+  "report_date": "2026-12-21",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-20T22:36:25.001144+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "no element found: line 11423, column 1"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 64
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 164,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Why European Companies Could Turn to DeepSeek and Other Chinese AI Models - Coinpaper",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T22:25:54+00:00",
+      "summary": "Why European Companies Could Turn to DeepSeek and Other Chinese AI Models Coinpaper",
+      "claims": [
+        "Why European Companies Could Turn to DeepSeek and Other Chinese AI Models Coinpaper"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR09hMTlhVFRzaWp2U2I3cGN4cGNZSGQ5cWU4WVV0TEFVb2g4bU96MTVHcWtSNktMQnNjelhsNnlnN3RfbXFWcnYyY2pXaDI3ejJIWXMtZEZlaFp6NURuOTRYNDVNVDh3R3kxekFIUTF2TGR2cjlrR1NSd1cxNTNpZGVsRFY4aWFLVklmakViTXRTdHdRSHFCNFhkbnBoMkRhYlBWdQ?oc=5",
+          "published_at": "2026-12-20T22:25:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "All the key moments from the 2026 Canadian Grand Prix - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T21:26:59+00:00",
+      "summary": "All the key moments from the 2026 Spanish Grand Prix as Kimi Antonelli wins again after Lando Norris denied by VSC Formula 1",
+      "claims": [
+        "All the key moments from the 2026 Canadian Grand Prix Formula 1",
+        "All the key moments from the 2026 Chinese Grand Prix Formula 1",
+        "All the key moments from the 2026 Spanish Grand Prix as Kimi Antonelli wins again after Lando Norris denied by VSC Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdGZ3YVNxMmZEdWlvLWd6U3RkRUlJMzgtSFhRZGJRV0lKNUY3NU9TX2RpNVVjV0pCbW0yeHkzNW11bTNiNENwWFcxSlY4d1Z5M0xfR0FiWFV5RXNyMlE5STVpYklub2dPdk9NTlIyaTNVMHI4Qkh2SVJOYkcxZzlEcE9HZU9qcWxVeXJsMTBXMXJpWjgzNklIMVhIRHFhWGsxdHNwTXJwQjFGcW83ZWRaQ2NRWEg2OGNUZHFuUjU1dDliRDZwRllkbEQwM2lzMy1xUllqMjBpTlNmeHM2S1J6eE9uTmIwam1tUmkwWFhaQ2kyWmJBTDBuYjdUZw?oc=5",
+          "published_at": "2026-12-20T21:26:59+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdFFoY29PX2RFcmpQblNvdDNMWEJWTUdZVHdBS0JUd3dIZHpMcUw1TTM4ZkViTi1EZXVxUjdieFhuakhCZ05pSXh2a01YNGdXS3JmSktlaXR0R2FnNXBnYklJTzZSUzVXVnpWQV8xalh2Y3AtTml5UTlOM0ZtMkFjVFNyTmc4MmxYOUJxbkg3elU1dGxsV1ZFOFRtc1dMV19haGJ2ODRCRjJVc0txVjdBdlNyNkNjUGNoMkJzcUhvNV9yc1d3M3kwLWpKNWhhbjhyd3Z2dlpidGpqYVJiY1hQMFZnTjJvd1pxaDIxdnFyQ3U4XzJ2YVktb0pRT1lqWXMxc3pnUnZxaldfUXdyMnpIcklSODhzQUpkV3d3?oc=5",
+          "published_at": "2026-12-20T20:04:56+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaC1ZOFU4dUlPRG92VzcwZTA1X1dWTHhrVmtOdXh2NEQ2Z1pid0F0bGhnU1Bfa1hfM0w3NG9RcnpYcm9QTVQ5b0pWRlpOeW9Mazkyb1gtUTJKZDNyalpjVThScmZLM21NS2pwZW13SkFoaHRBSUFBMkNCSEtpREdCT2JxSWMxSmlPWGJrZ0RIbWZSVGZMYTdFVU0teFFOVURfdm1JTmE1UGV5ZGNNbHhFRktsMEg2TnFseGFodFNRbEs4V0FwbHlOdVRHYXFnb0ttSjBPWHFKTW0yZWJCeG1OTGxYU1lsVlVY?oc=5",
+          "published_at": "2026-12-20T05:03:45+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Netflix’s Qwen-Based Recommender Ranks New Shows 77% Better - FourWeekMBA",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T21:24:42+00:00",
+      "summary": "Netflix’s Qwen-Based Recommender Ranks New Shows 77% Better FourWeekMBA",
+      "claims": [
+        "Netflix’s Qwen-Based Recommender Ranks New Shows 77% Better FourWeekMBA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEZDNW51OEhyd1p2dTI0UmNuU1JqXzU2SXhOYl84RlZpcTkzYi1mc1lpb0RSOG8wVFFZcl9feTlWRFZvOWMyOTVfUGpHNENqSV9wc3FObllPTlg3ekpsTU5SQWMwWGRvNXMtZ0JGcnZNZjhaeHlQd0dFU2xnUTNqVGMwUENiMEIwZ3kwNm13?oc=5",
+          "published_at": "2026-12-20T21:24:42+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Apple is preparing a new generation of AI agents for Siri, which can run tasks on the iPhone - VOI.ID",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T20:29:55+00:00",
+      "summary": "Apple is preparing a new generation of AI agents for Siri, which can run tasks on the iPhone VOI.ID",
+      "claims": [
+        "Apple is preparing a new generation of AI agents for Siri, which can run tasks on the iPhone VOI.ID"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FQ0pBazVTV1Z4amdnR3dYaXM2bjhoUERDOXpqYXFnbFNWMXdnRk0xSG9wTllSTEFZNHlqTHV1LXMzS1o3QUxFYTJCQQ?oc=5",
+          "published_at": "2026-12-20T20:29:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "How F1 drivers reacted to Kimi Antonelli's first Grand Prix win on social media - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T20:06:25+00:00",
+      "summary": "How F1 drivers reacted to Kimi Antonelli's first Grand Prix win on social media Formula 1",
+      "claims": [
+        "How F1 drivers reacted to Kimi Antonelli's first Grand Prix win on social media Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOSERKZ0kyUTl2bjE3LVI5NHg2T0R5WjBwT0FyZ25Uc0FpdkRhdjZqeHNqN0xmb0VMU1h5VWtxNHNiOVplTEJfTVpfWTg0LWJWV3R3aHJuME44dUl1OS03SDJJUjVsX3lGZHkyQ2ZwNmtJaFRRVjh5LU9PMzJ5VUh4TFp0RFZnQ0lQRHNRZG5wRV8xa3dRczY2SHd6TlRFamNDTU16SlNzYlZZa184dTdpQkRmZDBrOGFTOWFPTW9ESjZRVTE1bHlnUGl3eEdIZmFzQU9VbFV3Y2ZSZFg0cUcySUNWWHdBTUdvVkVnYTFvU3JhYWwyX2xvUjZIcURVYjg3bnNkRmJIUi0zeTAwRkdwRXhhREtEZ01ISDdjeVk1N2trVTJNR0hiaE5JV3d2dVVfLU55YmlB?oc=5",
+          "published_at": "2026-12-20T20:06:25+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli celebrates F1 title with 20,000 at Imola - Auto Action",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T19:57:28+00:00",
+      "summary": "Kimi Antonelli celebrates F1 title with 20,000 fans at Imola Paddock News 24",
+      "claims": [
+        "Kimi Antonelli celebrates F1 title with 20,000 at Imola Auto Action",
+        "Kimi Antonelli celebrates F1 title with 20,000 fans at Imola Paddock News 24"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTBpR3B6YVJfVHlmU1hrRWJiOXJIeGw3Q3dRX2pTeGpkVHg5Ml92c3F5T3R0X3RmU2tsVDh3RlVSaC1DdWdRbEk4cXRVNWlxLVJZR2NpOVVvQzdTcHZwOWhXZnRFNkxuUnVMbGZReDBRTXVBbXU4T3VlbEVPOFl3VjZBd0RqT1A3X25vc0R3?oc=5",
+          "published_at": "2026-12-20T19:57:28+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yNEVRX1VfSVE4MnYyblUwclF2dTk0RlZtLV9vcUd3ekdaQzg4My1QUjRaSGlCRVRHak14Vk9EY3F5dEh5NXFFR1dSaWh6Q2xOQlVReA?oc=5",
+          "published_at": "2026-12-20T11:06:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Google Gemini explained: New features, pricing and how to use it - Latest news from Azerbaijan",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T19:31:43+00:00",
+      "summary": "Google Gemini explained: New features, pricing and how to use it Latest news from Azerbaijan",
+      "claims": [
+        "Google Gemini explained: New features, pricing and how to use it Latest news from Azerbaijan"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN05oWHF1Mnk5NWVWSEZzOFl3dTBlVzdfeG9oNnlRMTRNajByWm5yZU1qSkgxN1dJc0REWmdCaUxGTmdUMUhUQ0pjSHQyYXBpVEZId2dnTndBenpRUHVVTGdOOHREWlpIU2RsR3lRblJWMmJhZVh1Y1RVZFdSOXJYazBBeUQyZGJFRW1r?oc=5",
+          "published_at": "2026-12-20T19:31:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Former F1 driver Irvine on Kimi Antonelli: “I don’t know how he does it” - SPEEDWEEK.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T19:21:03+00:00",
+      "summary": "Former F1 driver Irvine on Kimi Antonelli: “I don’t know how he does it” SPEEDWEEK.com",
+      "claims": [
+        "Former F1 driver Irvine on Kimi Antonelli: “I don’t know how he does it” SPEEDWEEK.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mQmxWRTBEUWV4WDMtWThGa0VERkVzRVdwOTgwSDktdUFmc25mR2xlQXI3dGJWU3JLNGhqTDRMNXh2TGlHTjVYV1BoQ0pSZ0dPX3F2OVdUclNzX0dNRlR3V1R4OXZhNlpmRExTQ2drZnV2NjJXaTFsZHhOSHA?oc=5",
+          "published_at": "2026-12-20T19:21:03+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The next AI revolution: Why businesses may stop renting artificial intelligence and start owning it - Digital Journal",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T22:12:24+00:00",
+      "summary": "The next AI revolution: Why businesses may stop renting artificial intelligence and start owning it Digital Journal",
+      "claims": [
+        "The next AI revolution: Why businesses may stop renting artificial intelligence and start owning it Digital Journal"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVGJEVURxMnpDX0VCaEpNRzBYa2NWMWNWWUVQMXBqOElrSkZZamdaSDVPV0stYW5zczFVeEtxUFRxVFI2QWFMUGVHOUZ6R3EwTTRBeUpITGNuUTVvZlRmSHZ4Z3N0NGpLRVlidVh2TVFIREg2WWlaMmUtSURqS2FVUml3UVg5eXhod0xETnd2amRtNWF4dHlTekVKQzcydWpVQjRjblY4ZFVSaWY5Nzl2a01vTzE5VWk1d3FmaHg2TzIxZ0Y1VVdrcnRybUtlWVYwQTMxSA?oc=5",
+          "published_at": "2026-12-20T22:12:24+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Fully Funded Postdoctoral Research Associate in Machine Learning at the University of Edinburgh – Apply for 2027 - Global South Opportunities",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T21:40:41+00:00",
+      "summary": "Fully Funded Postdoctoral Research Associate in Machine Learning at the University of Edinburgh – Apply for 2027 Global South Opportunities",
+      "claims": [
+        "Fully Funded Postdoctoral Research Associate in Machine Learning at the University of Edinburgh – Apply for 2027 Global South Opportunities"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TZ2FiUXp3OEJncnBkTUxmUHdwbTh1WDJ5eWdqaDNLVGo0WmpQT1ZHbFIxZVUwQlRNRU9jQTJwRkZNYmx3SG1xM1lzLXhGYXppLTN3WDhJdHlleVY3ZWpUNWpGOEktdkpJTTR4cE1aRWk?oc=5",
+          "published_at": "2026-12-20T21:40:41+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Australian Jobs & AI model forecasts 37pc fewer hours - IT Brief Australia",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T21:30:00+00:00",
+      "summary": "Australian Jobs & AI model forecasts 37pc fewer hours IT Brief Australia",
+      "claims": [
+        "Australian Jobs & AI model forecasts 37pc fewer hours IT Brief Australia"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09jZVh2TjZBQlVIeHVUZm5MVkI5bHBzaGV4YVRZbmh4bU1YQ0J4WmljNWxvOTI5aTBjakRaelhoSEs0Tk9OSHNlRU9TZkxiT3RLa1hWM3dDM1JrT2xoVUwwVVNsMFBhRFhlS1puNXYwTDFHTDhOQW5aNjdYQ2Z6YTBzWHE0aEU?oc=5",
+          "published_at": "2026-12-20T21:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Energy per prompt is wrong metric for AI’s climate impact | Daily Sabah - Daily Sabah",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T21:05:00+00:00",
+      "summary": "Energy per prompt is wrong metric for AI’s climate impact | Daily Sabah Daily Sabah",
+      "claims": [
+        "Energy per prompt is wrong metric for AI’s climate impact | Daily Sabah Daily Sabah"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1FIRFpIb1FVeHlpQ3p4dnVBOFdDREZGZG1DaTB3WTZlaUVkSlc2MjhRbV9ieU1yam0xYy14dlZ4US1GSXpaam4wUlZnbjB2Vjd0ZmdBRXEyd29mQkR2dC1DZ1VsYjU3MEtrWUhtM3dkLWhsRDVUdGtFcGRfMWNrWnU1d1dpWUNrRWZxc3hMSVczdlJhUTh5cWFubHRQUdIBowFBVV95cUxNVnpEaU5DaEZ4U0VvWHRPakxwRE11MkpaeGVXb1hOT0c3ZV9Nb3YxbmxLT1FVVlJ0VGlsZkNjNF8wQVpENE96VVFnZUpyTnFOY3IybVUyVEFPam83WTJlV0ZhSmpidUxOSC10R3lCYUU0UHA4bk5DZGdXZTV1X2JaR2NNeGkxMUdEX195bWxiUTVsYTd6NXZ6dzRBVWgtZDRBd00w?oc=5",
+          "published_at": "2026-12-20T21:05:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "'SNL' host Timothée Chalamet calls for AI guardrails in closing segment - RNZ",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T20:17:30+00:00",
+      "summary": "'SNL' host Timothée Chalamet calls for AI guardrails in closing segment RNZ",
+      "claims": [
+        "'SNL' host Timothée Chalamet calls for AI guardrails in closing segment RNZ"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkRKaEpRU0diTlVLd2VtUmNoVjVRdHRDUUF3T09HS3pObUlPQzlfT29KaDRzYlRneHE0Q0QyeU41RWhMdjBpRkZ3SGpyUXM2NE9RenlWLTlwbFcyU1NsZnBwTTJPb2J0V0xqNGdNWEN2ajdWd2lCV0JhYWRxVERpMjBKNE5mU1JmTVJidTFTcXRnZ1dvV25WMWNOakVxc1dlMDZidHRZSXQtdU1TczRkNg?oc=5",
+          "published_at": "2026-12-20T20:17:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "‘We’re ready to do our best’ – Antonelli explains approach to United States GP after taking pole - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T19:51:47+00:00",
+      "summary": "‘We’re ready to do our best’ – Antonelli explains approach to United States GP after taking pole Formula 1",
+      "claims": [
+        "‘We’re ready to do our best’ – Antonelli explains approach to United States GP after taking pole Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUpVaDY0bzgzejRuN3lzc1hsNHZiYWVGSHo1dDZ2TlJQekx6SmhmVkFmOW5jMEJvVEgyVnNNQkFCMXhMTjV2SjZ0LWxIaDRIRHdRN1RndHhIaTgtVWFRblZfNjNZMHJCVDFBTUQyNllUQ1hDYVUxdlpEZXFwb2laZXpDbXhScy1KT2pSOG1FUGxocFVfdkJxUzE2OGVGbGZoZ2FDSXR3STlNdG5GTHIyaXdHdWc5T2NudmtqZGtpajdTWlJRdzB0ekpQTm5WTl9zWWhJSG5URDUxX2s2c2h6Y2FwTXJXM20yY1RRTnY5VXVSQQ?oc=5",
+          "published_at": "2026-12-20T19:51:47+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 Antonelli appears in Senate with Ignazio La Russa in lighthearted moment - F1ingenerale",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T19:41:04+00:00",
+      "summary": "F1 Antonelli appears in Senate with Ignazio La Russa in lighthearted moment F1ingenerale",
+      "claims": [
+        "F1 Antonelli appears in Senate with Ignazio La Russa in lighthearted moment F1ingenerale"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEQ2QlU2M0J6dlEteGFtQzhSdWtVUWlzSTlQb0RiTE9jOFM3VUpaYWJLN1dxM2t3VFhMX3RUVDB0SEl3QUhrQVlueTRGLU56Rkx4bXJMMG1vNjAyQU91UEprT1JRQlJzQzFETmxIVmRiaWZpUDcxaENpVmxEWGJnSmJZeW5pd2JxSFdOX1FUcGNzU3VL?oc=5",
+          "published_at": "2026-12-20T19:41:04+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Raikkonen: 'The car felt good' after successful Alfa Romeo shakedown - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T19:35:35+00:00",
+      "summary": "Raikkonen: 'The car felt good' after successful Alfa Romeo shakedown Formula 1",
+      "claims": [
+        "Raikkonen: 'The car felt good' after successful Alfa Romeo shakedown Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZ2Z6bEQxYTV0LTJCQmdEM0taaWk4NW5zX3JxLUVucnFtMk9uU3M5bVNzQ3U2QUc3dW1LZ3ZUWVlLX05HRGI2MHEwTEhCdHZNUnVrY1BsOUNJOE4xY1FLSE04OW53bTNqYnFNZTlFREFEZ3ZqV2tlUzVEMzhsVWp5a1ZkRzQwRHdUQmliVF9Lc0xCWEYtd2Jva09CM01Xa2w0U1RFSjV0Nzl2YU5RSmwtM2p3NnhpM3JsZGtFamZqYkc1VENZOUI3TVJDaUpMV3BvcE42XzBBUWhzS0tQUkZxOWxMLVFJTE9OTm9USXVQWnJrdGFCNERUREVDaGFjZWZubElqMU9iR1MzeG0x?oc=5",
+          "published_at": "2026-12-20T19:35:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA - Global South Opportunities",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T18:59:17+00:00",
+      "summary": "Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA Global South Opportunities",
+      "claims": [
+        "Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA Global South Opportunities"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5",
+          "published_at": "2026-12-20T18:59:17+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Räikkönen: Alfa Romeo 'gave away' points with Mazepin pit lane crash - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T18:33:15+00:00",
+      "summary": "Kimi Räikkönen: Alfa Romeo 'gave away' points with Mazepin pit lane crash Formula 1",
+      "claims": [
+        "Kimi Räikkönen: Alfa Romeo 'gave away' points with Mazepin pit lane crash Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWwzY0hyeUZ2MVJuVy1SckRiamJNWXFhRGttZ3pUTlc1RndmQzR2Zmd6RkNjV2x3a0RRY3hnRmViUmxrVXE1bTA1WERSY0NXSkd4dG44X3E1NWJSalVlV2Jzd29CR0hvd0N2eHdxRlBqT2FCeUFOSVJCVWdpeW9jQlp6bDlpMlNRbWhSZkpBaFhEdHlvMHJLUHZUNlgtX2hFQVJOTjUtNmd5U3ZTMks4SFJTR194cmk4SFM2cHBhVDlSaEQyVG5WbA?oc=5",
+          "published_at": "2026-12-20T18:33:15+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Aston Martin cuts ties with sponsor as Antonelli faces social media backlash - F1 Today - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T18:05:55+00:00",
+      "summary": "Aston Martin cuts ties with sponsor as Antonelli faces social media backlash - F1 Today GPblog",
+      "claims": [
+        "Aston Martin cuts ties with sponsor as Antonelli faces social media backlash - F1 Today GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVZSWVcxSlJfeHpwQVpBR1hZRDZwbXNRTzJsRmdDSFl1TEMtMVpVQ29haFcxYzR6Yll3SktpLW5ZOVd1VkJ2YUZJQmRpZEgzNVJ2TEw0N3ltNkJhckVmZWNaUGRiWG9icGZlTjY4dEZRRm5HZjFlSXVhV0x1TW9iMnlxa09NV0dzbklkSlhQYXNvR0R5WEQwMmZyYTVubDJDQVp2a29uSVhQMHdhYXk2WnFtejBHdw?oc=5",
+          "published_at": "2026-12-20T18:05:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "FIA halves karting costs with affordable racer - Daily Tribune",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T18:04:55+00:00",
+      "summary": "FIA halves karting costs with affordable racer Daily Tribune",
+      "claims": [
+        "FIA halves karting costs with affordable racer Daily Tribune"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0F3UTAybGUydktSWFB3QlVYb2s2Y1haanl3UTAxVVZsVWRtLWdwTWU5cnZadzBqdl9pZE1nWHhRajA5OE53Umk5MUhPTGt0Rnllckp4SDhaV1RsTEx1OE1EdEstS3BmRHlwRUZIUXJ1X1FxeGRUZE16RkFyUW5FaHpGYno2ZjQ?oc=5",
+          "published_at": "2026-12-20T18:04:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 2026 driver rankings: why Verstappen is ahead of champion Antonelli - Paddock News 24",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T18:00:06+00:00",
+      "summary": "F1 2026 driver rankings: why Verstappen is ahead of champion Antonelli Paddock News 24",
+      "claims": [
+        "F1 2026 driver rankings: why Verstappen is ahead of champion Antonelli Paddock News 24"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xU3ZuYzVjT2hYM1FUeV9FSUNGeTYwSERqS2ZTTlFBS25vQkxCZ2FWemtwNm1IVy1FTnFHV1MxYTlhQmdvTm9SWEI3dmRxMGFwb08xQw?oc=5",
+          "published_at": "2026-12-20T18:00:06+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Räikkönen: Formula 1 career has been 'a good ride' - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-20T17:50:26+00:00",
+      "summary": "Kimi Räikkönen: Formula 1 career has been 'a good ride' Formula 1",
+      "claims": [
+        "Kimi Räikkönen: Formula 1 career has been 'a good ride' Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZE1vSWpxYUZ3YXM2SC1ndVN6Tmx4VWUwUl9FMnZxcks1ckNuSzlLVHBydVVPQ3NjdDFxZDhiYm4xY0F0X0gyRk9hR2tycU83Z0RJSlZ4dVBMQW9zY1NJajhyY2xScWVQb3BvYWFNUkkxZDRTTlByWXZLMl9HZk5hUVkySDZNTlVWV1B0MjR2WllwOU9iVDNiZ2dEQ0hNaHJHcThFMFJtLVlia2s2TVRoeA?oc=5",
+          "published_at": "2026-12-20T17:50:26+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Second Google Engineer Resigns Over AI Concerns - Heraldo USA",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T17:33:01+00:00",
+      "summary": "Second Google Engineer Resigns Over AI Concerns Heraldo USA",
+      "claims": [
+        "Second Google Engineer Resigns Over AI Concerns Heraldo USA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGthdVdnNmRRN21zMi1JNHE0d2VNX2Fac3VmbTFHLUlSV2dPRmNpM1BURXdYWk02OUdXWkJKVGZwWEd5VmNpTnYzYzBGcFJOZ2tja2dvN0ZGbldzQUl2enRULXdncGt2dE9VQzZpX0d6QlVXQ0owQ3BBRHlWR0tiTVNHWk8zbEVxLV9wNk93a2M0bllIQUpxV2Uwd2JiZmJ1b3NSV2Z6Zw?oc=5",
+          "published_at": "2026-12-20T17:33:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Simple 3D body cues shape human social judgments and improve AI predictions - Tech Xplore",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-20T17:30:02+00:00",
+      "summary": "Simple 3D body cues shape human social judgments and improve AI predictions Tech Xplore",
+      "claims": [
+        "Simple 3D body cues shape human social judgments and improve AI predictions Tech Xplore"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tQjBrTk9VUVF1VkZLTE5rTERjbXg0YzFESmdabnltSUdwZVh1d1pxUTZhcFEzcVE5WEV6bHZwdUsyRUVWelpha1VaWjZSUmdzU2EzNzFTR0YwU3NXLU5ySEtVVkhRQ2ZKWXJDX2lWdl9tUE1G?oc=5",
+          "published_at": "2026-12-20T17:30:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
