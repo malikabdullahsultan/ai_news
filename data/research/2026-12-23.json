@@ -1,0 +1,928 @@
+{
+  "report_date": "2026-12-23",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-22T23:53:53.597805+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "no element found: line 11417, column 1"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "error",
+      "error": "no element found: line 5515, column 57"
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "no element found: line 5502, column 1161"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 286
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 62
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 9,
+  "raw_item_count": 454,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-22T15:57:40+00:00",
+      "summary": "Machine Intelligence",
+      "claims": [
+        "Machine Intelligence"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "published_at": "2026-12-22T15:57:40+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-21T21:03:59+00:00",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "claims": [
+        "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+          "published_at": "2026-12-21T21:03:59+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "published_at": "2026-12-21T18:12:39+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-21T18:00:31+00:00",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "claims": [
+        "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+          "published_at": "2026-12-21T18:00:31+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published_at": "2026-12-21T17:08:49+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published_at": "2026-12-21T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31372v1 Announce Type: new Abstract: Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated interaction sessions, we found that loneliness also declined over time. Greater loneliness was associated with increased engagement with robots, without a corresponding increase in attribution of mind. Together, these findings highlight the dual role of loneliness as both an outcome of human-robot interaction and a factor shaping how people approach and engage with robots. Building on these findings, we propose a relational-construal hypothesis, according to which interaction with a robot can alleviate loneliness through a relational pathway only when people come to regard that interaction as part of their social world. We derive testable predictions that distinguish the effects of exposure from the social meaning people assign to human-robot in",
+      "claims": [
+        "arXiv:2612.31372v1 Announce Type: new Abstract: Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated interaction sessions, we found that loneliness also declined over time. Greater loneliness was associated with increased engagement with robots, without a corresponding increase in attribution of mind. Together, these findings highlight the dual role of loneliness as both an outcome of human-robot interaction and a factor shaping how people approach and engage with robots. Building on these findings, we propose a relational-construal hypothesis, according to which interaction with a robot can alleviate loneliness through a relational pathway only when people come to regard that interaction as part of their social world. We derive testable predictions that distinguish the effects of exposure from the social meaning people assign to human-robot in"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31372",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31402v1 Announce Type: new Abstract: Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\\times512$ policy context and optionally predicts frozen spatial features at 0.2 and 0.4 seconds. On LIBERO-10, three training seeds and 100 paired episodes per method and seed compare no-world, direct prediction, residual prediction, and a parameter-matched action-head control. Their mean success rates are 83.7%, 87.7%, 85.7%, and 83.7%, respectively. A retained seed-0 validation summary reports lower feature error than persistence for both predictors; the direct arm's descriptive lead over no-world has a paired hierarchical-bootstrap interval of $[-7.0, +16.7]$ percentage points. Residual prediction is not consistently better than direct prediction or the capacity control. Thus, in this backbone and benchmark, better feature prediction does not establish better closed-loop decisions. The 0.88--0.90B-parameter implementation provides a compact adapter contract. Cross-family policy benefit and a matched runtime advantage over the local WAM1 slim reference remain unverified.",
+      "claims": [
+        "arXiv:2612.31402v1 Announce Type: new Abstract: Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\\times512$ policy context and optionally predicts frozen spatial features at 0.2 and 0.4 seconds. On LIBERO-10, three training seeds and 100 paired episodes per method and seed compare no-world, direct prediction, residual prediction, and a parameter-matched action-head control. Their mean success rates are 83.7%, 87.7%, 85.7%, and 83.7%, respectively. A retained seed-0 validation summary reports lower feature error than persistence for both predictors; the direct arm's descriptive lead over no-world has a paired hierarchical-bootstrap interval of $[-7.0, +16.7]$ percentage points. Residual prediction is not consistently better than direct prediction or the capacity control. Thus, in this backbone and benchmark, better feature prediction does not establish better closed-loop decisions. The 0.88--0.90B-parameter implementation provides a compact adapter contract. Cross-family policy benefit and a matched runtime advantage over the local WAM1 slim reference remain unverified."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31402",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31469v1 Announce Type: new Abstract: Conversational robots are typically designed to support exchanges between one user and one robot, an assumption that breaks down in public spaces. We report on findings from a two-and-a-half-month deployment of two LLM-powered robots in a university building, recording 1,021 unrecruited interaction sessions. Encounters were rarely dyadic: visitors spoke not only to the robots but also around and about them, coaching one another, speaking on a companion's behalf, and reacting from the side. Because topics were not fixed in advance, visitors set the agenda, moving between information seeking, sociality, capability testing, provocation, and attempts to make the robots produce speech their designers had not written, all in front of companions and bystanders. The two-robot configuration further made identification, comparison, and addressee selection part of the encounter. Inputs were thus collectively produced, and public conversational robots should be designed for the encounter rather than the individual utterance.",
+      "claims": [
+        "arXiv:2612.31469v1 Announce Type: new Abstract: Conversational robots are typically designed to support exchanges between one user and one robot, an assumption that breaks down in public spaces. We report on findings from a two-and-a-half-month deployment of two LLM-powered robots in a university building, recording 1,021 unrecruited interaction sessions. Encounters were rarely dyadic: visitors spoke not only to the robots but also around and about them, coaching one another, speaking on a companion's behalf, and reacting from the side. Because topics were not fixed in advance, visitors set the agenda, moving between information seeking, sociality, capability testing, provocation, and attempts to make the robots produce speech their designers had not written, all in front of companions and bystanders. The two-robot configuration further made identification, comparison, and addressee selection part of the encounter. Inputs were thus collectively produced, and public conversational robots should be designed for the encounter rather than the individual utterance."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31469",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Scaling Embodiments for Robot Manipulation",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31577v1 Announce Type: new Abstract: Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. We introduce a training recipe that enables a single policy to control robots that differ in sensing, kinematics, dynamics, actuation, and control interfaces, seen or unseen during training. The core idea is to leverage simulation to generate demonstrations from many embodiment variations at scale, and to encode each embodiment as a token that conditions the policy, so that it learns control signals as an explicit function of the embodiment. Trained on public robot datasets and 1.4 million demonstrations across 86,000 generated embodiments from simulation, our policy, CORES, transfers zero-shot to embodiments absent from its training data, including two TidyBots with xArm and Kinova arms, respectively, and a static YAM. These results establish large-scale embodiment variation and explicit embodiment conditioning as a feasible route to generalist policies that broadly transfer across robot embodiments.",
+      "claims": [
+        "arXiv:2612.31577v1 Announce Type: new Abstract: Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. We introduce a training recipe that enables a single policy to control robots that differ in sensing, kinematics, dynamics, actuation, and control interfaces, seen or unseen during training. The core idea is to leverage simulation to generate demonstrations from many embodiment variations at scale, and to encode each embodiment as a token that conditions the policy, so that it learns control signals as an explicit function of the embodiment. Trained on public robot datasets and 1.4 million demonstrations across 86,000 generated embodiments from simulation, our policy, CORES, transfers zero-shot to embodiments absent from its training data, including two TidyBots with xArm and Kinova arms, respectively, and a static YAM. These results establish large-scale embodiment variation and explicit embodiment conditioning as a feasible route to generalist policies that broadly transfer across robot embodiments."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31577",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Evidential- and Particle-Based Drivable Dynamic Occupancy Grid",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31585v1 Announce Type: new Abstract: Comprehensive modeling of the surrounding environment is essential for autonomous vehicles. Occupancy Grids are widely used for this purpose due to their ability to represent any type of obstacle, as well as free and unknown space. However, in addition to the occupancy state, additional features are required to effectively describe driving scenarios, including obstacle dynamics, obstacle classification, and drivable space. This work proposes a novel Drivable Dynamic Occupancy Grid that jointly estimates these four features. This objective is accomplished through a temporal filtering that employs an evidential representation to jointly model occupancy and semantic data, in combination with a particle filter for estimating dynamic states. The obtained unified representation ensures a consistent and homogeneous scene description, while also enabling the harnessing of synergies between the estimated features to enhance overall estimation. Experimental results using real sensor data from urban scenarios demonstrate the effectiveness of the proposed method and show improvements over previous work.",
+      "claims": [
+        "arXiv:2612.31585v1 Announce Type: new Abstract: Comprehensive modeling of the surrounding environment is essential for autonomous vehicles. Occupancy Grids are widely used for this purpose due to their ability to represent any type of obstacle, as well as free and unknown space. However, in addition to the occupancy state, additional features are required to effectively describe driving scenarios, including obstacle dynamics, obstacle classification, and drivable space. This work proposes a novel Drivable Dynamic Occupancy Grid that jointly estimates these four features. This objective is accomplished through a temporal filtering that employs an evidential representation to jointly model occupancy and semantic data, in combination with a particle filter for estimating dynamic states. The obtained unified representation ensures a consistent and homogeneous scene description, while also enabling the harnessing of synergies between the estimated features to enhance overall estimation. Experimental results using real sensor data from urban scenarios demonstrate the effectiveness of the proposed method and show improvements over previous work."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31585",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Understanding Learnable Structure in Robot Learning with Epiplexity",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31631v1 Announce Type: new Abstract: We often want to measure the amount of useful structural information a model can capture or extract from data. Current methods like Shannon information or Kolmogorov complexity assume that the observer or model looking at the data has infinite time and compute. Classical theory also suggests that information cannot be increased by deterministic algorithms, order does not matter, and a model cannot learn more structure or complexity than the source of the data itself. We study the recent paper \"From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence\", which introduces a new metric: epiplexity. Epiplexity measures the amount of useful structural information a limited observer or model can capture and use. In contrast, time-bounded entropy is the random noise in the data that cannot be captured. For example, if we have a pseudorandom number generator, there is no epiplexity and high entropy. Epiplexity can be measured as the area under the loss curve, where the final loss point is the data's entropy, i.e., its true irreducible noise. We are particularly interested in how this perspective relates to the fundamental hardness of learning, and in how computational constraints affect what can actually be learned from a dataset. We are also interested in how these ideas relate to learning from real-world",
+      "claims": [
+        "arXiv:2612.31631v1 Announce Type: new Abstract: We often want to measure the amount of useful structural information a model can capture or extract from data. Current methods like Shannon information or Kolmogorov complexity assume that the observer or model looking at the data has infinite time and compute. Classical theory also suggests that information cannot be increased by deterministic algorithms, order does not matter, and a model cannot learn more structure or complexity than the source of the data itself. We study the recent paper \"From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence\", which introduces a new metric: epiplexity. Epiplexity measures the amount of useful structural information a limited observer or model can capture and use. In contrast, time-bounded entropy is the random noise in the data that cannot be captured. For example, if we have a pseudorandom number generator, there is no epiplexity and high entropy. Epiplexity can be measured as the area under the loss curve, where the final loss point is the data's entropy, i.e., its true irreducible noise. We are particularly interested in how this perspective relates to the fundamental hardness of learning, and in how computational constraints affect what can actually be learned from a dataset. We are also interested in how these ideas relate to learning from real-world"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31631",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Ultrasound-driven Mechanical Transmission for Machines and Robots",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31633v1 Announce Type: new Abstract: The ability to transmit and redistribute mechanical power through gears, belts, and shafts underpins the versatility of conventional machines and robots. Delivering power remotely remains challenging where electrical cables, pneumatic lines or hydraulic connections are impractical. Overcoming this limitation could expand the capabilities of fluid-handling systems in sealed or hazardous environments, untethered robots and implantable devices. Ultrasound can transfer momentum to both solids and fluids without mechanical contact. However, its potential to generate, transform, and distribute mechanical power across a machine has yet to be fully explored. Here we introduce an ultrasound drivetrain that converts acoustic energy into rotational motion and into liquid jets for propulsion. Off-centre excitation of a submerged gear by a focused ultrasound beam drives continuous rotation in either direction. The gear rotates at approximately 1,000 rpm without wires, magnets or an input drive shaft. Compound gears transform and transmit rotation to spatially separated components, delivering an output torque of up to 600 $\\mu$N m. We use this approach to pump liquid at 106 mL min$^{-1}$, grasp 10-g objects, manoeuvre a submersible and steer a wheeled robot on land and underwater. Our results demonstrate that rotational motion can be transmitte",
+      "claims": [
+        "arXiv:2612.31633v1 Announce Type: new Abstract: The ability to transmit and redistribute mechanical power through gears, belts, and shafts underpins the versatility of conventional machines and robots. Delivering power remotely remains challenging where electrical cables, pneumatic lines or hydraulic connections are impractical. Overcoming this limitation could expand the capabilities of fluid-handling systems in sealed or hazardous environments, untethered robots and implantable devices. Ultrasound can transfer momentum to both solids and fluids without mechanical contact. However, its potential to generate, transform, and distribute mechanical power across a machine has yet to be fully explored. Here we introduce an ultrasound drivetrain that converts acoustic energy into rotational motion and into liquid jets for propulsion. Off-centre excitation of a submerged gear by a focused ultrasound beam drives continuous rotation in either direction. The gear rotates at approximately 1,000 rpm without wires, magnets or an input drive shaft. Compound gears transform and transmit rotation to spatially separated components, delivering an output torque of up to 600 $\\mu$N m. We use this approach to pump liquid at 106 mL min$^{-1}$, grasp 10-g objects, manoeuvre a submersible and steer a wheeled robot on land and underwater. Our results demonstrate that rotational motion can be transmitte"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31633",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31680v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks. However, independent closed-loop evaluations comparing foundation VLA navigation against conventional modular stacks in realistic robotic setups remain limited. To this end, this paper presents an empirical comparison of zero-shot Alpamayo, Alpamayo wrapped with a reactive LiDAR safety shield (Alpamayo + shield), and a modular ROS 2 Nav2 baseline across two legged robots (the Unitree G1 humanoid and the Unitree Go2 quadruped), two simulators (MuJoCo and NVIDIA IsaacSim), two reconstructed buildings, six routes, and five unmapped obstacle scenarios across 540 closed-loop simulations, including 360 default-camera runs and 180 G1 camera-configuration runs. Under default cameras and a 0.60m collision-free criterion, Nav2 achieved 76.7% success with zero falls, whereas Alpamayo reached 6.7% and collided in 70.8% of runs. Adding Nav2's reactive LiDAR shield worsened results, dropping success to 4.2% while increasing collisions and falls. Matching the G1 camera to Alpamayo's benchmark setup raised success from 8.3% to 43.3%, stil",
+      "claims": [
+        "arXiv:2612.31680v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks. However, independent closed-loop evaluations comparing foundation VLA navigation against conventional modular stacks in realistic robotic setups remain limited. To this end, this paper presents an empirical comparison of zero-shot Alpamayo, Alpamayo wrapped with a reactive LiDAR safety shield (Alpamayo + shield), and a modular ROS 2 Nav2 baseline across two legged robots (the Unitree G1 humanoid and the Unitree Go2 quadruped), two simulators (MuJoCo and NVIDIA IsaacSim), two reconstructed buildings, six routes, and five unmapped obstacle scenarios across 540 closed-loop simulations, including 360 default-camera runs and 180 G1 camera-configuration runs. Under default cameras and a 0.60m collision-free criterion, Nav2 achieved 76.7% success with zero falls, whereas Alpamayo reached 6.7% and collided in 70.8% of runs. Adding Nav2's reactive LiDAR shield worsened results, dropping success to 4.2% while increasing collisions and falls. Matching the G1 camera to Alpamayo's benchmark setup raised success from 8.3% to 43.3%, stil"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.31680",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash (Max) debuts as top open-weight model in Arena’s WebDev rankings - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T23:11:13+00:00",
+      "summary": "Kimi K3.2 Flash (Max) debuts as top open-weight model in Arena’s WebDev rankings Crypto Briefing",
+      "claims": [
+        "Kimi K3.2 Flash (Max) debuts as top open-weight model in Arena’s WebDev rankings Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYzlNcW9YQ1NvaFIxa3NaY0NrMXQzaW9vMzRtb09pZ3ZvQVMycVNJQUpnR2R0czRJTWVScWlJNlI1anNveF9yWnFxT3AzazFKNTFSNU81enJQSkVZQi1nXy13clJGd3FwdkVZ?oc=5",
+          "published_at": "2026-12-22T23:11:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T22:20:45+00:00",
+      "summary": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x Crypto Briefing",
+      "claims": [
+        "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
+          "published_at": "2026-12-22T22:20:45+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Pope Leo XIV meets F1 champion Kimi Antonelli and his family at the Vatican. #Pope #F1 #BBCNews - Modern Ghana",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T21:50:00+00:00",
+      "summary": "Pope Leo XIV meets F1 champion Kimi Antonelli and his family at the Vatican. #Pope #F1 #BBCNews Modern Ghana",
+      "claims": [
+        "Pope Leo XIV meets F1 champion Kimi Antonelli and his family at the Vatican. #Pope #F1 #BBCNews Modern Ghana",
+        "Pope Leo XIV meets F1 champion Kimi Antonelli BBC"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUY0xMWXA3bjJ0NVJzT1hzdmJweTVVd3U4Vk1EUkVTeGttNmNfZzROb1JucC0zU0JhelYzeWNleHFyczZzMVlhQXllUWEzSjZuZDZKc21OUVJzX2tOZ0040gFcQVVfeXFMT3JsRG9VLXp4WDR2eHJBZmhLRVJKQjZtOVBBc202Qkp6aWRsQzRETU1wb1Nvcnp3VVhIUWhQWkVJQWxiTTJFWDZBZ2xrYi1oaVpjNW0tUHowRVVpSi0?oc=5",
+          "published_at": "2026-12-22T21:50:00+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hN0lZVHJMNDN4WE9aU2hUenlKdW9nODk2U3g3QXlRV050elJRVnE2YWlTOW9GMUExaU9Wbk43d3E4QjhGTUJRRVZsckoxTzQxV1dreDJDUXA?oc=5",
+          "published_at": "2026-12-22T05:33:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The hidden picture behind Kimi Antonelli's title triumph - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T21:08:59+00:00",
+      "summary": "The hidden picture behind Kimi Antonelli's title triumph GPblog",
+      "claims": [
+        "The hidden picture behind Kimi Antonelli's title triumph GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3lncXM0dER4UDVBbXc5Yk5lSGl4WVEzejhTMGNBUmo2MEhsYTREbXNPbUJrUWlMLVdIdE52a3N3VEhKS0JSLUNESzd5aS03Q1hyZ1ZPNDUyUGJYYzlSWE50SlNnMjBuczV0QWphdkdtUEV3Tm9fYV9oRldPQlpXXzhqenVGSlZqQ01WTm9XWDhCYjd6?oc=5",
+          "published_at": "2026-12-22T21:08:59+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56% - Seoul Economic Daily",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T21:00:33+00:00",
+      "summary": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56% Seoul Economic Daily",
+      "claims": [
+        "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56% Seoul Economic Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFPN0sxZUJ0ZGJ3Wnk1M25KczFfV2hqOUl2dFJHMGZUNWpraXVYY050ZlJ4WDV2aFB3bjc0bGhHTi15aEFSamV4TE44TjZxMzg4RzFTSEM2Y3FOa2xoQ1kyektLNXhJd3pRd0N1XzlyRGpRZW1uUTFLR2tKS1RyYWZCTlJzRnJlWnR6MGJzczZhcFN2a1hUWHl3?oc=5",
+          "published_at": "2026-12-22T21:00:33+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model - Gizmodo",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-22T19:30:32+00:00",
+      "summary": "Anthropic Issues Heartfelt Apology—to Its Own AI Model Gizmodo",
+      "claims": [
+        "Anthropic Issues Heartfelt Apology—to Its Own AI Model Gizmodo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
+          "published_at": "2026-12-22T19:30:32+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli meets Giorgia Meloni at Palazzo Chigi - Formula Live Pulse",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T19:12:38+00:00",
+      "summary": "Kimi Antonelli meets Giorgia Meloni at Palazzo Chigi Formula Live Pulse",
+      "claims": [
+        "Kimi Antonelli meets Giorgia Meloni at Palazzo Chigi Formula Live Pulse"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xUENBcUVXQ2dMTHRvTVphMHhOdlJiVE42S0l5NTJkYjRhZktXdFZMUHZVX3pOdWZQa1JpVkVJc2hjS0lHZl9HakVKVkQtUW0wSHlxa00waVhER0M4ejcxeExUV1ZwczBLcEZOX0tRRVNDX2hBWHdrbjNGeGo?oc=5",
+          "published_at": "2026-12-22T19:12:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips - ClashReport",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T18:34:00+00:00",
+      "summary": "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips ClashReport",
+      "claims": [
+        "Kimi K3.2 Flash: Moonshot Unveils Cheaper AI for Chinese Chips ClashReport"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHZHOFFFbWVFMTl2aGMwTUxDTVVuTzkwVWx4VTZkZnNqZnBDbWh3SUtvYkRzYUpPTk1YaXQtSENUVW1aU01FSm1wemFDTWJPNXMxTmZXay10NEw5YWJSQTVjNGhkRFJ1LWhfX2YtNlM5V2VwRW1xZHVzVHNwYUljMS1lb3BXc3VPeGV0Y3dLVUZwNUpNaUJyZllXMVprdjRqS3RPRGwxSUVOU29hT2NzMU5hTlBQNHF1U0E?oc=5",
+          "published_at": "2026-12-22T18:34:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T21:14:48+00:00",
+      "summary": "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP Formula 1",
+      "claims": [
+        "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaHRTbVFjb1JFUTlTRm9iZUhNdmVvdmFPcnBaeWdsNmkwUXQtN1pPRlQxOTE2WFFFRmtkUVRGRmVMdnI1cmVDekxoek1DallWNW1nZGg0R3hmTmp0RjdkR0d3Y3lBTWpmMDNiSzhJMm02T1FBTzByNkEwa1l2SWhocFlSVGpMdzRUa1ZWSTlva2dNQnZ4Tk1YenlIcVNYM1RSZFl0NDZ1OTk2TUpyUVllNzRDVkR6RlA3Q3hraG9oLWNzNFRmLUNOY1dqLWV6ZGZhMFFkYVZJSVkyS0piQTA5dV9MaDFtZG5pWUN0aFlTUDlKeG9sZG5INGtxNklrRWNfUGc?oc=5",
+          "published_at": "2026-12-22T21:14:48+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Antonelli believes Russell has ‘got the momentum’ - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T20:52:59+00:00",
+      "summary": "Antonelli believes Russell has ‘got the momentum’ Formula 1",
+      "claims": [
+        "Antonelli believes Russell has ‘got the momentum’ Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTFM5MFlBUlY0TVZjNnlHTnNvdm8wTlJxdVRUa2NtUU1udC0tOUtvY3RlTlRfWEk5b2JEQWNmdmFBdUQ4LUdjYTczTGVKZkFsYWRXc01kRFRkcFFHNjdxUDJvQ0h1MGpDSlZfMFFrNmdselhwNzQzanBCaG1vYWZjVzVQVzRhdVZPNDFEQ0VfdXJQRG55NlZmZnlIcFNWX05WN1ZBQmc5aXhjWk1IR0k1TjRKeTEyellrcWhLWHQyQ1ZTRmVLNk5EX3hNbWpxUHVXUDUzZ29pZE50Q2hkMi1GWkYtX25KV3AxdnZVTFlydXRhQWQ2SGRVWXowNXRqX2ZTd2NfV1FWNENBQnZsbndPZzFFUU00TEtxMlVEZmVhUGJxVXkx?oc=5",
+          "published_at": "2026-12-22T20:52:59+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
