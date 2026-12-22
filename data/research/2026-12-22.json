@@ -1,0 +1,937 @@
+{
+  "report_date": "2026-12-22",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-22T01:39:49.799051+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "no element found: line 11417, column 11"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 399
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "no element found: line 5641, column 236"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 91
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 9,
+  "raw_item_count": 595,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-21T21:03:59+00:00",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "claims": [
+        "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+          "published_at": "2026-12-21T21:03:59+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "published_at": "2026-12-21T18:12:39+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "category": "hardware",
+      "company": "NVIDIA",
+      "region": "US",
+      "published_at": "2026-12-21T18:00:31+00:00",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "claims": [
+        "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and..."
+      ],
+      "primary_sources": [
+        {
+          "name": "NVIDIA Technical Blog",
+          "organization": "NVIDIA",
+          "region": "US",
+          "kind": "official",
+          "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+          "published_at": "2026-12-21T18:00:31+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "hardware",
+        "inference",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "open-source",
+      "company": "Hugging Face",
+      "region": "Global",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Hugging Face Blog",
+          "organization": "Hugging Face",
+          "region": "Global",
+          "kind": "official",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published_at": "2026-12-21T17:08:49+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "models",
+        "open-source"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published_at": "2026-12-21T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
+      "claims": [
+        "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29581",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer",
+      "claims": [
+        "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$",
+      "claims": [
+        "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29654",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model mor",
+      "claims": [
+        "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model mor"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29685",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +3",
+      "claims": [
+        "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +3"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29693",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pret",
+      "claims": [
+        "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pret"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29697",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master.",
+      "claims": [
+        "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29698",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate e",
+      "claims": [
+        "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate e"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Artificial Intelligence",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.29743",
+          "published_at": "2026-12-21T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "agents",
+        "reasoning",
+        "research"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Edge0-145B vs Qwen4 Max: Two Different Qwen Families - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T01:25:21+00:00",
+      "summary": "Edge0-145B vs Qwen4 Max: Two Different Qwen Families OrcaRouter",
+      "claims": [
+        "Edge0-145B vs Qwen4 Max: Two Different Qwen Families OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRml1X09Ra2RIQ0JNN3JjSXV1b3pYckFWbUt1QkptRzhva29vUzRPRFF2MWRDVC1GMjFuUVQ1Y2NPeTRydlNCT0VtZmhyMWJ0Mll5ZUdkRHBxY0lVTjJkdGhWUG1rdw?oc=5",
+          "published_at": "2026-12-22T01:25:21+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Edge0-145B vs Kimi K3.1 Pro: Local 145B vs a 2.8T Cloud Giant - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T01:19:43+00:00",
+      "summary": "Edge0-145B vs Kimi K3.1 Pro: Local 145B vs a 2.8T Cloud Giant OrcaRouter",
+      "claims": [
+        "Edge0-145B vs Kimi K3.1 Pro: Local 145B vs a 2.8T Cloud Giant OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84ZFo4UDNWWE1yVWlSeTJxWXBmeHB1eWRsOGRLaXpzcXY3LWlpX0VxRmFmSkVQX2NLRDFSYVhjY0d5RGhQdHQxaGFTZnM4X3F3d0pzMnR1OTk0bUtqcFBOWk1nZFNqeGVka1E?oc=5",
+          "published_at": "2026-12-22T01:19:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Edge0-145B vs DeepSeek V4.1 Pro: The Tier That Isn't Out - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T01:17:47+00:00",
+      "summary": "Edge0-145B vs DeepSeek V4.1 Pro: The Tier That Isn't Out OrcaRouter",
+      "claims": [
+        "Edge0-145B vs DeepSeek V4.1 Pro: The Tier That Isn't Out OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RallUd29SWm5ROGZQVWIya0VsSldVaFZuRTlXLWRlRGo0V3FKMHlkbzFORksxZGk0TkNUWHF0ZUE2V192UDVVeWN4bEpaMWtBUk9wNlpqNmRZM1ZQV09rcTcwRmxCcWRRa0VBMVpaVQ?oc=5",
+          "published_at": "2026-12-22T01:17:47+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek model can break into some web apps in under five minutes, report says - Cryptonews.net",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T01:11:55+00:00",
+      "summary": "DeepSeek model can break into some web apps in under five minutes, report says Cryptonews.net",
+      "claims": [
+        "DeepSeek model can break into some web apps in under five minutes, report says Cryptonews.net",
+        "DeepSeek Model Can Break Into Some Web Apps in Under Five Minutes ClashReport"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQWFI3NVRhVFhxNlVlTEI1NEk0ZXVFVEpkaDVJWHpkclZ3Y3lRZHJXR3dBVURMemF4VWV2T0RGWTZQNDdBQVhGNGFIa21ZajlsV1hzNGJob1hhZw?oc=5",
+          "published_at": "2026-12-22T01:11:55+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejFKalhwUG1hNmZqSGJTU3BqcVJsRXBmRHV6TGRsZVFMRldwVkZveUhxYWhkcjdzdG1nYnpmOFpWcHE0OElOR1RwZEFrc1BmN0FOUjNqMkJXMTB1RzNGNXlwRkNFVmRuWFc2QldZUlFBUExUa1ZhMDNYemV0TlJSdDkwZ1lCbDNkSGhUbUgxUHpKZjRudlNNc3B2bmNKV3padjJQYWExTHNKdVU2Q1d0MUZIc0ZkNXdOSGJWc3oxV0FVRFItbGgw?oc=5",
+          "published_at": "2026-12-21T20:28:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Anthropic unveils Claude Opus and Sonnet 5.6 with improved capabilities - Chosunbiz",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-22T00:58:00+00:00",
+      "summary": "Anthropic unveils Claude Opus and Sonnet 5.6 with improved capabilities Chosunbiz",
+      "claims": [
+        "Anthropic unveils Claude Opus and Sonnet 5.6 with improved capabilities Chosunbiz"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbFlnNW9pSGRsazZISm10SGtzX19saGU2SV84VkE2NzRUeGI0MXZxVzhLek5iMFB1QUxOXzk2Q0s1Ujd4eW12UW01X2xMemxFR3pDU1hFSDNxZWEtWHlKalFWV1VqMXBFam10emtKb2hQaWtNRVdsbTZn0gGOAUFVX3lxTE1ia0hBQ2s1eGJ5eE1IbXVkb2R1ZjFaanZOSmpFcE9LZkRBUWNQakRXQkhVNFNocGJNeUdxUXFFdVEzWUVHa09kYWxsVDUzUnF5Y3BzdUxIc0U2a2M3NWVUaDNzcmVzZGFSSHplRU9ZLVRhTG5haFFtMWZzSHFuWXc2QndxNVowMmxwTW1DbXc?oc=5",
+          "published_at": "2026-12-22T00:58:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out - BigGo Finance",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:56:00+00:00",
+      "summary": "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out BigGo Finance",
+      "claims": [
+        "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out BigGo Finance"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5",
+          "published_at": "2026-12-22T00:56:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro vs DeepSeek V4.1 Pro: a Model and a Name - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:43:29+00:00",
+      "summary": "Kimi K3.1 Pro vs DeepSeek V4.1 Pro: a Model and a Name OrcaRouter",
+      "claims": [
+        "Kimi K3.1 Pro vs DeepSeek V4.1 Pro: a Model and a Name OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HSDdtSHltQ1FPRDRISnl0djlmRjhYcFZsUmZaS3oxUU5ZckYxeFN6WUVTVlZNMmlWVXYwWG1uUWpvTmVYUkxBSUhWM2hVR01zMWFmQXRRd0hiT2pKOHB1V3FISklHNEQ4Q1dLRVRid3V2VWs?oc=5",
+          "published_at": "2026-12-22T00:43:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:42:01+00:00",
+      "summary": "Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems OrcaRouter",
+      "claims": [
+        "Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cVhNQ3M1aXk2SGw5Mi1CZlJxOWl0SDJuZ3dwcS1CRF9TNm5oNWstZ2NVRTBxcE5SN1lHeGFXdE95cjdZZ1R3ejRISmlyNTN5N0Z6V2NJejFsLWVOSVl0MVB4Zkl1TXdiX3ZvYjNuQm9lOFB6Yjhqay1QUXA?oc=5",
+          "published_at": "2026-12-22T00:42:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Is DeepSeek safe? Data storage, bans and security findings - globaloilshock.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:27:48+00:00",
+      "summary": "Is DeepSeek safe? Data storage, bans and security findings globaloilshock.com",
+      "claims": [
+        "Is DeepSeek safe? Data storage, bans and security findings globaloilshock.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VbUw4eHhXa19jeXp6RTNVZWVsYXp1MExyZ2xNTkJHZ2RlWVphdFgzOVBQM0xUVzUzYTk3dEhmNlNyTkNBOGw1X1ZfZTJHRzVGeC05QW9aWXhxbkdiQTNGaVNxeml4bEJ3Wmdj?oc=5",
+          "published_at": "2026-12-22T00:27:48+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT - AI Weekly",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:27:15+00:00",
+      "summary": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT AI Weekly",
+      "claims": [
+        "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT AI Weekly"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDl2cndtOUktdlhCbkxiYWJPakpsWUY1NmpjdE9yb3Jta25pb0xlX3VHdEE0UTZoN19CeVJZRTlHdGpNOFdHamxOSkJobUZ5ZE1maHNuTHdUeUM1SHpDclVWcjZZbVJNQVdaQy1nR1RfQjQ0NjI2d3ROVGoyQ1R2NTMyNDItTHA5a2g4XzF5Ui0?oc=5",
+          "published_at": "2026-12-22T00:27:15+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli Met Pope Leo XIV, and the Pope Had One Complaint About the F1 Calendar - MotorBiscuit",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-22T00:08:16+00:00",
+      "summary": "Kimi Antonelli Met Pope Leo XIV, and the Pope Had One Complaint About the F1 Calendar MotorBiscuit",
+      "claims": [
+        "Kimi Antonelli Met Pope Leo XIV, and the Pope Had One Complaint About the F1 Calendar MotorBiscuit"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHJqMGtWYUxpYXpIdGM5WW9MR3NUeVF2enAtZlVzQm82M3prZWtzSVFqel9YZTh0eDhQX2haeFRWU3o3dzM4YnVKZEtpWkh0MUV4Q3I3Y0FsbTFTOVo0X0cyUWNQWU13ZXp2aUo2emIzdzF2ZXJxNVFWbGFib0lMSEd2QzMwSUNpc1lub0NIR2FYLXFWYUJsZ3lQdXlEODY2dDN2dl9lQldFTm5FQjc0NExRRWo?oc=5",
+          "published_at": "2026-12-22T00:08:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
