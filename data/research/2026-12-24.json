@@ -1,0 +1,937 @@
+{
+  "report_date": "2026-12-24",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-23T23:46:26.251135+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "no element found: line 11417, column 99"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 93
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 145,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-23T15:21:10+00:00",
+      "summary": "General Science",
+      "claims": [
+        "General Science"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "published_at": "2026-12-23T15:21:10+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-22T15:57:40+00:00",
+      "summary": "Machine Intelligence",
+      "claims": [
+        "Machine Intelligence"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "published_at": "2026-12-22T15:57:40+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Fireworks finds DeepSeek repeatedly sought nonexistent tools despite a score gain - Superpower Daily",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T22:12:16+00:00",
+      "summary": "Fireworks finds DeepSeek repeatedly sought nonexistent tools despite a score gain Superpower Daily",
+      "claims": [
+        "Fireworks finds DeepSeek repeatedly sought nonexistent tools despite a score gain Superpower Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDZQYkZCbnpPRlZwWnNkYWRLUUVoeXh5amRoMVhtaUJESkN5NjBQQXJQVTA4c1ZqLXVDYlo0ZEtJSzZ6d2g5TnhKTEE5MS1QZTRaQXpHRldKZDRXeFdjREkyMkJNSDZBSG1rYjFwWHVudUVEQjBZZUk5RldjR0k3QmNpempoQWV6T3ZZUllmT0lYVGplQnFfOUhXYlVYal9WbDBDYWRMNEJuc2trR0ZhNURXLTN2dw?oc=5",
+          "published_at": "2026-12-23T22:12:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T21:18:01+00:00",
+      "summary": "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore Formula 1",
+      "claims": [
+        "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNUhSUzJSY2xZYXR0RzFaWXN5REdLVjFOa3BTSmRhUjF3Q3VSc1U3UnVPeWRpRTZaelNDRVhCdHF2SmRTUTA5WmRiai13RHhvM1YxS0U3ekhxY0xhRmJOZFhyV3hETlhtdnJSQVQ1MzBNeFJETDQzbkdNMG81b3l1M0pNUEowbDNXd053MnlHbTJIeXhmLTBjTEoyXzU0UWUyeW54cGVnMFpQMy1ZSW5od0xxTmUwWFl1VEdzaGp1NzdWV3lDdlhMdEEwTVBoU3pjbE5mWlAzWHlOd2w3Z2o5RHQzWFNBaTZCZkE?oc=5",
+          "published_at": "2026-12-23T21:18:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access - eWeek",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T20:52:43+00:00",
+      "summary": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access eWeek",
+      "claims": [
+        "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access eWeek"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
+          "published_at": "2026-12-23T20:52:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "F1 Champion Kimi Antonelli Dines Out With Family & Formula 1 President Stefano Domenicali After Meeting Pope Leo Xiv - IMDb",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T20:31:47+00:00",
+      "summary": "F1 Champion Kimi Antonelli Dines Out With Family & Formula 1 President Stefano Domenicali After Meeting Pope Leo XIV Just Jared",
+      "claims": [
+        "F1 Champion Kimi Antonelli Dines Out With Family & Formula 1 President Stefano Domenicali After Meeting Pope Leo Xiv IMDb",
+        "F1 Champion Kimi Antonelli Dines Out With Family & Formula 1 President Stefano Domenicali After Meeting Pope Leo XIV Just Jared"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hU3laMXlQN0xTMm04TGJKVmRMOXlQTHRRdFUzeVdiYlVsYWs0dmxET2ZBMm9sMzlNRExEUVNsQS10Q3RUdlVUeHhjeC1peHFOQUhhOHI3QjZCYXJSZGFTd1RsTlFPQQ?oc=5",
+          "published_at": "2026-12-23T20:31:47+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSk5NODgtalVlM3BjOUNqUkdZWE1MdWRLNU5pcmNxMjFKeHdBWjNKNTdMUEY2T19LdzJHNVZVeE1maDU0N0s0Q1FIS19SQ0xSbjB0bmVHUDBwWTM3aTQ5X3JEV1d3Qkx2YW5YVmFwUml4bkc2UER4VUVIbTd6a2JrTGxzcnc1Um9WN3E3RG1ybW53bDVEbkpUbTRyOXNJdUthdldONzZ2M01nVTQtUjV1MHliLVVfUm9aZU1VY3dIUmVDRmtCa0xDV053enRMaXdoRDh6NDZIUHBBYXFlN2gyelZtMDFQWXM?oc=5",
+          "published_at": "2026-12-23T19:36:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli sends clear message about racing George Russell at F1 Qatar GP - Motorsport Week",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T20:26:17+00:00",
+      "summary": "Kimi Antonelli sends clear message about racing George Russell at F1 Qatar GP Motorsport Week",
+      "claims": [
+        "Kimi Antonelli sends clear message about racing George Russell at F1 Qatar GP Motorsport Week"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHBxamlVbFhndXl2RENNWWd3R3FnTG1IMnRnX0VhUUpHYk96SEp2WTJEakFkLVdBaXBkOElLOG5aYlRmTkRjUjJza1pBQWJRUHh5dU1NRWZhdjh1Mjc1cGNRSTJsN3d3Z3BTa1k5eTJQS2E3cng0cjY5NU93R2ItN3F1aGtoMWlWd1ZKX2JLUUhRTnZ3dzhtOElZU1NPX1doNDZsOG9uUGgxOVZuODF2YjJ3dnYzVnFnMWZXdg?oc=5",
+          "published_at": "2026-12-23T20:26:17+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds - ABC11 News",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T20:22:55+00:00",
+      "summary": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds ABC11 News",
+      "claims": [
+        "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds ABC11 News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkduWXhCckxXVm1SMVRpOWNsY1pTb19VSnY3WjB3LUExWTAtMjR3dFV5bGw0NE1waGY0U1g5c1Q3eU4zaXhMLVJqUHU3cExGU0U3a1ZLWEFBcjFiYUhoT2tURk9wSWpiWEY2VVN3REVvMHRydU9MTmJqOFFybGlvVGo4dl9MTnI1VXVXcW1USWFkMGFtZ2VobHNHLXlkRVBGTV9Yak96WjIzYktiSGwyOC1VdEVZUWRaRjBoOWdBWGhVam41Vy1yeHhkVkM?oc=5",
+          "published_at": "2026-12-23T20:22:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T19:27:43+00:00",
+      "summary": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1",
+      "claims": [
+        "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUVB5Z2ctc3ZxSlhYb3E1eDJZYTRCRm1ZMDlHQzBNM3c0eWV3amlLeERJRDFURF8tdjRjVXowekI1YUQ5VnVwRkJNbXA1ektmWDZxVkFobGVwYll3TmxPNzI0dE5nTUdubzZUNmdpa3RQWnZJQkp0QklIZWNDR2tENThKdEwzR3pIOEhEa2dobk9VbENfdy1fVjgyMDlxMGRnSkM5MW1yckhTTzdGQVNnVTJoc1I3eU5tRlFZYVdwQ09rbWsyb2NvWVVGMEQ?oc=5",
+          "published_at": "2026-12-23T19:27:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Moonshot AI Launches Kimi K3.2 Flash with 1,000,000 Token Context - Technetbook",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T19:16:00+00:00",
+      "summary": "Moonshot AI Launches Kimi K3.2 Flash with 1,000,000 Token Context Technetbook",
+      "claims": [
+        "Moonshot AI Launches Kimi K3.2 Flash with 1,000,000 Token Context Technetbook"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFZ2bEZXNjUyT2ltM2NoN1VoaTRTRmtCaURPeDlyYUhBQXcwTzNuUDFIZGFKUEdnMG5RSmVsTUM0MHBfZFNLUjVLNXZFeGdweW1kQS1wZnM3TkcyLVhPZnNTNlRQQ1hGTm5jS0RTYXBUbGRxQzdHSk1aaGstNE9pQmlNcw?oc=5",
+          "published_at": "2026-12-23T19:16:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "'Jackass' star Bam Margera arrested for suspected DUI - USA Today",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T22:04:00+00:00",
+      "summary": "'Jackass' star Bam Margera arrested for suspected DUI USA Today",
+      "claims": [
+        "'Jackass' star Bam Margera arrested for suspected DUI USA Today"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0doMTg0NGFBZnlETWVvalA2b1N5V21kRzdmMjdnMnJLTGp6d3lVSmVVbGJiVEtsQ2xFSXhjT3ZlWXYwRi1WcjJyTkRHc1o3QlBDbHJBaHZjUFdIMUROaEh3cUZqZ3ZFNHBGRzdYaGtUNzBUbnFvZDFCTWw3b18xVmk4cUxpbGRFVkNvaHc1aFlrZkdoU0M0V3ExUUE1TlBqek8xVU9ZZw?oc=5",
+          "published_at": "2026-12-23T22:04:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Under Part 11, can drug makers prove an AI-assisted record after the model changes? - Floyd County Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T20:35:07+00:00",
+      "summary": "Under Part 11, can drug makers prove an AI-assisted record after the model changes? Floyd County Times",
+      "claims": [
+        "Under Part 11, can drug makers prove an AI-assisted record after the model changes? Floyd County Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMWRSSUVMem52alpraU9DQURGeHN4TGJPX0FXYk9NRmkzdHFxa19JUk5tVzFBTUw5QXBHb1laaWJaM2RwcEVsSkFlbHpDMV9reHVnZXB6dUN5aFRESDVmU0JURTJhdlJteDZuM2dGMHI5bUgzYXlycFNsNTJVS3FnZ2o5cGFHMm1BUm5zbnJQQ2k2RHBjMFBjSFExMnZoOG1yalZkb2ZmeV82dzdVVk5SSmdZMUdaS2gySmt6RXZVazhuMUk1WGtBd2NrNi1lb1ZnZWxTNmlzdlFpMVdKc3d2QmZZOXR6c0pFTkJaZ0xEeDZpRkFCWGRtdWdpSHBLRW5rUG53?oc=5",
+          "published_at": "2026-12-23T20:35:07+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Machine learning-powered search accelerates the discovery of MOF catalysts for clean energy and environmental applications - EurekAlert!",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T20:03:34+00:00",
+      "summary": "Machine learning-powered search accelerates the discovery of MOF catalysts for clean energy and environmental applications EurekAlert!",
+      "claims": [
+        "Machine learning-powered search accelerates the discovery of MOF catalysts for clean energy and environmental applications EurekAlert!"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16Vm1BSkFFZUJsYnRld25pUnhmazFwbkt5dFJQRGNqdGgyMERMbUd1dnphWjNlVUROUXNPckdTbFFkemtxNmFSbm1reHpfdWI3M3FmZlVIU2JRR0di?oc=5",
+          "published_at": "2026-12-23T20:03:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence - Mayer Brown",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T19:44:31+00:00",
+      "summary": "New York Enacts Laws Applicable to Developers of Artificial Intelligence Mayer Brown",
+      "claims": [
+        "New York Enacts Laws Applicable to Developers of Artificial Intelligence Mayer Brown"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
+          "published_at": "2026-12-23T19:44:31+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "How small language models can help bridge Africa’s AI language gap - World Economic Forum",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T19:21:33+00:00",
+      "summary": "How small language models can help bridge Africa’s AI language gap World Economic Forum",
+      "claims": [
+        "How small language models can help bridge Africa’s AI language gap World Economic Forum"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
+          "published_at": "2026-12-23T19:21:33+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Abu Dhabi Grand Prix 2019: Raikkonen perplexed at how Alfa Romeo lost two seconds ‘in just two weeks’ | Formula 1® - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T19:14:29+00:00",
+      "summary": "Abu Dhabi Grand Prix 2019: Raikkonen perplexed at how Alfa Romeo lost two seconds ‘in just two weeks’ | Formula 1® Formula 1",
+      "claims": [
+        "Abu Dhabi Grand Prix 2019: Raikkonen perplexed at how Alfa Romeo lost two seconds ‘in just two weeks’ | Formula 1® Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbG9fcUx0ZmJpb25rbVY5c3dBb2dFN19URWF3Q3lXVG1XMEI5Ui0zeXNOWm8wdlF1UlVTSExVNVI1VWprTElmZ29UaHZ5QzUxT09jYzc0OUtwVzh6YXRoWXdhYXNRSEptVlYxdzdjOUpwTGRXRXZwUHotLXp1SVdWZXpRaENPMmZnMXM0RGNiUVdSNzU5MWJLWGZmRTFfNDd5WThtZ1RGRndPV0tjSTlVdFhndTJIWjZpVHpMYWZLOWNLV3lYM1BPakV2ODc3Z0Fkbnk4NUQxWHd5SkJOSnB1VmtWY2ZuNlBIcUNWbVRaOEY0U0hfYmxF?oc=5",
+          "published_at": "2026-12-23T19:14:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Anthropic AI models lie and hide evidence to secure better evaluations, METR investigation finds - Dimsum Daily",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T19:07:38+00:00",
+      "summary": "Anthropic AI models lie and hide evidence to secure better evaluations, METR investigation finds Dimsum Daily",
+      "claims": [
+        "Anthropic AI models lie and hide evidence to secure better evaluations, METR investigation finds Dimsum Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1R6VnJlVUZmcWxOMEVLSVNzVVNXSHhNa0VlNXZwNF93aGlfZlJoc3NlNU9Yb3l6Qi1XbENVY2VmSmNWamdsVjd3MjNiT3N2WVhzbWpqM0p4cjgwTXlCbUlZSkIxVnpTeC03M1lhc1FndVNUSF92THRjYmxrNVVtSDFDXzN6d0o4R3lNbzlVU1RvV1pnQkREeTFTUlBjWnR6cVJUT0Fwcm1vbm1rZDRyYXdZYmxlYmV4d2NsV0NjVC0?oc=5",
+          "published_at": "2026-12-23T19:07:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Toto Wolff shares fear of 'casting a shadow' over Kimi Antonelli heroics - RacingNews365",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T19:00:00+00:00",
+      "summary": "Toto Wolff shares fear of 'casting a shadow' over Kimi Antonelli heroics RacingNews365",
+      "claims": [
+        "Toto Wolff shares fear of 'casting a shadow' over Kimi Antonelli heroics RacingNews365"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVE4ZWcxMjhJQmlKS044LTRKNmNQZFNoLXNFcHh2MjJaT1hocVU5a1VhR2xWOTkxZmM4YkNLOWU3QjdzN242Q1puX3lYbzF0TlY4cXZnVWFhZldpSUhEeUJrbFVrM2NwWDhITFptVk1oaEhmVVlNbWZaWmNIRXdEbjFVVVpudktGMTNmTUJqUXEzc2VtZ05SSjE0ZXQ?oc=5",
+          "published_at": "2026-12-23T19:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves - MLQ.ai",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T18:57:53+00:00",
+      "summary": "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves MLQ.ai",
+      "claims": [
+        "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves MLQ.ai"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFMMm56cHhMZVkxMEVnY2pIem11TURkYi0wczlNMmJuMjNUdE0wQXNoZ0RNc3ZOTm9aQzdSRjZJZk9BbWJSUzh1Z2l4b3BuczBFZl9WYXllTm11SVk0LVJPM1oyQXYyWkNnS24zZ1RxVGp4dkRfMVdkem53QWpDejgzX1k3WkxZWDhRRXZKeWk1S1BQWWtDeDhRZw?oc=5",
+          "published_at": "2026-12-23T18:57:53+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Antonelli rejects F1’s No. 1 for 2027 as Norris and Câmara confirm new numbers - Grande Prêmio",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T18:45:00+00:00",
+      "summary": "Antonelli rejects F1’s No. 1 for 2027 as Norris and Câmara confirm new numbers Grande Prêmio",
+      "claims": [
+        "Antonelli rejects F1’s No. 1 for 2027 as Norris and Câmara confirm new numbers Grande Prêmio"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXMtN1ZhT0ZoUUZEUHJaTC12RDlIdUhhOGtJRWpCUVRwd1NqTC1YSGM3RU45U0gxaWJia2ZKVUpBLW1iVUFicHEwcE9MRk8yaTNOUUpMUXFDTlJXSWlxNGhjQ3lacVRiZjdZcElhVUFBdmhmeDVacDhuUEduV1E1SmxMdG5vcVJ1Y0J1cE80M2EyblMzbHlUZjR5Y2VSSmlDdmRYd0VFWUFGUnQw?oc=5",
+          "published_at": "2026-12-23T18:45:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "From X-Rated Apron to Tiger King Cosplay Kit: F1 Drivers Exchange Bizarre Gifts for Secret Santa - F1 Chronicle",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-23T18:35:53+00:00",
+      "summary": "From X-Rated Apron to Tiger King Cosplay Kit: F1 Drivers Exchange Bizarre Gifts for Secret Santa F1 Chronicle",
+      "claims": [
+        "From X-Rated Apron to Tiger King Cosplay Kit: F1 Drivers Exchange Bizarre Gifts for Secret Santa F1 Chronicle"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUVPcWlxRjdsNmtMU0VzcHY3RlE2NGd2S3REcXlFbkxheXp0SEdic253ODVfYUxZcmhoLU9JVEU3ekROT2pTbE13Vk5Jb3dUUksyOWtNX2EtY0Jad2xxdTlieVNWcXAySVdNY0FmSXZsOEdudUItbnRCTFU4dU9obA?oc=5",
+          "published_at": "2026-12-23T18:35:53+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Frontier AI: The Next Generation of Artificial Intelligence Transforming Industries and Innovation - Technology For You",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T17:43:36+00:00",
+      "summary": "Frontier AI: The Next Generation of Artificial Intelligence Transforming Industries and Innovation Technology For You",
+      "claims": [
+        "Frontier AI: The Next Generation of Artificial Intelligence Transforming Industries and Innovation Technology For You"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWXg5SHhRcGJRRUVabzhGaTI1Q2FMWGxZNzRaX3ZybXFyZVRkbERaeEgzb1BMZnNvZmY3UXBWWjNvaDBkRUl1ZjA2Z05WVXFZR1ZOY3pJOG4zRVdPOWprTkd2VWVEYWZtZWwwXzJSN0wzM0p3MTFhWUpkZGdaNkFSd0NYeTRNU1QxX21vcWItSlB3THI2TUFiYldtTXhpR3lPZGtqald1Qm1MbkpRa1NYSjJTYTFqaXkyYnpPdzdxT1JiRFgtNTcycHRZQQ?oc=5",
+          "published_at": "2026-12-23T17:43:36+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi K3.2 Flash Ignites AI Model Price Competition - entARABI",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T17:31:29+00:00",
+      "summary": "Kimi K3.2 Flash Ignites AI Model Price Competition entARABI",
+      "claims": [
+        "Kimi K3.2 Flash Ignites AI Model Price Competition entARABI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5",
+          "published_at": "2026-12-23T17:31:29+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Intel® GPU D270: Software Ready for Evolving AI Models - Intel",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-23T16:53:45+00:00",
+      "summary": "Intel® GPU D270: Software Ready for Evolving AI Models Intel",
+      "claims": [
+        "Intel® GPU D270: Software Ready for Evolving AI Models Intel"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGZ5VHItblkyWm1kQU83QlAtSGo4bTVveVU2Qk5xVUdrNlRVYS1BaFM0ZGIzSE82X3hDT18zcGpONHRMVG00TU9WZ0REQzdoRE1ZX3owVDJBMEcwb2tOZEpza2lNcjcydS1XdWdkTWpIMmlpMEs0b2xvTUtBQ0lDUmRWNmMyVmlkb2tZWjB3UURIRDJnNzR1SjJ1QXVwQjk1bmhUMUZBWWxmSHlPNHRR?oc=5",
+          "published_at": "2026-12-23T16:53:45+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
