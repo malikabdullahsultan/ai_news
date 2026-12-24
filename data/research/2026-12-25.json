@@ -1,0 +1,956 @@
+{
+  "report_date": "2026-12-25",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-24T23:38:12.508188+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "error",
+      "error": "no element found: line 5611, column 87"
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 155
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 52
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 95
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 303,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "category": "research",
+      "company": "Google Research",
+      "region": "US",
+      "published_at": "2026-12-23T15:21:10+00:00",
+      "summary": "General Science",
+      "claims": [
+        "General Science"
+      ],
+      "primary_sources": [
+        {
+          "name": "Google Research Blog",
+          "organization": "Google Research",
+          "region": "US",
+          "kind": "official",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "published_at": "2026-12-23T15:21:10+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "research",
+        "robotics",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37792v1 Announce Type: new Abstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook their dependence on the same evolving observations and task context. We present NavInOne, an all-in-one agentic navigation framework built around joint supervision of action selection, spatial understanding, goal organization, and completion assessment. These capabilities share a single multimodal model, whose predictions guide subsequent searches through persistent spatial memory and a visual check before each proposed stop is accepted. A runtime harness maintains this memory and task state and executes the model's decisions. For training, we develop NavInOne-Spatial: 19,977 exploration trajectories spanning 212 spatially annotated indoor scenes, paired with five question-answer tasks that connect exploratory behavior with spatial and task-level judgments. On LHPR-VLN, joint training yields 11.40% full-episode success versus 4.39% for separately trained capability-specific models operating within the same harness, a 2.6$\\times$ success rate. NavInOne outperforms the strongest evaluated LHPR-VLN baseline by 6.14% and MOPA by 7.81%-12.57% across four MultiON 2.0 settings. Experiments ",
+      "claims": [
+        "arXiv:2612.37792v1 Announce Type: new Abstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook their dependence on the same evolving observations and task context. We present NavInOne, an all-in-one agentic navigation framework built around joint supervision of action selection, spatial understanding, goal organization, and completion assessment. These capabilities share a single multimodal model, whose predictions guide subsequent searches through persistent spatial memory and a visual check before each proposed stop is accepted. A runtime harness maintains this memory and task state and executes the model's decisions. For training, we develop NavInOne-Spatial: 19,977 exploration trajectories spanning 212 spatially annotated indoor scenes, paired with five question-answer tasks that connect exploratory behavior with spatial and task-level judgments. On LHPR-VLN, joint training yields 11.40% full-episode success versus 4.39% for separately trained capability-specific models operating within the same harness, a 2.6$\\times$ success rate. NavInOne outperforms the strongest evaluated LHPR-VLN baseline by 6.14% and MOPA by 7.81%-12.57% across four MultiON 2.0 settings. Experiments "
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.37792",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37891v1 Announce Type: new Abstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping. An advantage function over the augmented state space ensures stable policy improvement under context-dependent dynamics. We evaluate the approach in a longitudinal autonomous driving car-following scenario with varying traffic conditions and latent human states. Compared to PID, vanilla PPO, and a hybrid risk-governed controller, the proposed method achieves improved safety and robustness under dynamic conditions, while maintaining the comfort and stability of policy-gradient methods. The results demonstrate the value of multimodal context integration for safe, adaptive autonomous decision-making.",
+      "claims": [
+        "arXiv:2612.37891v1 Announce Type: new Abstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping. An advantage function over the augmented state space ensures stable policy improvement under context-dependent dynamics. We evaluate the approach in a longitudinal autonomous driving car-following scenario with varying traffic conditions and latent human states. Compared to PID, vanilla PPO, and a hybrid risk-governed controller, the proposed method achieves improved safety and robustness under dynamic conditions, while maintaining the comfort and stability of policy-gradient methods. The results demonstrate the value of multimodal context integration for safe, adaptive autonomous decision-making."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.37891",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37900v1 Announce Type: new Abstract: Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin",
+      "claims": [
+        "arXiv:2612.37900v1 Announce Type: new Abstract: Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.37900",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "From Passive Phantoms to Sensorized Testbeds: Physical Simulators for Robot-Assisted Surgery",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37938v1 Announce Type: new Abstract: Physical simulators for robot-assisted surgery are moving from passive phantoms, which allow practice without onboard skill assessment, toward sensorized testbeds that measure tool-tissue interaction. Recording tissue forces by clinical robots is limited; therefore, these measurements are needed for assessment, feedback, and AI training. No review describes the stages of this transition or what to report at each. We searched PubMed and Semantic Scholar and included 151 studies (2003-2026) using robotic instruments on physical models or tissue. We use three frameworks: five stages for what a platform measures (passive, characterized against tissue, instrumented, sensorized, and data or autonomy testbeds), six evidence levels for what has been shown, and our \\PHYSIM{} framework (Purpose and procedure, Haptic response of the material, Yielding organ, Sensorization and signal quality, Interpretability and feedback, Maintenance and reproducibility) for what to report. Two gaps emerged. First, sensors were common in generic tasks but rare in procedure-specific models and missing from patient-specific ones, where procedural risks lie. Second, most sensorized platforms reached low evidence levels; of the 22 studies reporting transfer or patient and economic outcomes, 18 used passive phantoms. Sensorizing procedure-specific models is the c",
+      "claims": [
+        "arXiv:2612.37938v1 Announce Type: new Abstract: Physical simulators for robot-assisted surgery are moving from passive phantoms, which allow practice without onboard skill assessment, toward sensorized testbeds that measure tool-tissue interaction. Recording tissue forces by clinical robots is limited; therefore, these measurements are needed for assessment, feedback, and AI training. No review describes the stages of this transition or what to report at each. We searched PubMed and Semantic Scholar and included 151 studies (2003-2026) using robotic instruments on physical models or tissue. We use three frameworks: five stages for what a platform measures (passive, characterized against tissue, instrumented, sensorized, and data or autonomy testbeds), six evidence levels for what has been shown, and our \\PHYSIM{} framework (Purpose and procedure, Haptic response of the material, Yielding organ, Sensorization and signal quality, Interpretability and feedback, Maintenance and reproducibility) for what to report. Two gaps emerged. First, sensors were common in generic tasks but rare in procedure-specific models and missing from patient-specific ones, where procedural risks lie. Second, most sensorized platforms reached low evidence levels; of the 22 studies reporting transfer or patient and economic outcomes, 18 used passive phantoms. Sensorizing procedure-specific models is the c"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.37938",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37969v1 Announce Type: new Abstract: Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites like shorelines. This deployment requires coupled, sequential steering and release decisions in real time. To compute them for an unpowered, gridfin-steered probe, we investigate deep reinforcement learning (DRL) policies. These policies are trained and evaluated in a procedural Titan simulator combining synthetic terrains (hydrocarbon lakes, dry basins, and importance maps), uncertain polar winds, point-mass ballistics, and multihop radio connectivity. Effective policies are learned rapidly through a model-based DRL approach, the footprint world model (FWM), which fits compact models only for probe motion and landing drift while evaluating survival, connectivity, and coverage directly from known physical rules. Measuring guaranteed importance ",
+      "claims": [
+        "arXiv:2612.37969v1 Announce Type: new Abstract: Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites like shorelines. This deployment requires coupled, sequential steering and release decisions in real time. To compute them for an unpowered, gridfin-steered probe, we investigate deep reinforcement learning (DRL) policies. These policies are trained and evaluated in a procedural Titan simulator combining synthetic terrains (hydrocarbon lakes, dry basins, and importance maps), uncertain polar winds, point-mass ballistics, and multihop radio connectivity. Effective policies are learned rapidly through a model-based DRL approach, the footprint world model (FWM), which fits compact models only for probe motion and landing drift while evaluating survival, connectivity, and coverage directly from known physical rules. Measuring guaranteed importance "
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.37969",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Towards End-to-End Aerial Robotic Litter Collection",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38032v1 Announce Type: new Abstract: Unmanned aerial vehicles (UAVs) and AI now support automated litter detection, yet detection alone does not establish whether litter can be physically collected. This is a problem we term the detection-to-collection gap. This paper proposes a two-stream architecture that links aerial sensing, AI-based detection and geolocation, resource-aware planning, and robotic retrieval, using the IEEE Spatial Web as a shared representation between agents. The architecture is grounded in a pilot study of 2,579 UAV records across 11 localities in Malta and Gozo, a simulated collection scenario in NVIDIA Isaac Lab, and rotor downwash measurements showing that a Matrice-class aircraft displaces lightweight litter from 5 to 6m. We formulate retrieval as an energy-constrained GO/NO-GO decision under human oversight and identify the open problems that will shape the next phase of development.",
+      "claims": [
+        "arXiv:2612.38032v1 Announce Type: new Abstract: Unmanned aerial vehicles (UAVs) and AI now support automated litter detection, yet detection alone does not establish whether litter can be physically collected. This is a problem we term the detection-to-collection gap. This paper proposes a two-stream architecture that links aerial sensing, AI-based detection and geolocation, resource-aware planning, and robotic retrieval, using the IEEE Spatial Web as a shared representation between agents. The architecture is grounded in a pilot study of 2,579 UAV records across 11 localities in Malta and Gozo, a simulated collection scenario in NVIDIA Isaac Lab, and rotor downwash measurements showing that a Matrice-class aircraft displaces lightweight litter from 5 to 6m. We formulate retrieval as an energy-constrained GO/NO-GO decision under human oversight and identify the open problems that will shape the next phase of development."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.38032",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38039v1 Announce Type: new Abstract: 6-DoF grasping in clutter requires both pose generation and quality estimation. Modern detectors achieve strong pose generation, yet inaccurate quality estimation remains the primary bottleneck to reliable execution. While post-hoc re-ranking alleviates this bottleneck, existing methods rely on detector-specific pose distributions, which limits generalization. We develop GENRE, an efficient, scalable multi-detector training and benchmarking framework. Within GENRE, we propose GE-HGN, a lightweight, plug-and-play generalist estimator that models gripper-surface geometry with an equivariant heterogeneous graph network. On GraspNet-1Billion, it beats 18 baselines and raises average precision (AP) by +13.7/+11.1 on RealSense/Kinect. On EconomicGrasp, it adds +11.3/+11.0 to 63.3/56.2. In zero-shot transfer, it gains +14.8/+10.7 on unseen detectors, +4.6/+4.4 on GraspClutter6D, and +14.3% in real-world success.",
+      "claims": [
+        "arXiv:2612.38039v1 Announce Type: new Abstract: 6-DoF grasping in clutter requires both pose generation and quality estimation. Modern detectors achieve strong pose generation, yet inaccurate quality estimation remains the primary bottleneck to reliable execution. While post-hoc re-ranking alleviates this bottleneck, existing methods rely on detector-specific pose distributions, which limits generalization. We develop GENRE, an efficient, scalable multi-detector training and benchmarking framework. Within GENRE, we propose GE-HGN, a lightweight, plug-and-play generalist estimator that models gripper-surface geometry with an equivariant heterogeneous graph network. On GraspNet-1Billion, it beats 18 baselines and raises average precision (AP) by +13.7/+11.1 on RealSense/Kinect. On EconomicGrasp, it adds +11.3/+11.0 to 63.3/56.2. In zero-shot transfer, it gains +14.8/+10.7 on unseen detectors, +4.6/+4.4 on GraspClutter6D, and +14.3% in real-world success."
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.38039",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Anytime Spatio-Semantic 3D Grounding for Online Navigation",
+      "category": "research",
+      "company": "arXiv",
+      "region": "Global",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38041v1 Announce Type: new Abstract: Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language, beyond the capabilities of existing works that focus on collision avoidance and goal reaching. A quadrotor told not to fly under a bridge or a quadruped instructed to avoid coned-off regions must be able to reason about spatially referenced regions. In this work, we present Quarry; an embodiment-agnostic online perception and grounding system that models semantic and spatial constraints explicitly as continuously-scored 3D volumes in an evolving map, abstracting away complex perception into artifacts understood by traditional planners. Quarry maintains an open-vocabulary feature field with self-repair and anytime instance creation, an analytic spatial toolbox CHORA built on the spatial-language literature, to compute continuously-scored 3D volumes for consumption by downstream planners, to unlock online spatio-semantic constraint aware navigation (SSCAN). In ablations, our choice to defer instance IDs instead of assigning them early cuts ghost instances by more than half after three pose corrections on a warehouse loop, and compiling an instruction into CHORA costs one ninth as much as having an LLM write the geometry. In simulation, a quadrotor and a quadruped running Quarry avoid the keep-out and reach the goal nearly",
+      "claims": [
+        "arXiv:2612.38041v1 Announce Type: new Abstract: Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language, beyond the capabilities of existing works that focus on collision avoidance and goal reaching. A quadrotor told not to fly under a bridge or a quadruped instructed to avoid coned-off regions must be able to reason about spatially referenced regions. In this work, we present Quarry; an embodiment-agnostic online perception and grounding system that models semantic and spatial constraints explicitly as continuously-scored 3D volumes in an evolving map, abstracting away complex perception into artifacts understood by traditional planners. Quarry maintains an open-vocabulary feature field with self-repair and anytime instance creation, an analytic spatial toolbox CHORA built on the spatial-language literature, to compute continuously-scored 3D volumes for consumption by downstream planners, to unlock online spatio-semantic constraint aware navigation (SSCAN). In ablations, our choice to defer instance IDs instead of assigning them early cuts ghost instances by more than half after three pose corrections on a warehouse loop, and compiling an instruction into CHORA costs one ninth as much as having an LLM write the geometry. In simulation, a quadrotor and a quadruped running Quarry avoid the keep-out and reach the goal nearly"
+      ],
+      "primary_sources": [
+        {
+          "name": "arXiv Robotics",
+          "organization": "arXiv",
+          "region": "Global",
+          "kind": "research",
+          "url": "https://arxiv.org/abs/2612.38041",
+          "published_at": "2026-12-24T05:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "embodied AI",
+        "research",
+        "robotics"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "OpenAI puts limits on experimental AI model - KLSE Screener",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-24T23:09:56+00:00",
+      "summary": "OpenAI puts limits on experimental AI model KLSE Screener",
+      "claims": [
+        "OpenAI puts limits on experimental AI model KLSE Screener",
+        "OpenAI puts limits on experimental AI model The Star"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2wwSGszOVZYVUFWYlNKMGwxQkMzR01WREtITGJ2VTQ2M1NBNWVQMklPNTlmUmtJcjB2RTBfZkpyS2xVSnZndkVfWlp0ZDFqVkROeGdpZGFYQndRT1JweUlwa1lBcXdWMGFCenIyMGp6NkV5YzI0d09hUDR6WWNWU1NNUVUzYjhXQTJhVm02VHJESEpEWnRqaA?oc=5",
+          "published_at": "2026-12-24T23:09:56+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUkpIOWJOQTdoc1VqU0NBeTZ0eG1MSVJlWTlyS19CR1lsVVl3X0h3Ui00Z1A4cnBaMVdHdW9Cc2FWVFEtYzZFUGppczlETUdvX25ZOHl6OFp6X2JBSWdJUnJkTWVEcVoxUjlpLTRjbWdiY1l4OThkSjFZMUlEUnVVdWgxbjh2b3dlTk1RQ1JxZ284Z3d0eVJOcjl3RUdLSVRRN2hxQUNKcw?oc=5",
+          "published_at": "2026-12-24T23:05:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash Launches - App Developer Magazine",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T22:30:55+00:00",
+      "summary": "Kimi K3.2 Flash Launches App Developer Magazine",
+      "claims": [
+        "Kimi K3.2 Flash Launches App Developer Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+          "published_at": "2026-12-24T22:30:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi wa Boku no Risou no Kareshi Concludes in Kodansha’s Dessert magazine - OtakuKart",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T21:29:22+00:00",
+      "summary": "Kimi wa Boku no Risou no Kareshi Concludes in Kodansha’s Dessert magazine OtakuKart",
+      "claims": [
+        "Kimi wa Boku no Risou no Kareshi Concludes in Kodansha’s Dessert magazine OtakuKart"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGFBc0c4Yl9ldWpzN3dGZTVsQ3hYNEZuaHVBSVdGVWp5TjJIWnNpR09uZHBuUmdMdGZ0ak81MW1jcWV3bmdMdHFZanhBeWZod0VGbTFyZlJNV3NkN05DZ0ttRDZwbEtuUlZ3RnpUMUlNYzNaMkpCUWJhSDUxUXJMbDhmWDZVTXd6aGhqMmpob0lFdXRxVUg3OFZPYw?oc=5",
+          "published_at": "2026-12-24T21:29:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Raikkonen 'could have done a good race' with more tyre options - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T21:17:36+00:00",
+      "summary": "Kimi Raikkonen 'could have done a good race' with more tyre options Formula 1",
+      "claims": [
+        "Kimi Raikkonen 'could have done a good race' with more tyre options Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNm84ajJEdUxpLWt2cVBPa0dMMjREQ1dxUDhXTXJRMkJrNE5PNzlYaTFQd08yNlhjZHo2MjNPS0lUX29DdDVCSmV4TU5PSGZOTnlJbk5wd20xSlh0Q1VJVUI4enFsZEF0bFI2WUxhWTI3ald3TnpqOEQ1MWd5Smg5UXlNRkJKWWRUcWJtUVVLVmZGR3FBRWdDdGdYNG9SWTZ0eXVNRlNoNEphNWh4dklGQVZPelBXbExwbzVVYXdNWQ?oc=5",
+          "published_at": "2026-12-24T21:17:36+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared - Fello AI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T21:16:08+00:00",
+      "summary": "DeepSeek vs Mistral: Price, Coding and Privacy Compared Fello AI",
+      "claims": [
+        "DeepSeek vs Mistral: Price, Coding and Privacy Compared Fello AI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
+          "published_at": "2026-12-24T21:16:08+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:59:39+00:00",
+      "summary": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 OrcaRouter",
+      "claims": [
+        "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
+          "published_at": "2026-12-24T20:59:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:58:41+00:00",
+      "summary": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap OrcaRouter",
+      "claims": [
+        "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
+          "published_at": "2026-12-24T20:58:41+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "GPT-Ada vs Kimi K4: No K4 Exists — What to Compare Now - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:55:51+00:00",
+      "summary": "GPT-Ada vs Kimi K4: No K4 Exists — What to Compare Now OrcaRouter",
+      "claims": [
+        "GPT-Ada vs Kimi K4: No K4 Exists — What to Compare Now OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yWk40TklCSVNUV3EwOTdpcVhnS0FXMUJaZkNReGxZX3ljOWV6LWoweUlXbGxvckJfcS1JSEhWS21xUUlESzh4UnhzV1l2Ny1na01GMEVSOVJzZzNjVHc?oc=5",
+          "published_at": "2026-12-24T20:55:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 Fast: The 1,000 Tokens/s Claim, Checked - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:45:58+00:00",
+      "summary": "DeepSeek V4.1 Flash 1214 Fast: The 1,000 Tokens/s Claim, Checked OrcaRouter",
+      "claims": [
+        "DeepSeek V4.1 Flash 1214 Fast: The 1,000 Tokens/s Claim, Checked OrcaRouter",
+        "DeepSeek V4.1 Flash 1214 Fast 对比 1214：速度并非免费 OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JbF9ISVlFbEF1ekd0RFNXV25QOHNQTG5qdXBac1FLTWJtSnB6NFBFekRocEowQ3NaSHFvSGhYMkpaVWtaaXowcUVzSjBWYTZDdWNMSjVMZmw3LUpqV0pSN2hxSno2QzN0QUlqNlc4Wm5udXFxNlkzTWtwUQ?oc=5",
+          "published_at": "2026-12-24T20:45:58+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMThMZTk4UC1MSDVDSUpjZFVHWHpUemVNcEN6YkZOam1rTTNqR3daM21CSE85X09sSUxPYWdmUzc2cWVjTGVFUktuUmZVLUdlWWt5MGc1MXc1TV9ibUNWMkhCU0RZR3JySWZ4cUt6SXFEYzc2dzl6T1N1S29GMHlqaEt2TWhZRGNOLTF0OW1ma0ZZeXVrU0s2eTB3?oc=5",
+          "published_at": "2026-12-24T20:44:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:44:55+00:00",
+      "summary": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free OrcaRouter",
+      "claims": [
+        "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVhSbEhkSTBTMWFwV0xnWFdIS0Vsa2lMZ0paZjFqZEdRM3VLckhZRHVic2VxNkxYRGRiaV9TcTdnVU1GcnRVdHY1MjNXc1ZKVWtHcnBvT3JiM0xyUlZrU0NHLTYyY3o3R0diX1h6dG9sQ3U5Y0hKVEZfaWUtOWxUakpoVlRfWjdwSk5iQmRuOXkzZw?oc=5",
+          "published_at": "2026-12-24T20:44:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "ZONOS3-Small vs Qwen-Audio-3.1-TTS-Plus: The Missing Elo - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:38:34+00:00",
+      "summary": "ZONOS3-Small vs Qwen-Audio-3.1-TTS-Plus: The Missing Elo OrcaRouter",
+      "claims": [
+        "ZONOS3-Small vs Qwen-Audio-3.1-TTS-Plus: The Missing Elo OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qLWtnSTJjQk94eWhoNExkMzhMdVJpZ3VCeXhqOGU5QkNseWVNdXdjcWxxU1NkWWRnM1E4XzZfdDQ1Nm8zRFRNVFN5MkJ3eXR1UVQwcEUtZlljaVFvNF9NcURUQWF4X0tyNkE5SHg3RUlzMTJ1ZU1NMzdB?oc=5",
+          "published_at": "2026-12-24T20:38:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Räikkönen 'needs to put the corners together' to qualify in top 10 at Styrian GP - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:34:24+00:00",
+      "summary": "Kimi Räikkönen 'needs to put the corners together' to qualify in top 10 at Styrian GP Formula 1",
+      "claims": [
+        "Kimi Räikkönen 'needs to put the corners together' to qualify in top 10 at Styrian GP Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLXNGU2ZKdE9uaFdyXzVwdTlsTDA0N0xjUDdSVlRNZkV6Rlc0SjFvU0FyZkI0TGdaUVVxOWE1Zkc1bWZTdE45bWtPZ1pQTFQwWjZGdHd0ZXVSVmQyQWdOWC14M2tjV0hnbWozMlNUV2lPVHVFY1FQLU1zX2NleXY4VXdldHJha2hhalNEbFFPQVlhUExZSzVJNzAyN09qVWdTdFBKdDZMY1E5WlZCRWppNS1IXzJBQ0Y2ek5JOUotX0JRZjJLdXFVTC1ZZzl1MkJsVUVHZG5jcGgzUQ?oc=5",
+          "published_at": "2026-12-24T20:34:24+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "All the key moments from the 2026 Spanish Grand Prix as Kimi Antonelli wins again after Lando Norris denied by VSC - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:26:52+00:00",
+      "summary": "All the key moments from the 2026 Spanish Grand Prix as Kimi Antonelli wins again after Lando Norris denied by VSC Formula 1",
+      "claims": [
+        "All the key moments from the 2026 Spanish Grand Prix as Kimi Antonelli wins again after Lando Norris denied by VSC Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRlJQSE5CVmlpMnlHUmtzTzhZYWhtTkhGRU1XUmljQTJ2LVNHcVBGV1dDeVFiSGtpb2xpYktsT3FRSGhiV3JlbVpsanFzV0hMTG8xZjlvZHEySFoyQkg4Szh0ck9keFBja1N3YUY1M1M0Y2xSRGFxRnc1UUpiTUxpUnBPUjVXQjMtS2hyYUJYMVdqQXRmY0FoSEt6N1JRbHBzaTFQVHROVFdpQ0dZSzdYTmxMXzEtTXNLUGVTOEx4RTFXTUtfVUpyMTl0akVldE82enUyNHNhQnd2SnZtQk9hZGhjMGdfRUNw?oc=5",
+          "published_at": "2026-12-24T20:26:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:19:19+00:00",
+      "summary": "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore Formula 1",
+      "claims": [
+        "Kimi Antonelli now ‘seeing the potential’ in Mercedes’ upgrades after ‘better day’ in Singapore Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVl9ja1dDQjVfUGRkbWZueS1tQ25XTV9pRlkweGZpQS11UnZKYkR4ZHlOMjV3ZkhoUGp6OWlGc2JhNXNPeEtTcERPODRvVll1TkI5VGlDMk1Fa2l3cWlNdEY4d0lGLVlDeVloZnZ6a3hJQk9YN2o2Mm1fNFR3RzJqc3hQdFdxQ3FGTEdpbzBpbG9hb05GSGZUWEVqTWRXeXZ6MzQtbUtYUnczVUpvQ3QybzU1VzJ5V0J5djZtQTdGdUM4a1ZuczZWY3JzSkloanpfVVRKamJBS1FWVUZYbjFkdHlGa1lTc2R0Y2c?oc=5",
+          "published_at": "2026-12-24T20:19:19+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash Matches Pro Benchmark but Uses 3.4 Times More Output Tokens - Windows Forum",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-24T20:18:52+00:00",
+      "summary": "Kimi K3.2 Flash Matches Pro Benchmark but Uses 3.4 Times More Output Tokens Windows Forum",
+      "claims": [
+        "Kimi K3.2 Flash Matches Pro Benchmark but Uses 3.4 Times More Output Tokens Windows Forum"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1hwcVRJV1o0NVFvNEdSZGVaUW93T2VmZmc2SHpSeFhRZjFoUEJ4cW5rblR1NV9zbjNBLTlGMERWaXliYnY5WHpXSUV5T3AtbndZZHo1MW9wX1FCem5TSzZRWThoYUozNmp4MVk0ZjB1dXFycnZXREVodXpvYVFRcW9QazM2X01sSWJ5MkxiZTNvR29na25YdmV0TkJFbF8wbUg3RXBBM1BPQ1UtOGNRelRnSQ?oc=5",
+          "published_at": "2026-12-24T20:18:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
