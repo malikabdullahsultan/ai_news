@@ -1,0 +1,926 @@
+{
+  "report_date": "2026-12-26",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-25T23:28:47.481810+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "error",
+      "error": "no element found: line 5597, column 1889"
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 45
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 55
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 100,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "DeepSeek’s Liang Wenfeng Up $47.7B Since March: $160M a Day - FourWeekMBA",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T21:50:31+00:00",
+      "summary": "DeepSeek’s Liang Wenfeng Up $47.7B Since March: $160M a Day FourWeekMBA",
+      "claims": [
+        "DeepSeek’s Liang Wenfeng Up $47.7B Since March: $160M a Day FourWeekMBA"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHlPdWZBenpvdUxrOC1RaFhDUnU1N09DUDNvaWgyMWdoSEdDel9STmdKbllIVG5uZ1NHZXJFdUQ2MFFsU3lXZnhDaHZCd2xUTHJMMk5zeDlSZ0pxU3BtS3BqSkZ0bjUzVnNWeF92N2htalQxS2hoNDRmVkhlTVNyZGF4cTI?oc=5",
+          "published_at": "2026-12-25T21:50:31+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI - The Korea Daily",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T21:39:56+00:00",
+      "summary": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI The Korea Daily",
+      "claims": [
+        "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI The Korea Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmY0xiYThVV19WM2lWbThZNVlaNTNadjl2eGN3S012REVVcUhmOFRoOHgtZ3JnbkxTWXpLN1NTam0xZFJnY0V6U0diQ0wzZ2tzdDZnblloX2VJSWZsd0NNb0dFRlFBaFR4aW0w?oc=5",
+          "published_at": "2026-12-25T21:39:56+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli’s F1 title highlights Ferrari’s failure to nurture Italian driving talent - Scuderia Fans",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T21:26:27+00:00",
+      "summary": "Kimi Antonelli’s F1 title highlights Ferrari’s failure to nurture Italian driving talent Scuderia Fans",
+      "claims": [
+        "Kimi Antonelli’s F1 title highlights Ferrari’s failure to nurture Italian driving talent Scuderia Fans"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGlGSUpCWTZ1ZFpGLS16SGhYdnJCaVktRUp5WjJGMk5MTWdBdUNTcTVsMmp3WU1Vd0NyWmowMWhKeWZjXzBjRW9ycF82S0I0aFk5T0l6ZFRXc1pxNFRHbWpTbHZoSVZQREFvWjdfdDJQeVNiREpFREpkRDZuUUVQRllhaTJucWdGQjdPZUNud2tuQ3NaVzJRUTZnY2FVN0pBVGRXQTJhaDk1VkxvTGx4XzJB?oc=5",
+          "published_at": "2026-12-25T21:26:27+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "OpenAI's Sam Altman warns AI has reached turning point - 1News",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T21:07:40+00:00",
+      "summary": "OpenAI's Sam Altman warns AI has reached turning point 1News",
+      "claims": [
+        "OpenAI's Sam Altman warns AI has reached turning point 1News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+          "published_at": "2026-12-25T21:07:40+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T20:01:16+00:00",
+      "summary": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io",
+      "claims": [
+        "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+          "published_at": "2026-12-25T20:01:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T18:56:22+00:00",
+      "summary": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1",
+      "claims": [
+        "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUVB5Z2ctc3ZxSlhYb3E1eDJZYTRCRm1ZMDlHQzBNM3c0eWV3amlLeERJRDFURF8tdjRjVXowekI1YUQ5VnVwRkJNbXA1ektmWDZxVkFobGVwYll3TmxPNzI0dE5nTUdubzZUNmdpa3RQWnZJQkp0QklIZWNDR2tENThKdEwzR3pIOEhEa2dobk9VbENfdy1fVjgyMDlxMGRnSkM5MW1yckhTTzdGQVNnVTJoc1I3eU5tRlFZYVdwQ09rbWsyb2NvWVVGMEQ?oc=5",
+          "published_at": "2026-12-25T18:56:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli reveals: This is how the Formula 1 champion spends the festive season - SPEEDWEEK.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T18:42:00+00:00",
+      "summary": "Kimi Antonelli reveals: This is how the Formula 1 champion spends the festive season SPEEDWEEK.com",
+      "claims": [
+        "Kimi Antonelli reveals: This is how the Formula 1 champion spends the festive season SPEEDWEEK.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0VSOUlaQ0stMXBTWWNvSWFHLXFUbmR2NTQ3U2Q3Z2RCTTgtVlZFa3RxaXFlMUFRRUdhS1lTQUZmbDRRczA3SnQ1WG1IeEdiQllfNy11c0lCWmw2NTdfZUJISWpwSkRlb0F1dGphbnJBU2NFdzFzWGVNN2Z1ZUhDNGtRTVVRMHpYUjVRaEI2MTJSNUM1SlFzTU1wVF84UQ?oc=5",
+          "published_at": "2026-12-25T18:42:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli Names Max Verstappen As His Closest Friend In F1 Paddock - Sportscape Magazine",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T17:39:07+00:00",
+      "summary": "Kimi Antonelli Names Max Verstappen As His Closest Friend In F1 Paddock Sportscape Magazine",
+      "claims": [
+        "Kimi Antonelli Names Max Verstappen As His Closest Friend In F1 Paddock Sportscape Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUjRkdjl6TDFzTmdmeWwzdWU3aTU5cFV5ajFqczBwbFV0NE4tTFR2NVI4RmY5eHRIdDZNcGdFSm9Ld2ZOd3dzMXgwVE45OUEzQzBXVHNOaTlETmFkX0piZEVBYnBYZ3JnLWVhZnVqcnJVSE55VmZVN09tQ24yeWljQmgzZE9lSEk?oc=5",
+          "published_at": "2026-12-25T17:39:07+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T21:51:23+00:00",
+      "summary": "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP Formula 1",
+      "claims": [
+        "'Don't think we can use any excuse' – Red Bull's Mekies admits Antonelli and Mercedes 'faster than us' in US GP Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaHRTbVFjb1JFUTlTRm9iZUhNdmVvdmFPcnBaeWdsNmkwUXQtN1pPRlQxOTE2WFFFRmtkUVRGRmVMdnI1cmVDekxoek1DallWNW1nZGg0R3hmTmp0RjdkR0d3Y3lBTWpmMDNiSzhJMm02T1FBTzByNkEwa1l2SWhocFlSVGpMdzRUa1ZWSTlva2dNQnZ4Tk1YenlIcVNYM1RSZFl0NDZ1OTk2TUpyUVllNzRDVkR6RlA3Q3hraG9oLWNzNFRmLUNOY1dqLWV6ZGZhMFFkYVZJSVkyS0piQTA5dV9MaDFtZG5pWUN0aFlTUDlKeG9sZG5INGtxNklrRWNfUGc?oc=5",
+          "published_at": "2026-12-25T21:51:23+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI model costs and smarter request routing for firms - KarloBag.eu",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T21:37:55+00:00",
+      "summary": "AI model costs and smarter request routing for firms KarloBag.eu",
+      "claims": [
+        "AI model costs and smarter request routing for firms KarloBag.eu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWZuaTYtdzh6MW1xOHUzUjdINlFlVUJyVENFbnl6LV9aVjNfS0NZSzdQSm9GVk42VlpRYmZwQUVTUVJlU0xCVkF2VG4yN3lKQzhHZ21WcmI3ZlJlTFJpWGhTd3dXR2JPU1dEcFkwd0FLNlZHZzJ2YkhmV1ZJYWNmWlU2X1AwdUMyVnZBWDl1YXFQbFZPMUY1YlFVMlBWN1c1NGhNOGJ3UzhhWFdtanRuVks5d2hDZWR1MWl1aHp3?oc=5",
+          "published_at": "2026-12-25T21:37:55+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Criminal mastermind or maths whizz? How AI confounded us all in 2026 - Business Standard",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T19:07:02+00:00",
+      "summary": "Criminal mastermind or maths whizz? How AI confounded us all in 2026 Business Standard",
+      "claims": [
+        "Criminal mastermind or maths whizz? How AI confounded us all in 2026 Business Standard"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVTVhZ0xtcUhEOUpxQmxMN0xMZ3pDajJmTWcyQTJEYWxEYVBXYWVjTkRCZXl4bF9ZYWRKWFhidzJnbGwxZHVPWEhydTRLbGw3SzJMQ3Ezb3hmZ3JBUkNoSHo5X1o0Vl9ldW1rWlNsdlpscS1DWEtORHZNd3hLNWQyUkJZRlNHQ3VXUDhjSHNNM2JqdlowcUFsaTdPZDBNeEJLaDY4eWdybVJlaXFEZkphR0RSSERJRHN0b0pRcFlXdEVzUzU1NW55Rll2Z1pVNG1sRHNSbHhJdUhjQdIB3wFBVV95cUxNY21GcmpNbXFQQkZRR0JXVFFkdUYxZEZEYWozY2J5VXEtQ083MllYV3BISEExQkNGbzNUOEstbmdvanB5bFNSWnZVYUU3bkZWRl9TaEhRaS1pWUc5VnZHMnF5ZnVzUHRVZGdJQVNVV190a2hjdWs1SUZfZDBNa2hUMndIWkdULVdZOHNNSWNxVlJLUldreHZYeUJfUDZqRVZhUWNJVUtFM2xKdXFadlZ0bmh5MGJ5VUk3VmFOUDBWY01vcnNTQktHNXZlNW5ReVBmRjZ6TlhpckFxb2E0OXZv?oc=5",
+          "published_at": "2026-12-25T19:07:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 2026 season review experts highlight Antonelli and Verstappen, Hamilton earns strong praise - F1ingenerale",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T19:06:06+00:00",
+      "summary": "F1 2026 season review experts highlight Antonelli and Verstappen, Hamilton earns strong praise F1ingenerale",
+      "claims": [
+        "F1 2026 season review experts highlight Antonelli and Verstappen, Hamilton earns strong praise F1ingenerale"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0JJRVh4SzhZS0JmNV81VC1FMzI1Y0dRcDVCY3dqR1ZXZDJmdWhxdDl4LUVTQ2V3UTQ4VVhjalVMa2dEQ1FYUEF5bVVObXRGZDhPaGtFd0U1ZmNITk5DaHJ0TEhJeHhhZEVZRGQxSGVSU0h6ZVVOZGhudWk3SmdRYkU2Uy11bFV0NXYzWWJzeVAwdkVXblVmVXpadw?oc=5",
+          "published_at": "2026-12-25T19:06:06+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Japan selects Sakana AI to develop models for physical AI - Tech Edition",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T19:00:38+00:00",
+      "summary": "Japan selects Sakana AI to develop models for physical AI Tech Edition",
+      "claims": [
+        "Japan selects Sakana AI to develop models for physical AI Tech Edition"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdW1sZ3FYMFNtZkFDMkdOX2NMNXFHZ2tJcm5fZF9nMUNfOXdiQjhKYXZOWVZ6YmtjY1RWXzJvMGVpR0hMb0tfQTVXTjdSbjlQYTBscVNvX09mcl8tM2taRWFhM1k5bHVGTlNqUWZZNlhBVmJHTHdiWFowekJ0VndydW1ldjJXTUQ0?oc=5",
+          "published_at": "2026-12-25T19:00:38+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Europe's AI investment boom: Why three-quarters of startup funding is going to artificial intelligence - Digital Journal",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T18:33:03+00:00",
+      "summary": "Europe's AI investment boom: Why three-quarters of startup funding is going to artificial intelligence Digital Journal",
+      "claims": [
+        "Europe's AI investment boom: Why three-quarters of startup funding is going to artificial intelligence Digital Journal"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
+          "published_at": "2026-12-25T18:33:03+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T17:26:00+00:00",
+      "summary": "OpenAI’s rogue model must do better, just like me | Brief letters The Guardian",
+      "claims": [
+        "OpenAI’s rogue model must do better, just like me | Brief letters The Guardian"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+          "published_at": "2026-12-25T17:26:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T16:09:50+00:00",
+      "summary": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
+      "claims": [
+        "Best Open Source AI Models in 2026, Ranked and Compared Fello AI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+          "published_at": "2026-12-25T16:09:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Fully Funded AI and Large Language Models (LLM) Scholarship 2027 for African Youth – Apply for 330 Free Training Places - Global South Opportunities",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T16:03:51+00:00",
+      "summary": "Fully Funded AI and Large Language Models (LLM) Scholarship 2027 for African Youth – Apply for 330 Free Training Places Global South Opportunities",
+      "claims": [
+        "Fully Funded AI and Large Language Models (LLM) Scholarship 2027 for African Youth – Apply for 330 Free Training Places Global South Opportunities"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaUxUbkVKWUlDSXBXMk9ISU15UFA3RmVSdzlLcE9yU1JKQkpTSWVQcnpTWnNjM0ZEUkJSUEZ3ZmYtX0JQZTBsTVluMWcxdkJCMWtZTHlzakt5dzhMOFdYa3FqbjgwV2xxbHZRT29GM0syVFBCZGIw?oc=5",
+          "published_at": "2026-12-25T16:03:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek opens image search API to developers at the same price as text search - TechNode",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T16:03:43+00:00",
+      "summary": "DeepSeek opens image search API to developers at the same price as text search TechNode",
+      "claims": [
+        "DeepSeek opens image search API to developers at the same price as text search TechNode"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTByVTNGQlBMZGtpVGY4LUhYcDMwS2dzc2dDSFZ6SjlwY3dzWTA1Y0o0MUltT09KdHRnZ1Jjem9jSXZ5bVB5aVVIWjZZRmZBbmpZV0pvc0NKZ1FrRTc4ejhqWXgwaEpiWERfUXZPd2I5UHd5UDlna3ZkU1VmcHFLb19UUERKOFY4Z2FuSmJxQ1EyTzJ6QnMtVXFiSGFHZDNhakpHamYtYUZwZXVWYkszcA?oc=5",
+          "published_at": "2026-12-25T16:03:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - Terre Haute Tribune-Star",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "summary": "AI Q&A Part 1: Artificial intelligence history, definitions and uses Terre Haute Tribune-Star",
+      "claims": [
+        "AI Q&A Part 1: Artificial intelligence history, definitions and uses Terre Haute Tribune-Star"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMHZYMW5HcnRaZ0hXUmlsSkVIOTFPZ2NkWlk3NVFGb3RMNWZyM0V0bmhMbTZxa3FDczYyeWFpT3ktMUZ3ZEJXLWZla2NhRFR5dkRZRkt3dmFVNEhPS0lubVlFNklnUzE0aHFta21ld0UzNEhZLVNNczNPUjhBUU5waGE4TzVONTVvWGZJRGxLNVJ1NHBfMUw0bk5Ma1NDU2lRQlQ0ckR2dkhfaVB1QzZGZzNWaWlKOFN1LThrRWxIbzI0X0ZtSlNRWXE4d2ViM2tvcXNVc3JPQXU?oc=5",
+          "published_at": "2026-12-25T16:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 Antonelli future at Ferrari possible but not straightforward, says Domenicali - F1ingenerale",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T15:06:04+00:00",
+      "summary": "F1 Antonelli future at Ferrari possible but not straightforward, says Domenicali F1ingenerale",
+      "claims": [
+        "F1 Antonelli future at Ferrari possible but not straightforward, says Domenicali F1ingenerale"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iX1ZwQUJTaHJJSVlRVWd1NVFzcjlZY1ZXMXVweEd4ZVpyTjNRV3d2U1ROSVFwUmp0cWpMN2pIUGllZ1FMYXFMM0UzRmY4dy1YNE02WDZ2N3N4N2NEWmxBeXdMYUdZOTd0c3h2ZFRfU1BoREFFblpr?oc=5",
+          "published_at": "2026-12-25T15:06:04+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek Search API Adds Image Search, Enabling Both Text-to-Image and Image-to-Image Search in One Go - BigGo Finance",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-25T14:25:00+00:00",
+      "summary": "DeepSeek Search API Adds Image Search, Enabling Both Text-to-Image and Image-to-Image Search in One Go BigGo Finance",
+      "claims": [
+        "DeepSeek Search API Adds Image Search, Enabling Both Text-to-Image and Image-to-Image Search in One Go BigGo Finance"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fa1l3cnI1ZUNna2pFUF84bzdfbjVlVldSRW9FQW9zbDRCbU50dUtFOXljVmFjTjZ3U09wMUpSd1F0MmxyVVFubGF3dTFlQno3OVk3Y3dCVkRfVlFoZ0hiQjA0N3cwajlBdkxxQlZEamswQm12dXc?oc=5",
+          "published_at": "2026-12-25T14:25:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "How a text-to-speech AI model fits inside a QR code - KarloBag.eu",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T14:19:23+00:00",
+      "summary": "How a text-to-speech AI model fits inside a QR code KarloBag.eu",
+      "claims": [
+        "How a text-to-speech AI model fits inside a QR code KarloBag.eu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2lLQ1l2YXJpLXVQdVFCX1ZFaXZ4am51LUJCbWsydFAzNzR3RjI2RzZFdUhyc3NyRENfZFpVckptLWU4YVRybWlXVDZndWdJdkltZDZSQ3NlRWx4dnRBejlKRTdSdUlIUGJ2VGZPOFpPamNpVVh4MzI0NHBFSjdvVks5SGRuanJSRzJ2cTNleVhfZ3ctM1N1Qno3WU9NNG4zMXJtbEllaG8zZVNlVWpleTluTG9abW5GdjFZbm5n?oc=5",
+          "published_at": "2026-12-25T14:19:23+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI rules may put Indian model adapters on the hook - The Financial Express",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T13:37:43+00:00",
+      "summary": "AI rules may put Indian model adapters on the hook The Financial Express",
+      "claims": [
+        "AI rules may put Indian model adapters on the hook The Financial Express"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS25rbTg4VEVOUnhHUGJNaUw4MmZkNzBnN3NrVzJhMGU3eVVkVkNrRUNDNzdpUTRrOVBFOTVZWDBIcEltaFRWQlJPdVdJZExGYldlaXdKWHpBSU5nTFM3bHBpeVBvazBUY2hRX2lYSm5BbTdxZWFFLUlyb3otal9LZ3RQN1Z2cy1WYWRiM0FxMDMtSjZFXzFnTzJkNk9EYmtKZWpzaEJRYURtbEZs0gGzAUFVX3lxTE5IbEVIYzNjdUNSdngwZXdBVUNpOEVPUTdfX25Dc2dEQjF2UVNvQ0xLYkZGT28xazZSN19GZ0pDd3JBb0t6aDNER2FRM1FKSTZsX3NFemF6Q0sxTkpwT0c5M3F6Y09RTFN1NkJaZkxudVQ0UTdsVTdDYWNVbFAtby1hYUJLVGdGa1JnZk5Yd0tWWllqR05rekZhYkxReGgxMVVZZXJBMzVMN2ROVlpxYVBTeVVN?oc=5",
+          "published_at": "2026-12-25T13:37:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "OpenAI Unveils Bizarre AI Wedding Photos: And There's an Unexpected Twist About the Couples - www.techtimes.co.uk",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-25T13:23:41+00:00",
+      "summary": "OpenAI Unveils Bizarre AI Wedding Photos: And There's an Unexpected Twist About the Couples www.techtimes.co.uk",
+      "claims": [
+        "OpenAI Unveils Bizarre AI Wedding Photos: And There's an Unexpected Twist About the Couples www.techtimes.co.uk"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObUZQckdlRTZvYm9tWUFSZWItN0FLUTEzOHRMMmZSTDdLWHhQek45QnMyM0k4YkpjX2FNQ1A2N01ncE1MakprN2k1ZkxaLXBFUXRNczRaYmpnNS1lZ3k2X0JYMm1ZR19qV1NvVjlQMy1vT1c2UzVjX2luM0oyVm5LVmxRR0V5QQ?oc=5",
+          "published_at": "2026-12-25T13:23:41+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    }
+  ]
+}
