@@ -1,0 +1,956 @@
+{
+  "report_date": "2026-12-28",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-27T23:01:07.431224+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 40
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 40,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 - Crypto Briefing",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T21:59:53+00:00",
+      "summary": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 Crypto Briefing",
+      "claims": [
+        "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 Crypto Briefing"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
+          "published_at": "2026-12-27T21:59:53+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Paying subscribers will pay nothing for DeepSeek Flash and Amazon Ergo tokens until Jan 31st, Aravind Srinivas says - Traders Union",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T21:26:31+00:00",
+      "summary": "Paying subscribers will pay nothing for DeepSeek Flash and Amazon Ergo tokens until Jan 31st, Aravind Srinivas says Traders Union",
+      "claims": [
+        "Paying subscribers will pay nothing for DeepSeek Flash and Amazon Ergo tokens until Jan 31st, Aravind Srinivas says Traders Union"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnkwTDVKOUlURER1SnlfRzdZck8tTlhUSjM5emktTFlaNWNYeFF0WjFGUGNnT3g3X1VuYzc5WlRObnh1c052elVRNVRxR0hfSE0tUjJYUklkMTV1YnlZaU1xaENOQ0twcVh5cHN3MEU1dExWVDlIRmdQaUxsa3JCY3E1SGhSVVNBLUdXMjBNTk5faU5sNENn?oc=5",
+          "published_at": "2026-12-27T21:26:31+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek says 3FS vnext gives its KVCache client a direct line to storage - Digg",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T17:45:57+00:00",
+      "summary": "DeepSeek says 3FS vnext gives its KVCache client a direct line to storage Digg",
+      "claims": [
+        "DeepSeek says 3FS vnext gives its KVCache client a direct line to storage Digg"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ENm1SNGNtWkRBOHZDLTdid0MxRVo4NG05WmJNZmNUYTZKRWlKSFlodThTbDZFcVB4M1Q0NmZ3QnBxZw?oc=5",
+          "published_at": "2026-12-27T17:45:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Moonshot launches Kimi K3.2 Flash with cheaper tokens—and plenty to say - Digg",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T17:21:16+00:00",
+      "summary": "Moonshot launches Kimi K3.2 Flash with cheaper tokens—and plenty to say Digg",
+      "claims": [
+        "Moonshot launches Kimi K3.2 Flash with cheaper tokens—and plenty to say Digg"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5",
+          "published_at": "2026-12-27T17:21:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash Benchmarks: 44 on AA, $1.64 Per Task - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T16:37:31+00:00",
+      "summary": "Kimi K3.2 Flash Benchmarks: 44 on AA, $1.64 Per Task OrcaRouter",
+      "claims": [
+        "Kimi K3.2 Flash Benchmarks: 44 on AA, $1.64 Per Task OrcaRouter",
+        "Kimi K3.2 Flash Review: 44 on AA at $1.64 Per Task OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laDQ2N2ppS18wd2ZFb3JSQ0ZNc0VPdFBuR1dDSzI2UmlXUGVsT2hGLUN6QlhkXzF2OENGRjFEQjVTSDluZUdRUGVJVE5oaDgzcFJra0hnSlRWOVNzc2lnektucEhpMkk?oc=5",
+          "published_at": "2026-12-27T16:37:31+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yYVRLal9Nc1llUGFWQzJBc2lGYzNreEEtRld1S3pDdXBnQmNqcEIxZlhiX1Y2Z2l3OG5ZM05IVU9zdzkwMVdqN2NEUjJ3aTBUR01NX29LbDN6aDFzNldtUkVnWQ?oc=5",
+          "published_at": "2026-12-27T16:37:26+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "How to Use Kimi K3.2 Flash: Effort Levels, Vision and Cost - OrcaRouter",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T16:37:21+00:00",
+      "summary": "How to Use Kimi K3.2 Flash: Effort Levels, Vision and Cost OrcaRouter",
+      "claims": [
+        "How to Use Kimi K3.2 Flash: Effort Levels, Vision and Cost OrcaRouter"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTNjBydGx2UTFtRmc0UGk0c1dOd1hpci1nYW5qU1hCOEhSaU4wSlBkd0d6VmRXVy01Q054S2l4dWlySFFFYndzVTFVakg5VUVtbzRvQVZhSF96ZURCYjNpX0o0T0xTalZP?oc=5",
+          "published_at": "2026-12-27T16:37:21+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T16:17:00+00:00",
+      "summary": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance Nikkei Asia",
+      "claims": [
+        "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance Nikkei Asia"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
+          "published_at": "2026-12-27T16:17:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "Views: Backing possibility before proof: Finding ‘Kimi’ - KLSE Screener",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T16:00:07+00:00",
+      "summary": "Views: Backing possibility before proof: Finding ‘Kimi’ KLSE Screener",
+      "claims": [
+        "Views: Backing possibility before proof: Finding ‘Kimi’ KLSE Screener"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObURxMVl4ZlMxUTJBUXVGaDZrUXN0WUVVZDFfbnRqTnhfYmdyQTFfdzU0YnFKaTBKV0JGZ2MxYmFrYzRzZTQ1NUlYZ3pfRVprUGRGS2MyWGNMai1JN0dCaE4wMEltc0ZndEo5aUhSOVBkUHpNSFEwcHVpOUQ5LXMyTkU0RUhHZVRaendmNTY1eXlsV0VRMXR6U2stZnhDYkRTOGVj?oc=5",
+          "published_at": "2026-12-27T16:00:07+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Fireworks makes Flex and Spot inference GA - OpenTools",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T17:52:56+00:00",
+      "summary": "Fireworks makes Flex and Spot inference GA OpenTools",
+      "claims": [
+        "Fireworks makes Flex and Spot inference GA OpenTools"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnZYTlpIR2NLNU1BcW9pM0NPTm1LUEdvNUFsZG1vemJaZHN4eW9sVHFWLTJYWVB6cmF2ZnZ1SVNOWm83d2JPQ3lmVWRzQXNRTGtPLS1HM3JKQmN6U1BwbHJvVmpqRHVMMlVnOTkzS2p2ZW96M3Nxb1IwZlBoalR1M205dGVVaXBCUEpnSDJ5Y3A?oc=5",
+          "published_at": "2026-12-27T17:52:56+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Compare 100+ AI Models Side by Side for a One-Time $28 Subscription - Entrepreneur",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "summary": "Compare 100+ AI Models Side by Side for a One-Time $28 Subscription Entrepreneur",
+      "claims": [
+        "Compare 100+ AI Models Side by Side for a One-Time $28 Subscription Entrepreneur"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDdXeXhseXZydUgxYUpBOGJ4ajhrbGxPWW1hQUNaaDRrMmRNaURSUi1IUElCRkpGWWJ2OU1nTkJVZXBrRUNvUFhUa2V0M3k2N2dtNVNaNlFZMzFRMVljNm5qT0h1Q29mRmM1UmRmbWNRb2RWN18tNkJzY0JPcEdVSi1iSnVVRTIzSmV4OHNBSGlDd2xvUGxvWjh0RHRJTVVpLUlKcTdLbG9aMmRiSkVYZGlkdw?oc=5",
+          "published_at": "2026-12-27T17:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Max Verstappen discloses clear plan to partner with Kimi Antonelli - RacingNews365",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T15:35:00+00:00",
+      "summary": "Max Verstappen discloses clear plan to partner with Kimi Antonelli RacingNews365",
+      "claims": [
+        "Max Verstappen discloses clear plan to partner with Kimi Antonelli RacingNews365"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1o0bmc4NEs1eDFsOHRRWEVJaHdMQTRnZ0c1SFRndXhYMnBaM3psT2JKbmVoMDNWaWtaM2h6Wm9xU0ExQm5TYlBPQWtwTjBSTDluU2Y4Rll3RU5pMWtQaE9sU2hGTFFZd1lMOHFUSFRtamtYTm80V2VhMjlJeFBTSFZwSVVBTVh3bGdKTWM5R28tanAwWG5N?oc=5",
+          "published_at": "2026-12-27T15:35:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Russell urged to ‘do a Nico Rosberg’ to turn the tables on Antonelli - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T15:29:57+00:00",
+      "summary": "Russell urged to ‘do a Nico Rosberg’ to turn the tables on Antonelli GPblog",
+      "claims": [
+        "Russell urged to ‘do a Nico Rosberg’ to turn the tables on Antonelli GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORW1GajlwTG1wdlMwekdWMDlBdVNub1FBYl9aY2IwVEY3a21vU2Fxa0dyZ2dYZndET01hYVVMc1dLTy1EUmZYXzBqOG9fU3hkMFZ1UFVuSnF4cmtMYTdtSy1GVUhJbGVGOTYtVGxRUW94UEZQakFsYmh2WGRsSWxJZy1lWkxOYnF3eTNkNUF5bVd3X0s3OTJFdkxZN2pvQQ?oc=5",
+          "published_at": "2026-12-27T15:29:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Antonelli assesses ‘weird’ first day on track in Monza as he predicts ‘tight fight’ for pole position - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T14:43:02+00:00",
+      "summary": "Antonelli assesses ‘weird’ first day on track in Monza as he predicts ‘tight fight’ for pole position Formula 1",
+      "claims": [
+        "Antonelli assesses ‘weird’ first day on track in Monza as he predicts ‘tight fight’ for pole position Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTk5ONEg0SUYya3dXS1NueVU2Z0dlc2hBVWtvMENWS2JNTi14UnJ3X203N05aT0FTLTg4TThqU2d5by1kLVpZSE5lNzRZbXRndUE4NWN0NWk0XzhLdHNmNXdMVVd2ZG9lYXh4YmJJZDlNdmxsQldQdzBBUzFIYUJVZ0cyeDU2RlljalE1MldfYlpsSm51SV95UjREbGQ3amhueVdUellpVHFkSjl2OVptT0UzcHQxU1JDanA0aldNcThyV3pWLVVCQTZQa2VYeXpCMmJpcGNsN2k1bUNxU1Yzb2hIU05CcjBIWWFFc2VnT211VGpmMUZuQVV3?oc=5",
+          "published_at": "2026-12-27T14:43:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Wolff praises Bonnington’s role in Antonelli’s success - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T14:23:13+00:00",
+      "summary": "Wolff praises Bonnington’s role in Antonelli’s success Formula 1",
+      "claims": [
+        "Wolff praises Bonnington’s role in Antonelli’s success Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeF9zUWRPOTZIWks2LUt2bXFjZURWQlp0V01QTXJYNG52WkRHSmNlWldsUUpNQ2M3WHZNVjIwdzZQaldHTjJrTUR6RllGUENFTmd2T2VvNkMzd1J0c2pYNENVZHJxUjQzWFM1RFpoWVRyUlNMWDNZY2NqWEZBR1RFSzVoSzdFZWoxdGdZRW1WTE9JT2hDbUpNdlZTMlBrOEVUZlVoTl9GcHhvS0FOUVhNZ0ZkdEd3eHQ5N2lodXBYbzQ0TmxVcXRpR2psSWluMWpHMFpMMDllYjh6bTg0LTNqUlBUWXNDdw?oc=5",
+          "published_at": "2026-12-27T14:23:13+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "‘Smashed the Door… Pinned Me Down’: Ex-McLaren Mechanic’s Prank on Kimi Raikkonen Got Brutal Payback - F1 Chronicle",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "summary": "‘Smashed the Door… Pinned Me Down’: Ex-McLaren Mechanic’s Prank on Kimi Raikkonen Got Brutal Payback F1 Chronicle",
+      "claims": [
+        "‘Smashed the Door… Pinned Me Down’: Ex-McLaren Mechanic’s Prank on Kimi Raikkonen Got Brutal Payback F1 Chronicle"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NUXZobHZTYTRIcU9SVUJmb3RTVXdOUmNCaWJ5YWRrVlFTTzU0cmxoMTNIWnFSdW5YajRrc3JyMHVyWVFEamVTQlpCcWV4X1IzSXRsZDZuRjRzNEhHQThnRndtODVEVWpIZGxqRXNFNWUyZzdBdUxQcllfZU5uZw?oc=5",
+          "published_at": "2026-12-27T14:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi antonelli on F1 pressure and why he refuses to be the next Verstappen - Paddock News 24",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T13:36:02+00:00",
+      "summary": "Kimi antonelli on F1 pressure and why he refuses to be the next Verstappen Paddock News 24",
+      "claims": [
+        "Kimi antonelli on F1 pressure and why he refuses to be the next Verstappen Paddock News 24"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HLVFJNVoybmJhdkg1YkpKZjRPalZYNXlOcjNkQ0Fpci1OVzkxWXpVcGFzN3lXTHJ4cG1nTDBnWm5VcVJELWp2VW9hbzZIZG93ZkpxTg?oc=5",
+          "published_at": "2026-12-27T13:36:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The local models Qwen 3.5 9B and Gemma 4 12B topped the ranking for 8GB and 12GB video cards. - GameGPU",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T13:25:56+00:00",
+      "summary": "The local models Qwen 3.5 9B and Gemma 4 12B topped the ranking for 8GB and 12GB video cards. GameGPU",
+      "claims": [
+        "The local models Qwen 3.5 9B and Gemma 4 12B topped the ranking for 8GB and 12GB video cards. GameGPU"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0dZdzZTd3RSeEJQMTFyU3A1YVNqWG42SzlZT0NJU2xZYm1NZVdkOFAwZDBlY2E4eTJ2V3d4RmFpaFUwQ2t2LWRqc2s4cG1vTnR3S05HUldYeEQ0TW1ub1d5TTVTT1FIemdvOERaZElkN1d6TkN3aTRsY0FkUlBfMFgtc1RUWF9ra0NvMDVFX29NX0JPUl9hWG5SRnpUNG5XUFVHZ1RfcWxtSkltN2NiZm9CNGJuSHQwbktPNGo2UXpmMG9VNkE?oc=5",
+          "published_at": "2026-12-27T13:25:56+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Picchioni, seven years old and first year in kart racing - Foro3D",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T13:16:10+00:00",
+      "summary": "Kimi Picchioni, seven years old and first year in kart racing Foro3D",
+      "claims": [
+        "Kimi Picchioni, seven years old and first year in kart racing Foro3D"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWI1V2tZT2E3a0JWcDYtZmZJV25qcHVsTy1vcEFzZFk4YmJacnZha3NtWjJTYWNGenh5ckVfQVBpLXZUZEwtQ1N3dkItaV9NWGMyX3hKRkxBNk5uNmQ3QlhnOGtOZV9vcnhRNksxVGltQU45YzB1YnJzVFNHQ1M0VTd3QlJoZTdyYjMyQTVEU00tTURablkwaElqVWNfMkJuWWw5LTZ3?oc=5",
+          "published_at": "2026-12-27T13:16:10+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Mercedes took a risk on Antonelli and Wolff now faces a dual mission - Paddock News 24",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T12:30:05+00:00",
+      "summary": "Mercedes took a risk on Antonelli and Wolff now faces a dual mission Paddock News 24",
+      "claims": [
+        "Mercedes took a risk on Antonelli and Wolff now faces a dual mission Paddock News 24"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05MnhiTDR2VzlPTlVYWlUySGpJM28ybV84MC1Md2dRZVhTbERmWU9IbEh2TE9zcXlhR0RIT0J4VnNiSV91YmtwOV9QMnBWMXZLYWFtOQ?oc=5",
+          "published_at": "2026-12-27T12:30:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1's 2026 rich list revealed as Lewis Hamilton loses top spot by £780,000 and champ Kimi Antonelli only sixth - The Sun",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T12:10:00+00:00",
+      "summary": "F1's 2026 rich list revealed as Lewis Hamilton loses top spot by £780,000 and champ Kimi Antonelli only sixth The Sun",
+      "claims": [
+        "F1's 2026 rich list revealed as Lewis Hamilton loses top spot by £780,000 and champ Kimi Antonelli only sixth The Sun"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWpCR29ONXZ3b1JmSnp5SlpsbkZ4eE53MERGcTA5OWlfamNCZUxSWEpDOXVLa1Y3UDY4STVsaUhaV1JUbC1ocGJhS3FqNkVfejZOcDJBNGRLX041WDBPRFVqYVZtTmRfYmpiY1N2Qks3MlZweV8xdDZxa3dYSXV6YmpxRklhdFRjYnlSRktTTUZwSnUyRy01bEF5M1VoV3M?oc=5",
+          "published_at": "2026-12-27T12:10:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T12:02:10+00:00",
+      "summary": "Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' GPblog",
+      "claims": [
+        "Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmFWcTJrck43akt2RTNwWWowX3BNczlfT1BTTHZpSFdpdk1BRl8zMUQ4cjVRbkJnYnFSNDZtUjROdGZ4cko0X0ppeWoxZE9icmI1aHJwX3E2cC1QdERLeVJXeVRuSWhUZnRhSnN6cEFJdlBaVkk1LWNXZ2szM29YWjFYNWdZNUV1UTZFX29KNFFfWFEycUl2U0FLdm1Gd3dzSGFQTFVJTUZXbERJSkh4Y0R3?oc=5",
+          "published_at": "2026-12-27T12:02:10+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 Antonelli’s special jacket details his world championship season - F1ingenerale",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T11:51:04+00:00",
+      "summary": "F1 Antonelli’s special jacket details his world championship season F1ingenerale",
+      "claims": [
+        "F1 Antonelli’s special jacket details his world championship season F1ingenerale"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJ6SHB6QWFvN25MaUE0cnhweHFabFFZX2phOWdrdHBhcm9tdVIwZlJ6QmlVZG5veFdTMDFlajkzalJHbGJpZGZ4TVdPOVFIYklOdjVud2V5MlNHTzNxTlRMZkI3Um9XZjhFaTNWYkNORlB3cFk0cDg0eGhMc3dkVWpmUm9FZUdPMG1JUzlzRDZFUHJ1akZ3?oc=5",
+          "published_at": "2026-12-27T11:51:04+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Antonelli rejects world champion privilege that Lewis Hamilton also refused - Lente Desportiva",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T10:30:00+00:00",
+      "summary": "Kimi Antonelli rejects world champion privilege that Lewis Hamilton also refused Lente Desportiva",
+      "claims": [
+        "Kimi Antonelli rejects world champion privilege that Lewis Hamilton also refused Lente Desportiva"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2ZzXzlaM1AxdnpvS0NUVHhsOWtOblFvRTBnVFh5Y0lrNTQwckh3bUlvX3hFZ1Q4c1I3MUpEWkdWcnBfTVNjdTRWbHVLczRiQ2UzMjhWTUI0WEJDREFRT0liT1VwbWJfeEp6OGU4bXdyRzRuNDZoSWdudVhtLWxDRURFS09HczlOckhRNF9aUEdqMkI5X2hzaGxoYlZsdkM0Nl83c243RnRHT21Ia2c?oc=5",
+          "published_at": "2026-12-27T10:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli expected to face huge €1.11 million bill to defend his F1 title - GPblog",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-27T10:02:10+00:00",
+      "summary": "Kimi Antonelli expected to face huge €1.11 million bill to defend his F1 title GPblog",
+      "claims": [
+        "Kimi Antonelli expected to face huge €1.11 million bill to defend his F1 title GPblog"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWdoU3YxdGFOMXVpOVJXWENIWXBBNEJlNlI5NGk2M3JSS3ZWWTM4N1phU2RWbS1UUVU2OFppanlFQUFPSDJmeFhRejQ3bVVTSWZpX2VscGVVeFhHTVpEeHJMS3g2WU5hTDVNSy1jeXBSLWZ6S2pCTTVwbEQweVBQMWtVd0F3MDdvMTE1bmJHbzREMjdhc2paR2FvaWIwaVZLQk1Vd01vSjZmTms2WHc0WjB5Z00?oc=5",
+          "published_at": "2026-12-27T10:02:10+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
