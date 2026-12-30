@@ -1,0 +1,970 @@
+{
+  "report_date": "2026-12-30",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-30T00:51:53.182602+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 71
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 124,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "published_at": "2026-12-28T16:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google Confirms Theft Of Code From Two Gemini AI Models - BusinessToday Malaysia",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T00:43:10+00:00",
+      "summary": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed ANI News",
+      "claims": [
+        "Google Confirms Theft Of Code From Two Gemini AI Models BusinessToday Malaysia",
+        "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed ANI News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2k2UGlLems4VTRCbGlJTi01M0pCZjQ3bHRTamNtTG1TajAxRW5meFJ1QVg5aTdRREZRWnpWUV8tWmZVbzdBd0pncXUtQ3pGUlp2NWZweEdrN0Mzd19wS0VFeXhyaUpxWW0wYjlCeXBJX3hGdTJ5S2gxVGxKYW5YVjloSExYZVpKVFBPYTMybUpwNmdLc2FzYy16R0t2WW91WkE?oc=5",
+          "published_at": "2026-12-30T00:43:10+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaWEyemRZTVVJRy1vNUlTRVIwOFQyNmdneGRJZDcyMkphVG1sSllvODcyM2FzcmpfRy1RZy1yX0l0cmxLd1RWNGtJY1p1b0l3Z1I4OEEydGlBeFdwSjN5ZEV4WFFPck1xMXJqVS1ESVYtUmFFRkNJcF9hT2tPa09peDJ1U3FTR2wwRDNDdUF4dnAtTnlDYXNCbDg3aVdiNHZtWml5eGxaTUpIYXVaQmp2VkVHX2JrcUctUDZqb0hxSnA1RUowMVZjeEdrNVlHRWVrNkhSWDNaXzc3MEVUbXJSLVRn?oc=5",
+          "published_at": "2026-12-29T15:07:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack - TechRadar",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-30T00:35:56+00:00",
+      "summary": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack TechRadar",
+      "claims": [
+        "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack TechRadar"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
+          "published_at": "2026-12-30T00:35:56+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive - 36Kr",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-30T00:33:54+00:00",
+      "summary": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive 36Kr",
+      "claims": [
+        "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive 36Kr"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0?oc=5",
+          "published_at": "2026-12-30T00:33:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "The Career of Kimi Antonelli on Sky Sports +: full details and when it's on - TVGuide.co.uk",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-30T00:06:53+00:00",
+      "summary": "Kimi Antonelli's Championship Season on Sky Sports +: full details and when it's on TVGuide.co.uk",
+      "claims": [
+        "The Career of Kimi Antonelli on Sky Sports +: full details and when it's on TVGuide.co.uk",
+        "Kimi Antonelli's Championship Season on Sky Sports +: full details and when it's on TVGuide.co.uk"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYm92anZHaUFvWjZJQS1KMEEyWVktU1hxTEUtQXU0bkszUUhySGZiUUVCN1d5S18wemtfSEhtTEpfQU5oeVVrZk1XOHNGMzBsWXpaWWhrQUFIWV9IUkNIajBmdzl2cFJoWWdlaHhqR3NZbHdRVHFCVDNYdURpQ1NQQzNxX2hQdE9mNEJjVkJmeDBUbG5Hb1I1ZUNnYzZ6RWU2Zmc?oc=5",
+          "published_at": "2026-12-30T00:06:53+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdldhV1VrMk9XUUp3THFCeW9yMFBCd2RFNnJ6YWlNbHE0NTZfWXY3c3BpTUhyWF84OVVKYTEtNXd4cjZhLUtXd1N6MWw4Q1dDbXlSLUJmZ0JqRHBhMmN4SVRkZFZuTjdWRkhobXhZMmkzWTNNbFBDRVBXb0NvcW1JYUtNQTFKNGk1d2xwUXJPYWI0Qll2ZW90S1RIOS1SdklENXdCSXJ6dkgzXzQ?oc=5",
+          "published_at": "2026-12-30T00:06:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T22:53:09+00:00",
+      "summary": "Google system breached by hacker who stole Gemini AI code Moneycontrol.com",
+      "claims": [
+        "Google System Breached by Hacker Who Stole Gemini AI Model Code Bloomberg",
+        "Google system breached by hacker who stole Gemini AI code Moneycontrol.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+          "published_at": "2026-12-29T22:53:09+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPcDNET2EyNWlyUDhvOUJKWFlEQUh5ejVDMHNrOG4xenRDdmlOeUZJVXFBUllmSzRYdXZiSl91LXoxaXRycFhVY2JDS0JKamV5cXVKck5WclZrS0hvZXE0ZlFrS3JHQjZySl8yWjU5dkI0VGdxMDFhMkx2Qjlhc0t2dXIxbHA1X04zZjctVkQ5Wk9ITmx3QW1DR3NiLXBvR3R5SkxTRmZwX2RRWWtUWmR6V0RKaUkxUkxNVlhrRUh1bVdzSUZ1cjZaZVg3N3NnczRiRU1ma3h1U3l3Vzl3MEhwZkhlUWVvMGlVT2NWWGZwMy1XbWZVOVFSS2dHZTk2U1RWWnlrLUJzY0NWSlVWWnlpbmp0U3l2VmPSAZwCQVVfeXFMUFBSdlNxdVY5VEQ5aTBHSDU1ZGRfLVRKVTVPMTk3Z3JDQ3dEUDhpMFh3NkRsNGQ4TjlGYm94T2ZXMmhXSGljSVRuaTNRdmFCSUVISUJCanpUdld1dlBmNjZ1RXBma3dub1JSUlFrcmFGOVhnTU5IamlqZ2lxYWxvdk9SUFhMWWxDNzRCWDFNV3FpWUdiay12R0VydWo1VEw2dVQxZEExNGktZ0tSQ0t0WUl2OGxEWnhkZEVXOTlrZm9lZVlNN0dpSXFIai1scjFIdVgwM3JsZzM4UXFrR3FFNWVsalFKYTF6M1FQcV9OOFRIOHhBdzI0RnREVTVsSGpzOUlZV0hZS3V4V0MzYWotU0VPb2FoN1g0R0FFSms?oc=5",
+          "published_at": "2026-12-29T15:12:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T22:13:28+00:00",
+      "summary": "Google says attacker stole code of two Gemini AI models in data breach The Express Tribune",
+      "claims": [
+        "Google says hacker stole code of two Gemini AI models in data breach Reuters",
+        "Google says hacker stole code from two Gemini AI models The Journal Record",
+        "Google says attacker stole code of two Gemini AI models in data breach The Express Tribune"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+          "published_at": "2026-12-29T22:13:28+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5",
+          "published_at": "2026-12-29T18:44:04+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQndSeU85aGVsajhVb1lQRnh2RFcwcDZ1b2lCTlgwX0c0OXQ0ZlN3ZkNzdFhnSDVyeGp0a2RBMV9KdDQ4dVBTYV9MdnE1V0pFanFyTGVwcEFmbUpMRGtQVHlHdUROaldVWG11V1BOMVZjcXd6YjRJX3FrenJGTGwzcXJsYzJTVEtvTXg4bmNBRjlLci1ZbTljb09xLUF1NU82TVUzWVFyYzhkN00?oc=5",
+          "published_at": "2026-12-29T15:38:18+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Hackers Steal Code for Google’s Next-Generation Gemini 4 AI Model - 매일경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T21:58:14+00:00",
+      "summary": "Hackers Steal Code for Google’s Next-Generation Gemini 4 AI Model 매일경제",
+      "claims": [
+        "Hackers Steal Code for Google’s Next-Generation Gemini 4 AI Model 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JcWRTbzdqZG5xNkc1MmIxeThYdmlRYnVrYU9SaWlhY1RuZDI2U0FOUTN6TkNwb1lvbWo0bEozeXVLWTE4dzRuS1pmVQ?oc=5",
+          "published_at": "2026-12-29T21:58:14+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Cyberattacks Keep Disrupting The Largest Institutions. Now Google Says Gemini AI Model Code Was Targeted. - International Business Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T21:00:43+00:00",
+      "summary": "Cyberattacks Keep Disrupting The Largest Institutions. Now Google Says Gemini AI Model Code Was Targeted. International Business Times",
+      "claims": [
+        "Cyberattacks Keep Disrupting The Largest Institutions. Now Google Says Gemini AI Model Code Was Targeted. International Business Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWSkF0SGtaeVdlakxFU3VCa0l2MjN2VHpNWUNUM3RVd1BqLXBKTkYtV3NvOVlvcXFiSURxMWVHcE05d2FDSXFrOXgxaGlaQ19EY2lhbkZxYXZMMFMyNXR6bktYZDZSNURNMTViRnRPdFEyM1I0TmtsSmFCSUQ?oc=5",
+          "published_at": "2026-12-29T21:00:43+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Waiters wear cameras to train AI models, raising questions over privacy and consent - The Economic Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T00:30:00+00:00",
+      "summary": "Waiters wear cameras to train AI models, raising questions over privacy and consent The Economic Times",
+      "claims": [
+        "Waiters wear cameras to train AI models, raising questions over privacy and consent The Economic Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1dfMVRuZ1JNY1BPZDR6NG04UmcwelNWTWF0dER0WUh1UmlRNUoxQXFtR1VQNU9NdnFUWkRPMUZWajNDdnpRd2RXanJTME5yZ3dYcHJXNmZoQi1udWlqX2VxNndRQWxkVG0xY3JXVGE1blBLUVJfZVI4SXo3SG9oMVluUkZET19YUnZCaGtjRXlxQm1ZMXc5M3BjQ0FMX2NhNldtSjMyaERZaWlXS3NfRG1sUE1YSkR6X0VlamVmZEFzdEZNSENPdTB6TGk5ZHdWcnNGaVkzUTZRY09ZV04zUWEwU1U0aXM2a2hYenZUTmJJWlQxaUhNZ9IB_gFBVV95cUxNczhCRTJybWp5aUV1WE13WXFRY0VRT3BwYTZiN0R0Y2szUjJLMWZjdThHWGFXb1htV3pSVXZtX0JtYWdwQVdISGtaSjF4TWh5TTQ4UEJUVmtPZmFIcTREeExrY21LOTBQalF1MWh3Z2UyRGZBYXczRG5tU0paTEliYWxxdklfUWRycnphbFN3SU1XWlQ3Y2tjeU8wZm8zM215bGpxNjFaN25DRDd5dnZBeXkxcEEzd2dtbnRyZVFOeF9DeWlLZndFRVlHQ2NjLVQ5cW1SUkJYdmc5U0FHZDFwM2hqN05DRGRpWTdvNGplYzRTSFhHU0VjcFVEaHpQQQ?oc=5",
+          "published_at": "2026-12-30T00:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google Says Hackers Stole Code for Cutting-Edge AI Models - 조선일보",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T00:18:39+00:00",
+      "summary": "Google Says Hackers Stole Code for Cutting-Edge AI Models 조선일보",
+      "claims": [
+        "Google Says Hackers Stole Code for Cutting-Edge AI Models 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0EtSWdiTjdaNk9nazBqb01IOVFqX0VqYVFJRlpVU29HSkZOcmxsTmZzVkEwZlVTcEU0eUpNRmdWQ3dKWUdEM3Y0cVpfYVZBVENJckJrODd3ZS16dVBhN25iQXVtSkc3VjdsTVR3eXViRmRLNkwwa2R3WVI0OEZpUndQbTNWZEJY?oc=5",
+          "published_at": "2026-12-30T00:18:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google Also Hit by Hack ... Next-Generation AI Model Code Leaked [Global AI Briefing] - 파이낸셜뉴스",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T23:03:34+00:00",
+      "summary": "Google Also Hit by Hack ... Next-Generation AI Model Code Leaked [Global AI Briefing] 파이낸셜뉴스",
+      "claims": [
+        "Google Also Hit by Hack ... Next-Generation AI Model Code Leaked [Global AI Briefing] 파이낸셜뉴스"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iYk9pb1FZZHA1alJFX0ZEbG1aTEZmRTYyeGFmVEVLZFJjdXBKcml1b1NkaWJSWG1wUzgxNjd5WDZYbUNKZHp4b2hxdzZrc0Q3X21kR3lVTnI?oc=5",
+          "published_at": "2026-12-29T23:03:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Middle powers face licensing uncertainty over China’s next-generation open AI models - East Asia Forum",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "summary": "Middle powers face licensing uncertainty over China’s next-generation open AI models East Asia Forum",
+      "claims": [
+        "Middle powers face licensing uncertainty over China’s next-generation open AI models East Asia Forum"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE9kS3JwOTIzUUZvMnRrT0VOMGxNdjJ4X3dLeGtxN25RaV9feFlrdGFKS2dGcVlxWkkwQ1VyY3hPMjhTUE5MV2ZGeUVGZnp3elZjVkpqc2haSjJCR3FVcDFwMXVlQUFrc2g2TnJWNHRwMGxkaWdndnZPV0Q5TUREYWdpaTMyZmEwT3JzNXBFbjZlN0xrVVlDVFN2X0dPRXFmNF9UWVdyOTRXSnhDZHNFcTRVRnk0cFVaZUdkLTBR?oc=5",
+          "published_at": "2026-12-29T23:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "US stocks fall for second day as AI security fears and yields rise - Chosunbiz",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T22:15:00+00:00",
+      "summary": "US stocks fall for second day as AI security fears and yields rise Chosunbiz",
+      "claims": [
+        "US stocks fall for second day as AI security fears and yields rise Chosunbiz"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVVNeXo3S0t4MkN6NDVYNGl1c1VjemJaaEx3TEhUU3FWbTdWc3F2M1JWMVo3Ymx6bnRDZXQtWGpBX0ZyQ2djSFdoQzRyOVNyeF9rOHBUX1lwZmVyZXQxUHEwWDJ0ZzN2cG1zUl9RSGRSUS1ycWlDMXBOSGdFa0dUUVk3c2JQeE0z0gGcAUFVX3lxTE1JdHJWVjRGYVNxX0N0RjV3N2NtZFdreUw0dVctQmpJYnFtY1k2ZzU3aFVCdFlLWjh6THJwWmFVQWQ0eTdLSV9LamVsenN5ZlpwWTZVWl8xYWstd0V0VjduNXAwYWVGbjFUaTJNcnhydjVfNFZfQlFoNVZuaU1VUndZdE1SOUhqQUxXcFp1UWY3aHFqWTlHOUg4RUR0Yg?oc=5",
+          "published_at": "2026-12-29T22:15:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "F1 Today: Verstappen beats champion Antonelli in team bosses’ vote as Ferrari finishes Hamilton’s new car without a team boss - Grande Prêmio",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-29T22:00:00+00:00",
+      "summary": "F1 Today: Verstappen beats champion Antonelli in team bosses’ vote as Ferrari finishes Hamilton’s new car without a team boss Grande Prêmio",
+      "claims": [
+        "F1 Today: Verstappen beats champion Antonelli in team bosses’ vote as Ferrari finishes Hamilton’s new car without a team boss Grande Prêmio",
+        "Max Verstappen beats F1 champion Antonelli in team bosses’ vote as Hamilton returns to top four Grande Prêmio"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVkxX3REN09CLWpEa2ljaHE5QlNtLU8zc1BWYlF1c2F3dWVnby16RUNIaHdvdHFyazIzcnBxLWpnb3JUTWowNW1FdzFnWW5GbVZ4QjNPVUoxdGJUTmNKM2p5X3hrNE5jc2Jjd1NrbDBLN2s2NzFUZXFwQTAyUXgyc0c5MVhGQUE5RGxnd201WDBxSjVuX09HOTFjRDl5OU13UkhVdWNDYmpqdG1lTFZZZTgwb2Z6cEc5M19KaTZCU0dCUy1oQWNXTHRXVGdzQ194c3N6cUI4bDdIS1BzRjZHekNqQk15M1oyT0E?oc=5",
+          "published_at": "2026-12-29T22:00:00+00:00"
+        },
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc082WkpaTDJhUTVFRkdFOGg3TUx5YUl1bXhnV241Uk55cEZGSllMdzRrWEVtOGIwMTJsYS1NNlNKM2N1QTh5VzlRSjZ2VG5OVV9zTnhFdGVZS2tqMnR6Y1g5QU81dk82c3cyZUQtV2s3YlpLdlRUalB1dHBETFUyZENFa2JJUjdEbkt5T1JFYmlrX01GSWhGMEFsVGFEdENfcThjdUpRdFdNd3lvVEJ2TTFFQ185ZjFEbVROaUNpTGR4RTdu?oc=5",
+          "published_at": "2026-12-29T14:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google Confirms AI Code Theft After Employee Credentials Compromised - BW People",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T21:32:15+00:00",
+      "summary": "Google Confirms AI Code Theft After Employee Credentials Compromised BW People",
+      "claims": [
+        "Google Confirms AI Code Theft After Employee Credentials Compromised BW People"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnRjalZSVlNjVHI2MzRVR1RCY1o2RG4xOGdUVzVPemotaV9GLTd2eU03QVlGcFFTcV9sYlJWQ1ZlYlEwbUJRdjN2YU50dlg0RHNxeU9UczZlX2UtZTA4N3Y2UjFQVlNtTzdoeTZJanNEanBjOHJNSHhLX2RwcDI4YVZFdUxTVV9WMDNIT1B4c1AwSDNxdFVUTXJraF96Tm01SXlYMW1kTVNRc1E?oc=5",
+          "published_at": "2026-12-29T21:32:15+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas - Gizmodo",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T21:30:28+00:00",
+      "summary": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas Gizmodo",
+      "claims": [
+        "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas Gizmodo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazQzcTZ4N2ktTUxURGFzZEhNakdIRVZFM2VPbE16X3UzRWV1T2FuQkhFRmtxUGNmYjZGUWs1dFYxOTFNR2QxbHVZODQ5NGVwd2w0OVh2TzRwc1VlM0o2WDNYMThBSzhNaVBHcWVRWU5DZnE0V1Y5OUhaYkF3MXR6SGRqdzJTc2k0QkktUUs2U0tpMFowME1RT2loc1Y?oc=5",
+          "published_at": "2026-12-29T21:30:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Neither Rolls-Royce nor Toyota: Why the future of artificial intelligence may be open source - Pressenza - International Press Agency",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T21:24:49+00:00",
+      "summary": "Neither Rolls-Royce nor Toyota: Why the future of artificial intelligence may be open source Pressenza - International Press Agency",
+      "claims": [
+        "Neither Rolls-Royce nor Toyota: Why the future of artificial intelligence may be open source Pressenza - International Press Agency"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGMwMktsV3RQaVlXa2xNb2lpVUJoaTdPQlNLX0Jya2ZSc0Mwc0JsUERBUkIyMVltWDhSOXZaR1YwenBsOHMwbjZUcFZGOHRNZVFzcTBUaFd4Yl9Cd0xHcGtTUVVnaWFhNTcyWHRWVWJRWlhRVzhOSmlSczJwRDMxcEpMbXZSSktJSHhuMXlCUlpRUTBmZC1GMkRWdVhfNVJEQjJsRWJ1aVZ4NFRmcjJvYldwTjRlcF9iRlhKbm92Y3FfUU5M?oc=5",
+          "published_at": "2026-12-29T21:24:49+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Frederik Vesti admits Kimi Antonelli’s Mercedes W17 ‘changed’ in an unexpected way - F1 Oversteer",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-29T21:00:00+00:00",
+      "summary": "Frederik Vesti admits Kimi Antonelli’s Mercedes W17 ‘changed’ in an unexpected way F1 Oversteer",
+      "claims": [
+        "Frederik Vesti admits Kimi Antonelli’s Mercedes W17 ‘changed’ in an unexpected way F1 Oversteer"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmVvUDZjUWhKbWpYa083dEoxcUtlWFZCQ3Jtd1RZX0xnSEN3d043dnRXRnk2Z21nWnZwQjR5M0EwazZTWEktSEgyLVdYTFNSWU52eTNnWl9lZXAwaS16NGJTREl1YXBlNHVsQVdSUnRNVHVQa3daVmduTzZjbURhM09pTVNtSzM0c2pFZjV1Q1NqNjZOR3VfREZJb0xSU3paNXRiUUpQTGhtcTREa1dadU52Zw?oc=5",
+          "published_at": "2026-12-29T21:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Google Reports Theft Of AI Model Code - Finimize",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-29T20:32:25+00:00",
+      "summary": "Google Reports Theft Of AI Model Code Finimize",
+      "claims": [
+        "Google Reports Theft Of AI Model Code Finimize"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNVRGTXNhaEh1LUlyRG01cDRBdy0wcTNuRWlRNldzdDJFeDRvOExEZ1U2a0xFMkZOY2tqYjlvd05XeVZpZU9KdkpmMVhWMTlaNFNnenlSam9YYVVycXRWYXN1d2VSMnJnNWpFUVZBQ0xyY0hO?oc=5",
+          "published_at": "2026-12-29T20:32:25+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-29T19:59:16+00:00",
+      "summary": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly",
+      "claims": [
+        "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
+          "published_at": "2026-12-29T19:59:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi K3.2 Flash API pricing: rates and cache costs - NeoTeo",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-29T19:29:22+00:00",
+      "summary": "Kimi K3.2 Flash API pricing: rates and cache costs NeoTeo",
+      "claims": [
+        "Kimi K3.2 Flash API pricing: rates and cache costs NeoTeo"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xREphUmVBQW94NGE4UzluRTFrWS1adDhQYmFTbWNPbmFtdjlqYjlxdEZWbWxsYTh0MXphcXp0TVFxTi1yWldBNkVndmdpRXJSS04yOE5VVDFCZ1RwQ3pSZTFCMk1pdjRQN0xpLUYxMDdQUHhXTUZGSVc1VVByekE?oc=5",
+          "published_at": "2026-12-29T19:29:22+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
