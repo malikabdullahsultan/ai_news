@@ -1,0 +1,928 @@
+{
+  "report_date": "2026-12-31",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2026-12-31T00:32:05.715768+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 91
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "successful_source_count": 10,
+  "raw_item_count": 93,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "category": "Gemini",
+      "company": "Google DeepMind",
+      "region": "US",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "",
+      "claims": [],
+      "primary_sources": [
+        {
+          "name": "Google AI Blog",
+          "organization": "Google DeepMind",
+          "region": "US",
+          "kind": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00"
+        }
+      ],
+      "secondary_sources": [],
+      "creator_sources": [],
+      "topics": [
+        "Gemini",
+        "multimodal",
+        "research",
+        "science"
+      ],
+      "verification_notes": [],
+      "confidence": "high",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Musk’s ‘Grok’ Was Trained on Rival ‘Claude’ - 매일경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T23:41:39+00:00",
+      "summary": "Musk’s ‘Grok’ Was Trained on Rival ‘Claude’ 매일경제",
+      "claims": [
+        "Musk’s ‘Grok’ Was Trained on Rival ‘Claude’ 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SYm5wVmVtbk9qRUNqVVZXd3F4Y0dzMl9EeENySGJyNFFmNEktYnAtRmlWR0lGTzRPU1ZZTmpTRkZBWHA3aXRFZTV4WQ?oc=5",
+          "published_at": "2026-12-30T23:41:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "After Google, Anthropic Also Detects an AI Model Hacking Attempt; Code Theft Fails - 파이낸셜뉴스",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T22:46:05+00:00",
+      "summary": "After Google, Anthropic Also Detects an AI Model Hacking Attempt; Code Theft Fails 파이낸셜뉴스",
+      "claims": [
+        "After Google, Anthropic Also Detects an AI Model Hacking Attempt; Code Theft Fails 파이낸셜뉴스"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83SzlRS1NsN0hzbmt5akM5Z0N6ZnZ4akllMTBqVkRvNmtjZmNSLW1KUmVTbVBTTjhzSnVhVlBnMTNsbHFEelNaNUUzZVR5aXhLTFdNTkNqMm4?oc=5",
+          "published_at": "2026-12-30T22:46:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok - Anadolu Ajansı",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T22:20:28+00:00",
+      "summary": "Musk disputes report on SpaceX's covert use of Claude to train Grok Anadolu Ajansı",
+      "claims": [
+        "Musk disputes report on SpaceX's covert use of Claude to train Grok Anadolu Ajansı"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVZWW5ISlpVa0pPQzNJZm9haHNZdnRUTFkxckF2cmd2TFhqMlN2WVRNcUVtY2ZOVkhsYkRMTnU3b2ZRcVZwbUNic2ZvTjJSYWxJcDE2X3M4TkJ3WkkxRlhMSVh6QUx2dFZnR1FMQmJwSUVfa0xpYTh0aHF2YUVQOEFpUGdsajJLUjNBTWxLWGEyZmFqeTBQaHhVUFQwWWNHU05OTC10NVg?oc=5",
+          "published_at": "2026-12-30T22:20:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Anthropic Also Targeted by Hackers After Google; “System Intrusion Attempt Thwarted” - 매일경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "summary": "Anthropic Also Targeted by Hackers After Google; “System Intrusion Attempt Thwarted” 매일경제",
+      "claims": [
+        "Anthropic Also Targeted by Hackers After Google; “System Intrusion Attempt Thwarted” 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzaDVvSEZ2M2E3MDhEX3JleVBGMFNaajJTWDg4ak1xUTNmTzFLZ015YUNZZWFMT25pVzB5eWZGc0NOR2VjMjFKblRnMA?oc=5",
+          "published_at": "2026-12-30T22:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "SpaceX Caught Using Anthropic AI Without Authorization... Used to Train Grok for Over a Year - 아시아경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T21:58:08+00:00",
+      "summary": "SpaceX Caught Using Anthropic AI Without Authorization... Used to Train Grok for Over a Year 아시아경제",
+      "claims": [
+        "SpaceX Caught Using Anthropic AI Without Authorization... Used to Train Grok for Over a Year 아시아경제",
+        "SpaceX Caught Using Anthropic AI Model Without Permission to Train Grok 국민일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdlpRbnBDMExJT01jdkkxX2JtTEtCbWVfNDI3Mlc0U0xhbTNtY2plbkFGVjVoMFVvR0k0bnJqeVp5S2Z3dXd3OWZMUHd0R0o1eUR3d0czZV9JcXhORjJXZ0lJc3U?oc=5",
+          "published_at": "2026-12-30T21:58:08+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jaUptejhRS0tJcFZzLXpTdmlhWWdIbk9JdnZFaURucnlEQkVHZ1ZfbE5rN2NQWFJSeG9kTzBUTzZuZ0RLazVpUnhHRV9YTjFDN1JYTF9Salp4UjJR?oc=5",
+          "published_at": "2026-12-30T20:40:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "SpaceX Allegedly Trained Grok On Claude While Renting Computing Power To Anthropic - Forbes Middle East",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T18:46:52+00:00",
+      "summary": "SpaceX Allegedly Trained Grok On Claude While Renting Computing Power To Anthropic Forbes Middle East",
+      "claims": [
+        "SpaceX Allegedly Trained Grok On Claude While Renting Computing Power To Anthropic Forbes Middle East"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5",
+          "published_at": "2026-12-30T18:46:52+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T18:35:08+00:00",
+      "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times",
+      "claims": [
+        "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+          "published_at": "2026-12-30T18:35:08+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models - Proactive financial news",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T18:17:00+00:00",
+      "summary": "SpaceX shares fall over 3% after Anthropic blocks access to AI models Proactive financial news",
+      "claims": [
+        "SpaceX shares fall over 3% after Anthropic blocks access to AI models Proactive financial news"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEp4VjA4S0stRTdaYlNzQWJmVE1KaThBM3lUZGV1eDhJdzhSSm11bjdlaGZ2NGFkanp0ejRFWERlR0lvZXJIYkFiSVp0M1pCekRKc2dnd2M4QTZQVVFKNHlZakpxTlhEZmFaR2hBMm42UDAtMDh3bnhPdDNsbUdxQmRFaEFxQzBuN2lTbHd2Z1BXbUxPbS1NV1BHNThVVGpsMUxERlFCU05wNWRsQWtiV2ZQd0x4MDF0LUNmbmYwYzlHY1g4U2VsaHRtRXZsdkptVEkwRzdR?oc=5",
+          "published_at": "2026-12-30T18:17:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 - A News",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T21:26:05+00:00",
+      "summary": "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 A News",
+      "claims": [
+        "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 A News"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWF9Kb1BxWERkcE1oSF9jNW52S2ZFbm9uVC1wYThHYWpUNDJFc296eGVJVGpDQWZNdnlvR3ZmMU96SXdvM1cwQjFfQkxzZGM4VFR4ZDhGUUhYQXJXeUxkWkRPei16UWJ0NE9xMFZWc0VGWHdtMl9aRkNsYktqODRTT25GbmRENHcySE82VTZGaXJvdVlBd1pUYzNCd1pMam13RmZHZDRQbzFNRW9wbS1oYkxseG9rd19hSXRWU9IBwgFBVV95cUxQRldnY0tQNTRENU01R3ROckd1WkNjZkd6cmFKeDJJYXVUb3RFQTl3X1hDWko3V1BVd3pUTlhVczRBekx0U19rRzh0ZUo1bUVEWmNqLUR0WEtSS3hlenR0UzJ4NXZmUnJudzVaalB6ekxLZXc4MGN2NmpmanpsQjY2M1I5QW1WQkRrQk4yR0dhYjNBUTNneEw5VHNTclNqeVdvUTlCZW04N1dtVWctMVQybnBUMHQxb1ZhREJqN1FBOUljZw?oc=5",
+          "published_at": "2026-12-30T21:26:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Tokenaxxing: CurvetAI Is Redefining the Economics of Artificial Intelligence - Republic World",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T20:30:35+00:00",
+      "summary": "Tokenaxxing: CurvetAI Is Redefining the Economics of Artificial Intelligence Republic World",
+      "claims": [
+        "Tokenaxxing: CurvetAI Is Redefining the Economics of Artificial Intelligence Republic World"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTm4xXy15aFhzTTZBTlg1ZXFubVEtbW1fZUlhNVJ2MkFLUzMwNkdtZVVtYncwelpneFVYRE1XaTgwb3BMWFc1R1FKNS1VWXh2VXJQTV9HOFplWEhvekUwa1VXYjhIWVItN2dEZVpPNzN5dHozc1h3MXhkNy13MzdvaVhPekRQQUVuQ19uZENHZWpiTzJUYVQ0ZmJPcjZvNm5XQXhmSzZKSE9TenJ2bl8ydTNMLUphWmtaTVF2UHJsanRDR0wwSDZpRmQwaW9JcHVo?oc=5",
+          "published_at": "2026-12-30T20:30:35+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI safety — Why Experts Warn Against Mistreating Artificial Intelligence - The Korea Daily",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T19:09:12+00:00",
+      "summary": "AI safety — Why Experts Warn Against Mistreating Artificial Intelligence The Korea Daily",
+      "claims": [
+        "AI safety — Why Experts Warn Against Mistreating Artificial Intelligence The Korea Daily"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb1hCTE5zRHY4TmtxNGpwM29xaUJRQ2RxUjQ3OFkyVzFMQ3d6QTlvbng4NDMyZERvR2tlY2RFV0ZVSHhHbmo4SlpZMHNHczdEaVQ1TnkzTHpublBXNmJXdjFxbHExa0UzR3Z5Y3R6U0VrMlZPTDRQZURJMVlURF9ka01IeUxsNk9ENlh4U0FrUml5clg1LVg5SVg0VDFRZw?oc=5",
+          "published_at": "2026-12-30T19:09:12+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google AI Code Stolen in Christmas Hack, May Go to China or Russia - 조선일보",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T18:32:28+00:00",
+      "summary": "Google AI Code Stolen in Christmas Hack, May Go to China or Russia 조선일보",
+      "claims": [
+        "Google AI Code Stolen in Christmas Hack, May Go to China or Russia 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFhldzF0bWVVWHA5UGdRZmgwTkVaT0pUQU15U3NGM0lzcXRBaUR3TXRzZ2tDUjZGQm54Q2h4Tkh4NmNSN3hUcVdJRC1kWDFXVUdjUkdWNlBVQ1RRMjdKUTFlN3J0N0xtdWtCa3BaS0hEeEtKaUlzNnJyX0lCYi1sdWhpWW0tTGRp?oc=5",
+          "published_at": "2026-12-30T18:32:28+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - AOL.co.uk",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T18:07:22+00:00",
+      "summary": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever AOL.co.uk",
+      "claims": [
+        "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever AOL.co.uk",
+        "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever Nasdaq"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFtS3c1SXNSWUJPeElrSUJFRDMyQnhvdmVOQy1BRkgtOVJIdXJhc1ZPSGF4NE5PUk1EMEt5R0N1TTNwQzhMMGJBUldMNmVxTWlUMk5xZTlodVhRZk0xUVBReHBzNktRYXlrSEFrUnJQVld5d1VPRlUwcXhQRW5ZSjlYZVh6Nm9xWFE?oc=5",
+          "published_at": "2026-12-30T18:07:22+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5",
+          "published_at": "2026-12-30T18:07:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T17:16:54+00:00",
+      "summary": "Hacker steals Google's powerful AI code, feds search for attacker NPR",
+      "claims": [
+        "Hacker steals Google's powerful AI code, feds search for attacker NPR"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+          "published_at": "2026-12-30T17:16:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Alibaba Launches Qwen-Image-3.5 for Repeated AI Image Editing - UrduPoint",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T17:02:02+00:00",
+      "summary": "Alibaba Launches Qwen-Image-3.5 for Repeated AI Image Editing UrduPoint",
+      "claims": [
+        "Alibaba Launches Qwen-Image-3.5 for Repeated AI Image Editing UrduPoint"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5",
+          "published_at": "2026-12-30T17:02:02+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "SpaceX Engineers Used Anthropic Models To Train Grok - Finimize",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T16:58:47+00:00",
+      "summary": "SpaceX Engineers Used Anthropic Models To Train Grok Finimize",
+      "claims": [
+        "SpaceX Engineers Used Anthropic Models To Train Grok Finimize"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE9PbXhRSlRhWWdTLUlqM01TeGJnSHdDc3NpSk1KQk03RmY1TWNJcTVrU3EzMUgxdkFxYWNTT3RKdVZIMUVMUDE2OV9yYXpMOVRiVlhVV1l3dnQ0UFNXZ3RYYm52R2Nkamw3RE1tSGVrMmFDMHZoUWRaUXljcUhjc05Ba2xyMUdi?oc=5",
+          "published_at": "2026-12-30T16:58:47+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Elon Musk's SpaceX used rival Anthropic's AI model to improve Grok for over a year: Report - The Economic Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T16:29:00+00:00",
+      "summary": "Elon Musk's SpaceX used rival Anthropic's AI model to improve Grok for over a year: Report The Economic Times",
+      "claims": [
+        "Elon Musk's SpaceX used rival Anthropic's AI model to improve Grok for over a year: Report The Economic Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNV2xZOXkzeG1oV3BZMDBoOEVNS2Z3TGkteFFiSE9hb3FRV2gweXotRHBPQ29MOEtiYnhOYzZ6OU90OFJtLXhhQjRqNE1yeElELXdLTFE2a2NOVjJPaXllTTNDck9OZ1ZVeWhsUG5sOXpOZXYxX1M4c2JPT0RTNkxxVk9XUWNKdlB6bF80RE5jYVpBZENKdjNSc1p3QWR2NndtREdySFAtX0lnR0dseldqTjdwaldFVTBDVXFiOGtTYXRhbGVwR0NrVEw0eHlHVzA1NzN0enJtZUNTcVlTVlp5MmJDTmJpRnN0S0NnRlEyM1JyY245ZlhDWUpTRnZUVW_SAYQCQVVfeXFMTy14M3ZPbi1oS3hhNjlGRWlmQk1aTkF2ZXU4RHVRdjNhN1ZqUnB2YWNsbzZzTTZ4cW1pNERGWFJOTm5RWDVwRk9oaVo4LXBuQkplN1JxMmdST0NDZ0h2QkhscU9PUGRPdkZZSGQtc0ZITnZhUi1PWGhFZUlveTFQSFJST2xWbTR3dExIMFp1MUxhQVBYbkFGb0drdk9VTVN5VDc4S3huSXR4VWlkU2hRSFFidGlTYmYxYTFaY29DMnlVWm5SZnBpMnRNS1dha1FRajlVb3diUUVqNmU2WThSUk10VTNHaE1UUDN5eUpPU1MzS2dKWEFmQ2h6SnlEdERPTzZ1a2M?oc=5",
+          "published_at": "2026-12-30T16:29:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 - The Guardian",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T16:02:00+00:00",
+      "summary": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 The Guardian",
+      "claims": [
+        "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 The Guardian"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHclNXQ2d1anFyMHhHa21qbmlRQkxjOW52aEZ4TXp5eU9maGVnVEp4dHVvMENLM2ZxNUdyOFJucGRtQ1U4X0hhdVA4ZWRyRXg3Q0NOVmVrYTVJMUJISDhXZk44cHE1ZGxsYWxRUTR4S3A?oc=5",
+          "published_at": "2026-12-30T16:02:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Hackers access Google AI models - Taipei Times",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "summary": "Hackers access Google AI models Taipei Times",
+      "claims": [
+        "Hackers access Google AI models Taipei Times"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zMGppZTRpbFlmX0JsVWlpdUhKcHFhZGRxeU9PSFVZdWphalEydXg1akpSaVJQZDNxcWxnX0ZMYW9oNE1yYl9zN3RWUXZubVFHOTRRMm9xMFd2M1dVUC0yVzZ5VTRFSm9jS3NSZ1dXX0VLOUVvYUE?oc=5",
+          "published_at": "2026-12-30T16:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 - PR Newswire",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "summary": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 PR Newswire",
+      "claims": [
+        "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 PR Newswire"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmNjU3pSSjQ2LURKaUI0Rjdqb0NWalBNSE4zTHdETFVYWms5WnA0ajJWbjVienRYTEt5MlFzcEZkTGNiMU05b1NRT290NFZtdEE3T3l0VVhnTTJaSnB2UF9sWWxLeS02SnVoeTdGT2dUTTVFU3M1M3J3MEJFNF9zY2NaeFBCMTFVbk1hamtJLUlaRlFQblZtaDd4NDZVblU5WWtwUGFDRWNCTjVod0hjR0M4QU5kNnZBRUh0eFZ5TkpMZm1OYWNoem1tSnN5Tjg?oc=5",
+          "published_at": "2026-12-30T16:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Google AI Code Leak Raises Alarms Over Model Weights - 조선일보",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T15:57:06+00:00",
+      "summary": "Google AI Code Leak Raises Alarms Over Model Weights 조선일보",
+      "claims": [
+        "Google AI Code Leak Raises Alarms Over Model Weights 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzVJZlpSaFpfYmdFdGI2ZFl6OE9mZWJrTWpjanJDeEg3Qk1tSUlwRUNsNmhENlNZRUhCMFk5eFhJVnZaZWtMZnNSOVhlOVVXbFNjY19PS19QXzhVOUN0ZzJkcWV3ODAtamUxaGpKTVF2N1I1VEVPOVYyZEtXU1RFNEluMVFycFZI?oc=5",
+          "published_at": "2026-12-30T15:57:06+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "FBI Wants to Know Whole Stole Google’s AI Models - PYMNTS.com",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-30T15:49:39+00:00",
+      "summary": "FBI Wants to Know Whole Stole Google’s AI Models PYMNTS.com",
+      "claims": [
+        "FBI Wants to Know Whole Stole Google’s AI Models PYMNTS.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGZXNDZRUjV1MV9nU1g1bjFBallyY193MWdLRWZBbHZCdl9fejNxVGZFcmR1SjdmU1NtYTNXRGR4dFZaMm5NMmt5QTliWV8zVUhuR0dZcE1SOUxJU2xVbW5icDdqbWhlNmE4eEFsa0M1WFh3LTN0cS1URmNSR1pLcDNGVDBlSkNQNF90M01QMTE1Vnph?oc=5",
+          "published_at": "2026-12-30T15:49:39+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    }
+  ]
+}
