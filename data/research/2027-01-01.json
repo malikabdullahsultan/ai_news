@@ -1,0 +1,947 @@
+{
+  "report_date": "2027-01-01",
+  "timezone": "Asia/Hong_Kong",
+  "window_hours": 36,
+  "window_ends_at": "2027-01-01T00:49:39.083645+00:00",
+  "watchlist_checked": {
+    "global_topics": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Anthropic",
+      "Claude",
+      "Claude Code",
+      "Google DeepMind",
+      "Gemini",
+      "Google Research",
+      "Meta AI",
+      "Llama",
+      "Microsoft",
+      "Copilot",
+      "Azure AI",
+      "NVIDIA",
+      "AMD",
+      "xAI",
+      "Grok",
+      "Hugging Face",
+      "robotics",
+      "computer use",
+      "AI agents",
+      "MCP"
+    ],
+    "china_topics": [
+      "DeepSeek",
+      "Alibaba",
+      "Qwen",
+      "Tencent",
+      "Hunyuan",
+      "Baidu",
+      "ERNIE",
+      "ByteDance",
+      "Doubao",
+      "Seed",
+      "Moonshot AI",
+      "Kimi",
+      "Zhipu AI",
+      "GLM",
+      "MiniMax",
+      "01.AI",
+      "StepFun",
+      "Huawei",
+      "Pangu",
+      "Ascend",
+      "Xiaomi AI",
+      "SenseTime",
+      "iFlytek",
+      "Ant Group AI",
+      "JD AI",
+      "Meituan AI",
+      "Unitree",
+      "Chinese AI chip",
+      "中国人工智能",
+      "大模型",
+      "机器人"
+    ],
+    "china_check_performed": true
+  },
+  "source_status": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "error",
+      "error": "unclosed CDATA section: line 11417, column 61"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "DeepSeek GitHub Releases",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Machine Learning",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "arXiv Robotics",
+      "url": "https://export.arxiv.org/rss/cs.RO",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "name": "AI news discovery",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+AI+model+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 54
+    },
+    {
+      "name": "Chinese AI news discovery",
+      "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Kimi+OR+%E7%99%BE%E5%BA%A6%E6%96%87%E5%BF%83+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "items": 100
+    }
+  ],
+  "successful_source_count": 11,
+  "raw_item_count": 154,
+  "candidate_story_count": 24,
+  "stories": [
+    {
+      "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models? - The Indian Express",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2027-01-01T00:25:25+00:00",
+      "summary": "Google Gemini hack: What happens when AI companies lose control of their most powerful models? The Indian Express",
+      "claims": [
+        "Google Gemini hack: What happens when AI companies lose control of their most powerful models? The Indian Express"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWI2RGliR19vUFRpNVJwWE1NTEtUczZOZ1FLUDh1TTV5RFZUQ2JIeFdWZjFuajcxMVlFcE1BM291Vnd6c0NVWXZGeHR0Ni12RFdmZnN5S21uUlhva29pNVduV3FxanZHT1FoQmpJT2JJa1FhTENiX09HXzU4NlViX014LWJFTDdFM0dQUmd0cW5PT2lGaloyUTd6dVE0eGdwQW5qU0NvRWIzQ2RSNlVnVVVZWkVrd0NFeDJkcUxn0gHEAUFVX3lxTE13OFphTGV3WXF6WVpqWGtQXy03MnlPUUhaNzVKWU44Y0VhNnRRNmd1ZUlaMVFPS2tGN3piQWxWeDBRNmxTaGxfVzJseFVHQVo4VjhhNUZadkdFUG5tNDh4VXJzNk9kXzk5MVZHZW5CVUU5a3FKVEdONUkzOEVXWkpRZ0ZmY05mVUg2WTdHU2lyQlhOU0hfNUxncURsM2JURjZORE5ndFRkYXZMZ2tYazd4SDQ5R2dobktwcWN5azFfZ1gtelE?oc=5",
+          "published_at": "2027-01-01T00:25:25+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Grok 5 beta: SpaceX unveils its new AI model - KarloBag.eu",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2027-01-01T00:07:51+00:00",
+      "summary": "Grok 5 beta: SpaceX unveils its new AI model KarloBag.eu",
+      "claims": [
+        "Grok 5 beta: SpaceX unveils its new AI model KarloBag.eu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2ZVYWl2bldfSy1BMHNOTVhIVVhoYW5DZjJrb2lJRmJvR3J4bWdxenBtel9mWHZPVldhNjVkZnRZS3E5QWIyV1lMLXY3YnJqTllRS3p3a3dVXzRfMkpINEhkZjFlMjVRU203OTk3SkJSRW9Oc2JzS2h2QzRGclhGUmVZdjNKMWZCeXhXT0FzSGViU0E1dEdORkZ1OTVWaFN4aG0xR2JFWUlaTkxCSWQwUDBoRnI0bVVNbVJabTln?oc=5",
+          "published_at": "2027-01-01T00:07:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Former XAI Cofounder Igor Babuschkin's River AI Releases 2.66-Trillion-Parameter Open Model Built By 4 People In 60 Days, Says It Beats DeepSeek V4 Pro Base - OfficeChai",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T22:43:59+00:00",
+      "summary": "Former XAI Cofounder Igor Babuschkin's River AI Releases 2.66-Trillion-Parameter Open Model Built By 4 People In 60 Days, Says It Beats DeepSeek V4 Pro Base OfficeChai",
+      "claims": [
+        "Former XAI Cofounder Igor Babuschkin's River AI Releases 2.66-Trillion-Parameter Open Model Built By 4 People In 60 Days, Says It Beats DeepSeek V4 Pro Base OfficeChai"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTk5LNFpMTXVnSjlTb3c1THc4YTRqOEJiTURleGMzWE1fVzFwaEhhUXdaX0hpY0lxc0c5ejFXcFdSdFJhdzJ5eXhHRDg4azZ6X3IydWJ1TzhjSWRLc3ItN1dOVXhRZHJTZGZVZE9iS29pb2tUWjYyQVVOXzFuN2JpZ25XakE0SThKRzZGWHpCYTRUWE43c1U0eGIxcWY2Y2lfU1lIeE5PYVJwRGdKN2VzcEMzdENSS3c1YXJKYlB0blNKNWh0SFp0el9FbnpMek5iYW50bDNhd2NuZmVHb0s5OUlXcHo4VHpFQ3VraEFhYVg1YTBXRXk2VEJkdVFiZDV3enRpLWF5bnNXOXNxWmc?oc=5",
+          "published_at": "2026-12-31T22:43:59+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "[Into the AI World] AI Built to Thwart Cyberattacks Falls Into Hackers' Hands... Fallout from Gemini Hack - 아시아경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T22:30:00+00:00",
+      "summary": "[Into the AI World] AI Built to Thwart Cyberattacks Falls Into Hackers' Hands... Fallout from Gemini Hack 아시아경제",
+      "claims": [
+        "[Into the AI World] AI Built to Thwart Cyberattacks Falls Into Hackers' Hands... Fallout from Gemini Hack 아시아경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2dFpQUzk2dkpFWEdETUViMWJxYzFlMURWeG9zOENReEhicS0yUUZyX1dzTDFVNXktZ2VlREI2XzdjSzRuU3NqeUEwV0xxUEk1czdsa2ttMnpoWUstamE2SFhYSDI?oc=5",
+          "published_at": "2026-12-31T22:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 - Digg",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T22:00:05+00:00",
+      "summary": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 Digg",
+      "claims": [
+        "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 Digg"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+          "published_at": "2026-12-31T22:00:05+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "Kimi Antonelli singles out 'big point that needs to be improved' despite leading Drivers' Championship - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T21:44:34+00:00",
+      "summary": "Kimi Antonelli singles out 'big point that needs to be improved' despite leading Drivers' Championship Formula 1",
+      "claims": [
+        "Kimi Antonelli singles out 'big point that needs to be improved' despite leading Drivers' Championship Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZkFxdnBVbU1jSHpHMGdvNkNkWU5ETFRyOXQ3X3FhTlhTbVN6aXgtVE9SSWstSlhUSFdTYzdiQVViRHJ5dmRQRHVtVzR6YWRkTDlYajZnSnFUeHhvTFNXQURBM2xmT1dPd3hGVTNiY3V3Yklwc3h4MUtWLWxZNFNfeFEtYnJCZjJKT2VVc0xpU05QSV9NSU8xM19kWElCS2R3UFlzR1pQbC1wMUNCQjZRREQwbG5iOXJ0Mm0xWHhVaDJsRTJCc0dNTlVsd3BTdW5UdmVJdXMzUnYwckZRQkZRTTQ2Q1A5OVVmVkdR?oc=5",
+          "published_at": "2026-12-31T21:44:34+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "‘Not Everyone Considers Me Favorite': Kimi Antonelli Responds as Max Verstappen Voted Best Driver by Peers - Yahoo Sports",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T19:19:24+00:00",
+      "summary": "‘Not Everyone Considers Me Favorite': Kimi Antonelli Responds as Max Verstappen Voted Best Driver by Peers Yahoo Sports",
+      "claims": [
+        "‘Not Everyone Considers Me Favorite': Kimi Antonelli Responds as Max Verstappen Voted Best Driver by Peers Yahoo Sports"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGJMRlBTUVdRR1NUalJNLW94b2xHUWZmOXNBQjJqUFdnMGFLVXZPbVZaR2FGZVhzcVg0cGhPQ0tKeXBrdGZsOEtrUWdtaUxYUElVeU1ldFpDdGptM1BUTTdsRHJDemp2S2hMMEJ2VzBfUktfeVJOeXFsc0NvcVBOM2xmcXlvM05LekRXSHJPU0hRUQ?oc=5",
+          "published_at": "2026-12-31T19:19:24+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T18:01:16+00:00",
+      "summary": "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1",
+      "claims": [
+        "'P2 was the maximum we could have achieved' in Malaysia – Kimi Antonelli Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQWhVbE95enJvVnhwZ1dTZGFRcVoyYkpkY1A1RU5ieU9neXczMC1aeUU0amhBQlNwV1FQZkRGZzY4SElkQ3p4QTFYNkE1NExBM1RzOUxkQjJvRXhGNkEyX3FHbHdQT1ZGdXFkNnZWZkNYdW5qQjdMSzJ2LUJyTEV0YUhLcjRXMzVDVzMwQ1ZRWkNsYXJYb3MxV1Z4RVdqbG5fZHlNMUx3RVBUUllwSkpiYy1CTk5pZ2gzeHp0YTBiaDJJdk1wMWxaLWI4bk0?oc=5",
+          "published_at": "2026-12-31T18:01:16+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "What can hospitals teach artificial intelligence? - The Hindu",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2027-01-01T00:30:00+00:00",
+      "summary": "What can hospitals teach artificial intelligence? The Hindu",
+      "claims": [
+        "What can hospitals teach artificial intelligence? The Hindu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JKZzE2OUZhU3J4WmpkNnlwLUFRRkVpT0gzZFJRSngxc3AwU0sxOGNJNTZMUVBMckwxRTVTbXRrU2czdy00anZsc0lSaFFCa2FOc3pKVkFQTl95OTBYRHVyQms2OGtMVjFNWTJ5RHItX1B6cWlGZmtKSlpfeFVNUDhJMUluNVIxVkc1MnpfdkpSaEY2UXQzYmx1ZXNwY3BMc2FqYWdETHBRZ1RNd0HSAbQBQVVfeXFMUF85RDM1RnZ1Nm9DcVFIb3d0dnRMQVd0T2xzUG1iOWJaY0hTUDZid2hYOW13R0VZMWVfNHdvRWlwbTVLakY4X2xkTkxqNjRhT0FIOF9rWk96Wl9GRmVXbkowZURiZHYxdDA3UUM1bmZ1M29ud3VOTEU4d0dFdHcxb1NxZE1aRWp1Vy1BMkZQSUV1RHNuN2xmMl80RmR2VzdtU0RPbkNtaEM4Y3dtS09DY1lwRDBC?oc=5",
+          "published_at": "2027-01-01T00:30:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "BioMysteryBench Leaderboard and Methodology - Vals AI",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T22:39:57+00:00",
+      "summary": "BioMysteryBench Leaderboard and Methodology Vals AI",
+      "claims": [
+        "BioMysteryBench Leaderboard and Methodology Vals AI"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CT1RmdVVpSVBQZl9HbjVuVHhGOTFIdW1SREdhVkFYbjVrTFdPZHB3NWl5a044OWowMHlOcHdORXRTS1NUME0zem55WUZTMTJhX0poc1BMbmc4dw?oc=5",
+          "published_at": "2026-12-31T22:39:57+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Why Is AI Advancing So Fast? ... 3 Technologies That Changed the Industry Last Year [Tech Talk] - 아시아경제",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T22:05:00+00:00",
+      "summary": "Why Is AI Advancing So Fast? ... 3 Technologies That Changed the Industry Last Year [Tech Talk] 아시아경제",
+      "claims": [
+        "Why Is AI Advancing So Fast? ... 3 Technologies That Changed the Industry Last Year [Tech Talk] 아시아경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aUhnT1Qzd2Jkc0x2eUZGRzE3VXdQeWRLRFEyU2hrbDJwRm0wajZ6OWd1V25SdWtCbmZ0MkdmNTk3b1BBN1R0VTR3Qk5kN2lxOVVGZmhmS3pNVnBzSEYzT1lrb0I?oc=5",
+          "published_at": "2026-12-31T22:05:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Antonelli beats Russell to Monza win with stunning comeback - Formula 1",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T21:27:51+00:00",
+      "summary": "Antonelli beats Russell to Monza win with stunning comeback Formula 1",
+      "claims": [
+        "Antonelli beats Russell to Monza win with stunning comeback Formula 1"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOThkQXZmZnBNR2h4NEU3TS1WUm50RkpyMEt1elR4R2RMVXNzQmt3VHUzaFUzX21ISldkbFpfdFBMaDBUUVBPbEozWHJMRXNGbkU1WlJTNElXOGlMa1JpZGtJV0JSUUN5WjlOalNaZDE3aURnc0pFdVhhbzI1RUs0ZUpkREpTblpuUmVfUmtGZ2pwY1VZZ3RvbDZBMDVuR0pXbEJZeDRUblhzMVM2UEpZQ1A4UmxhZ2xJNDlMMGtrMThUZ3pTRXI5MFNGWmZGMUo4OWs3Q1BNeTlaYnRZTTNqUA?oc=5",
+          "published_at": "2026-12-31T21:27:51+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Antonelli wins AIPS athlete award by 22 votes - Grandprix.com",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T19:58:00+00:00",
+      "summary": "Antonelli wins AIPS athlete award by 22 votes Grandprix.com",
+      "claims": [
+        "Antonelli wins AIPS athlete award by 22 votes Grandprix.com"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGktYWFQbnJvVXR1c193VzN5LTgyeDQ3Z21CZExzTnZmRkRrXy0xa09rZWRCSFVDbTdwYjVuQmI2NmM4dXl0a2psTTYzalk4dWZZWlRCLUE2R3ZNMWd6bTJsWWhYdjdoRW1uRXNjSURINC0xdll6djB2cEpPUkR0THNuRHBqbnZK?oc=5",
+          "published_at": "2026-12-31T19:58:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Top-Tier AI Models Reserved for Governments and Corporations, While Users Turn to Open Source Local Alternatives - Inkorr",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T19:49:01+00:00",
+      "summary": "Top-Tier AI Models Reserved for Governments and Corporations, While Users Turn to Open Source Local Alternatives Inkorr",
+      "claims": [
+        "Top-Tier AI Models Reserved for Governments and Corporations, While Users Turn to Open Source Local Alternatives Inkorr"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeE9BQUFOaUw0MWJ4N19hTmZpamFvTExBRTJDcUw2d3dRVVFpMFRBSFdWd2ZKeGlzdWRBWkk1dWVZempFUXV3SEpITkJhYWFKVXFtUjU0d2tXQ0NkN080cDhtSFhTbHQyOVZXRlV4cm9lNFF6bEthYmYtQ0tBaWhPbXZYdHpneEprcm9sQUpRSmVyUFliZ3g3TEpsTVBISUZvTENFcVpGQnRiZGlaTzhqNXJVU19CSU5ISlZGTVFJZ1Jram5wOXV3Z2dqXzM0QdIB0wFBVV95cUxQcldXUlVmUXhzN3VRWXN4amxnOVNfY3BVSDkzNFdjTVI2SFlXVGZEOGNrNkxySTdJNVFxNjVFc2RSTnZMbHI1bzFnV0JfcGNnU01QeTdIVnA4dWJjUS1MamhLMm9sLVhWblNsRkpQU2xwX1JQNEU2NjE4Z09ON015MjBHdHR0QV9kMFNKYzAwLXZDUTIxNlQ5TElKVWpYUnpBbGhybDRkYXE0R0tiZ0p2bG1JcnFtSWpPZHlNYUk5RWNJc0VrRHlaQkotX1VxMkVMUFdz?oc=5",
+          "published_at": "2026-12-31T19:49:01+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "River-1-Base packs 2.66T parameters into 52.8B active tokens at 57% MFU - news.lavx.hu",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T19:47:30+00:00",
+      "summary": "River-1-Base packs 2.66T parameters into 52.8B active tokens at 57% MFU news.lavx.hu",
+      "claims": [
+        "River-1-Base packs 2.66T parameters into 52.8B active tokens at 57% MFU news.lavx.hu"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON25kaEdxdnhvN2U4azhrZHpaVElaRDI5NmUyVlo2cHhURFZnNjNJZXdrbzdSLTBwb1FjMEpMRVAwQ2U0ekJPS2xjMUllVjJWRVRRV3ZHSDNvNzJOcUtnUmtvaFdHaUs1VUp4VHBMRHhNSjJBbE5zaXFkeG9CRjF6dzVBZjZrbGp2dHRqODNleC1yM25zcEhPSU9CM2JiTWhm?oc=5",
+          "published_at": "2026-12-31T19:47:30+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AI intelligence demand to rise sharply as token costs fall: Google exec - Business Standard",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T18:21:00+00:00",
+      "summary": "AI intelligence demand to rise sharply as token costs fall: Google exec Business Standard",
+      "claims": [
+        "AI intelligence demand to rise sharply as token costs fall: Google exec Business Standard"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPODZEcXk4MEplTWVxSVpIZlVxOHlCeDlBX1FEaWxBRDlGUHMxYjRkNC0yc2hiOXFaSk1aeDUzdGhTTmh0ZU1SdktWVWNfSUh5R3N5ZTR2ZlQ4dkxUM2QxV1N5UFpraWtXTW04d1ZHeDNCS1M1Z2xsOEJEVjY4MWFCZGlldlhhTFdPai1Rd285TnJxc05QVlNlclcxRXFlRW1Va1R1ZTgxdTloNGppUFNJNFlUX2xqMUxaa2V5bmN0LU5xQWlraHB5ZGFuLXJLaDN2bUtoWmVsTFpTbThqdnRBU3J3Q1RKclFTbVBBZnBPUHfSAfYBQVVfeXFMTnhpR29LSmhtTzNXaElQMnFaUUpMUTNkVW5NVFlNNUd2R3YzS2RPQzA5NHkzMGphRzZvQ2JDbnNrLXBsZVIybWFBd1F0OXpHR0lKRFRaT2hFaGhKYWo3bUFBaFI1Nl9XN2x1VkJwRktSNnRUMC0xWE5BNlV2T01WSURlcjdrUVVfakJZeUJqcEVlYXp6WXJpeUhqanY4UTI1MjF4TkE4cGtKYWRsQV9tNElsaFhUdlJBbTIxcGRKX1pFcW84a3g1WGl3YVFQTHNUS3hFakg0UkhRS2xncHB4MG52UW5NVnQ1RTUtMVlCVHRtcExoOUln?oc=5",
+          "published_at": "2026-12-31T18:21:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "DeepSeek trains AI model using Huawei, Nvidia chips - New Age BD",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T18:00:00+00:00",
+      "summary": "DeepSeek trains AI model using Huawei, Nvidia chips New Age BD",
+      "claims": [
+        "DeepSeek trains AI model using Huawei, Nvidia chips New Age BD"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5",
+          "published_at": "2026-12-31T18:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global",
+        "china"
+      ]
+    },
+    {
+      "title": "omp Pass Review: Is the $1,000 Usage Deal Real? | Free and Cheap LLM - Howl.Link",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T17:50:08+00:00",
+      "summary": "omp Pass Review: Is the $1,000 Usage Deal Real? | Free and Cheap LLM Howl.Link",
+      "claims": [
+        "omp Pass Review: Is the $1,000 Usage Deal Real? | Free and Cheap LLM Howl.Link"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nbG00QXJvNDh4UmhudDBrdUdzM05zbnZuMzhaVWdSYndhTlByRlZaWkNaQ3NkUmFoaGQ4?oc=5",
+          "published_at": "2026-12-31T17:50:08+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "AUTOhebdo's Top 50 Drivers of 2026 – 1st: Kimi Antonelli - https://www.autohebdof1.com/",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T17:21:09+00:00",
+      "summary": "AUTOhebdo's Top 50 Drivers of 2026 – 1st: Kimi Antonelli https://www.autohebdof1.com/",
+      "claims": [
+        "AUTOhebdo's Top 50 Drivers of 2026 – 1st: Kimi Antonelli https://www.autohebdof1.com/"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazVTaGU2Uk9ONWlPOUMwdEozaEdGVkJsZndvSkJUVmpxSGNqNExRcGdTeGo5SVBJa2d3d2c3Ym1CaGFXZGJwWEYtanlja01BMzZMWmUzcDFCTTMyYmo2ZmNwQnpidW53Z2lFYWFRXy0yNWNCS292ZzNqT0ZEVTVwNVZSSURYU25HTkEwbjRJRGlwZ01QZ3l0bDU0aG8zdTBCUWZoYnlZM0xKWVlBbE9ZYUVqZnNxdW9jQUJNM21rcw?oc=5",
+          "published_at": "2026-12-31T17:21:09+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    },
+    {
+      "title": "KISED Showcases Korean Advances in Spatial Intelligence and Digital Modeling at CES 2027 - The Malaysian Reserve",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T16:42:50+00:00",
+      "summary": "KISED Showcases Korean Advances in Spatial Intelligence and Digital Modeling at CES 2027 The Malaysian Reserve",
+      "claims": [
+        "KISED Showcases Korean Advances in Spatial Intelligence and Digital Modeling at CES 2027 The Malaysian Reserve"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGhGU1JMam1wOS1DWDJwT3U4WC1NYnNSTkoyN285N3BEMTJfTkRXM2p4aThrQzEta0h3b0Jjbnh4MXFSaU9KV0NjdFlSTllqbWJjXzlXMTRkN0ZmRnJRWXZJSnM4b2NIVlBjYUtXNzJJbEdYeHFWYXIwcl9lYTJnVkxKRVR4ekZJamt1WmhKaFBjcDFva3VGbExlR3N3VUdiOXpLYjhZNTNNQnE4Tk82eFVfenlvMVVsbHU3YTlCeUNIRzZLaWxxRGY5WUQ?oc=5",
+          "published_at": "2026-12-31T16:42:50+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "SpaceX Reportedly Used Anthropic's Claude AI to Train Grok - Tempo.co English",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T16:33:00+00:00",
+      "summary": "SpaceX Reportedly Used Anthropic's Claude AI to Train Grok Tempo.co English",
+      "claims": [
+        "SpaceX Reportedly Used Anthropic's Claude AI to Train Grok Tempo.co English",
+        "SpaceX Secretly Used Anthropic's Claude to Train Grok 조선일보"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczgycmJ1b0xocEhDX1NxUVM1UWZpQ3pxOHptRG90a3BvckZrY1ZZZ05PblpDeXN1cW5nT01WcEVqbEJoN3VwLVlxc2xCMGY0MENpb0RQLXgySTY2UmVjaW9abHF6bGN1Y2ltS1M2azJkQ1dLZW51Z2w3em5KaU9qcTIxcEVLeG5iZVJJbG5WTV90NVZG?oc=5",
+          "published_at": "2026-12-31T16:33:00+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjBnNVhBZHVNTXFTLXRPUjI4QkxGSi1TQkRzc2ltaE5hU3dkNzdPYWlDbWZWdUZIYmxTSko0SWhIV0FlOWdtZFoxU0FsUEJWSmx0Z2x5c2JGazREdFRrOGFoVm05ajdYMjYwcGgwQjctNzYxMUdOekZ5QXZFOWNYeEhaMHBTZUg1?oc=5",
+          "published_at": "2026-12-31T06:13:40+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "global"
+      ]
+    },
+    {
+      "title": "2026 in review: What did Africa actually do with AI? - TechCabal",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T16:28:59+00:00",
+      "summary": "2026 in review: What did Africa actually do with AI? TechCabal",
+      "claims": [
+        "2026 in review: What did Africa actually do with AI? TechCabal"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFpoX1k4eXUwZ0pEV2w5cGFMOFJ0Y2pheUZQY2pZM25LSGRjQ3dPcTVTbmJKNG5IT2ZHQjhESU5UM2xKQVNCUF84azVpNTFxeWVNektuZ3M4QjBKd2FCWHpzbmtHMTF0TmJmVHgtS0ptZm5zNFhDUkR4T3hIenJzYg?oc=5",
+          "published_at": "2026-12-31T16:28:59+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "[New Year’s Address] Deputy Prime Minister Bae Kyung-hoon: “Launch Frontier AI Development... Take on the Challenge of Becoming the World’s No. 1 in Physical AI” - 파이낸셜뉴스",
+      "category": "discovery",
+      "company": "Google News RSS",
+      "region": "Global",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "summary": "[New Year’s Address] Deputy Prime Minister Bae Kyung-hoon: “Launch Frontier AI Development... Take on the Challenge of Becoming the World’s No. 1 in Physical AI” 파이낸셜뉴스",
+      "claims": [
+        "[New Year’s Address] Deputy Prime Minister Bae Kyung-hoon: “Launch Frontier AI Development... Take on the Challenge of Becoming the World’s No. 1 in Physical AI” 파이낸셜뉴스",
+        "Deputy Prime Minister Bae Kyung-hoon: “Challenging for the World No. 1 Spot in Physical AI ... Frontier AI Development to Ramp Up This Year” 매일경제"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1ZnlVU2RMSkYxZEFiXzRzNTFrWjd4U2lVX3ZsSVYtQjR5c1BiS01nUEpWNlVwUWdnc1N3N3VLcHEzbVF5YlpMM2xnM2pnNEppQUI3M3ZUYVE?oc=5",
+          "published_at": "2026-12-31T15:45:00+00:00"
+        },
+        {
+          "name": "AI news discovery",
+          "organization": "Google News RSS",
+          "region": "Global",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3WlJ1R1NIUmUzaGpsZ3k1ZUdFTmFycDItQm42OUtsZ0gzaWpBRXFUNWZMVHY2dElFUzVaQW1XNnpzSGE3LS1kX2RWZw?oc=5",
+          "published_at": "2026-12-31T15:00:00+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": []
+    },
+    {
+      "title": "Kimi Antonelli Wins Major World Sports Honour After Historic F1 Season - Sportscape Magazine",
+      "category": "China",
+      "company": "Google News RSS",
+      "region": "China",
+      "published_at": "2026-12-31T15:39:54+00:00",
+      "summary": "Kimi Antonelli Wins Major World Sports Honour After Historic F1 Season Sportscape Magazine",
+      "claims": [
+        "Kimi Antonelli Wins Major World Sports Honour After Historic F1 Season Sportscape Magazine"
+      ],
+      "primary_sources": [],
+      "secondary_sources": [
+        {
+          "name": "Chinese AI news discovery",
+          "organization": "Google News RSS",
+          "region": "China",
+          "kind": "discovery",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcjdqRXNPTlE3ZVUwUU8xZFI4d216SkJzMkhLdkNlS3lrM2Jsdk55dWZIR3dsd0ZueEZpMXo5UzV1RUpkb1dtOG9ReDhac0I5YUVzYXBNbmpqYnozRXNLclIxMXhiaDNqTWVyWFJaVHViSGxkR0hPN1ZlSC1oVWRScTdCVEFENl93N2c?oc=5",
+          "published_at": "2026-12-31T15:39:54+00:00"
+        }
+      ],
+      "creator_sources": [],
+      "topics": [
+        "China",
+        "discovery"
+      ],
+      "verification_notes": [
+        "Discovery coverage found; primary evidence still needs checking."
+      ],
+      "confidence": "medium",
+      "watchlist_matches": [
+        "china"
+      ]
+    }
+  ]
+}
